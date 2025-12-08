@@ -1,25 +1,3 @@
-ÁN LỆ SỐ 35/2020/AL
-
-Được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 15/7/2020
-
-I. NGUỒN ÁN LỆ
-Bản án phúc thẩm số 25/2019/KDTM-PT ngày 10/9/2019 của Tòa án nhân dân cấp cao tại Hà Nội.
-
-II. KHÁI QUÁT NỘI DUNG ÁN LỆ
-Trong hợp đồng mua bán hàng hóa, nếu bên bán giao hàng không đúng chủng loại, chất lượng như thỏa thuận thì bên mua có quyền từ chối nhận hàng và yêu cầu bồi thường thiệt hại.
-
-III. QUY ĐỊNH CỦA PHÁP LUẬT LIÊN QUAN
-- Điều 39, 40 Luật Thương mại 2005 về giao hàng và kiểm tra hàng hóa
-- Điều 302 Luật Thương mại về bồi thường thiệt hại
-
-IV. TÌNH HUỐNG PHÁP LÝ
-Công ty A (bên mua) ký hợp đồng mua 100 tấn gạo ST25 loại 1 từ Công ty B (bên bán) với giá 20 triệu đồng/tấn. Khi nhận hàng, Công ty A phát hiện hàng giao không đúng loại ST25 mà là gạo thường. Công ty A từ chối nhận hàng và yêu cầu bồi thường.
-
-V. GIẢI PHÁP PHÁP LÝ
-Tòa án cấp phúc thẩm nhận định: Theo quy định của Luật Thương mại, bên bán có nghĩa vụ giao hàng đúng chủng loại, chất lượng như đã thỏa thuận trong hợp đồng. Việc Công ty B giao hàng không đúng chủng loại là vi phạm nghĩa vụ hợp đồng. Công ty A có quyền từ chối nhận hàng và yêu cầu bồi thường thiệt hại thực tế phát sinh.
-
-VI. NỘI DUNG ÁN LỆ
-"Bên mua có quyền từ chối nhận hàng khi hàng hóa giao không đúng chủng loại, chất lượng như thỏa thuận trong hợp đồng mà không phải chịu trách nhiệm về việc từ chối đó. Bên bán phải bồi thường thiệt hại thực tế cho bên mua."
-
-VII. Ý NGHĨA ÁN LỆ
-Án lệ này khẳng định quyền của bên mua trong giao dịch mua bán hàng hóa, đảm bảo nguyên tắc thiện chí, trung thực trong thực hiện hợp đồng thương mại.
+version https://git-lfs.github.com/spec/v1
+oid sha256:8ec69d4fca72a34fbf6c1fcc036a85c079fd7ed0fd8cff8c1d3335e3cacf4712
+size 2063

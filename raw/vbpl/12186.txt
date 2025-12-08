@@ -1,0 +1,98 @@
+# ItemID: 12186
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T02:00:30.834268
+#============================================================
+
+THÔNG TƯ
+Hướng dẫn điều chỉnh dự toán xây dựng công trình
+_______________________
+Căn cứ Nghị định số
+17/2008/NĐ-CP
+ngày 04/2/2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng;
+Căn cứ Nghị định số
+12/2009/NĐ-CP
+ngày 12/02/2009 của Chính phủ về Quản lý dự án đầu tư xây dựng công trình;
+Căn cứ Nghị định số
+99/2007/NĐ-CP
+ngày 13/6/2007 của Chính phủ về Quản lý chi phí đầu tư xây dựng công trình; Nghị định số
+03/2008/NĐ-CP
+ngày 07/01/2008 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số
+99/2007/NĐ-CP
+ngày 13/6/2007 về Quản lý chi phí đầu tư xây dựng công trình (trong Thông tư này gọi chung là Nghị định số
+99/2007/NĐ-CP
+ngày 13/6/2007 của Chính phủ);
+Căn cứ  Nghị định số
+110/2008/NĐ-CP
+ngày 10/10/2008 của Chính phủ quy định mức lương tối thiểu vùng đối với người lao động làm việc ở công ty, doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các tổ chức khác của  Việt Nam có thuê mướn lao động (trong Thông tư này gọi tắt là Nghị định số
+110/2008/NĐ-CP
+ngày 10/10/2008 của Chính phủ);
+Căn cứ Thông tư số
+03/2008/TT-BXD
+ngày 25/01/2008 của Bộ Xây dựng hướng dẫn điều chỉnh dự toán xây dựng công trình (trong Thông tư này gọi tắt là Thông tư số
+03/2008/TT-BXD
+ngày 25/01/2008 của Bộ Xây dựng);
+Căn cứ Thông tư số
+23/2008/TT-BLĐTBXH
+ngày 20/10/2008 của Bộ Lao động - Thương binh và Xã hội ban hành Hướng dẫn thực hiện mức lương tối thiểu vùng đối với công ty nhà nước và công ty trách nhiệm hữu hạn một thành viên do Nhà nước sở hữu 100% vốn điều lệ.
+Bộ Xây dựng hướng dẫn điều chỉnh dự toán xây dựng công trình như sau:
+I. QUY ĐỊNH CHUNG
+1. Thông tư này hướng dẫn điều chỉnh dự toán từ ngày 01/01/2009 theo mức lương tối thiểu vùng (nơi xây dựng công trình) quy định tại  Nghị định số
+110/2008/NĐ-CP
+ngày 10/10/2008 của Chính phủ đối với những khối lượng còn lại của công trình, gói thầu (sau đây gọi chung là dự toán xây dựng công trình) thuộc dự án đầu tư xây dựng công trình sử dụng vốn nhà nước đang thực hiện dở dang mà Người quyết định đầu tư chưa quyết định chuyển tiếp thực hiện quản lý chi phí đầu tư xây dựng công trình theo Nghị định số
+99/2007/NĐ-CP
+ngày 13/06/2007 của Chính phủ.
+Khuyến khích các dự án đầu tư xây dựng công trình sử dụng các nguồn vốn khác áp dụng các quy định điều chỉnh dự toán xây dựng công trình theo hướng dẫn tại Thông tư này.
+2. Điều chỉnh dự toán xây dựng công trình đã được lập theo đơn giá xây dựng phần xây dựng, phần  lắp đặt, phần khảo sát xây dựng của các tỉnh, thành phố trực thuộc Trung ương tính theo thang lương thuộc bảng lương A.1.8 ban hành kèm theo Nghị định số
+205/2004/NĐ-CP
+ngày 14/12/2004 của Chính phủ quy định hệ thống thang lương, bảng lương và chế độ phụ cấp trong các công ty nhà nước (Sau đây gọi tắt là Nghị định số
+205/2004/NĐ-CP
+ngày 14/12/2004 của Chính phủ) và
+mức lương tối thiểu 450.000 đồng/tháng được
+quy định trong  phụ lục kèm theo Thông tư này.
+3. Các công trình đã lập đơn giá riêng hoặc bảng giá ca máy công trình với mức tiền lương tối thiểu đã được Người có thẩm quyền ban hành, căn cứ nguyên tắc, phương pháp hướng dẫn của Thông tư này để thực hiện điều chỉnh theo mức lương tối thiểu vùng mới.
+4. Việc điều chỉnh giá hợp đồng, thanh toán khối lượng thực hiện từ  ngày 01/01/2009 theo hợp đồng và các điều kiện đã thoả thuận ký kết trong hợp đồng. Trường hợp trong hợp đồng các bên đã thoả thuận không điều chỉnh giá trong suốt quá trình thực hiện,  Chủ đầu tư và nhà thầu xây dựng có thể thương thảo bổ sung hợp đồng để bảo đảm quyền lợi cho người lao động theo quy định.
+II. QUY ĐỊNH CỤ THỂ
+1. Đối với dự toán xây dựng công trình được lập theo các bộ đơn giá xây dựng công trình của các tỉnh, thành phố trực thuộc Trung ương đã tính với mức lương tối thiểu 450.000 đồng/tháng quy định tại Nghị định số
+94/2006/NĐ-CP
+ngày 07/9/2006 của Chính phủ về điều chỉnh mức lương tối thiểu chung,  với cấp bậc tiền lương theo bảng lương A.1.8 ban hành kèm theo Nghị định số
+205/2004/NĐ-CP
+ngày 14/12/2004 của Chính phủ được điều chỉnh như sau:
+1.1. Điều chỉnh dự toán chi phí xây dựng
+1.1.1. Điều chỉnh chi phí nhân công
+Chi phí nhân công trong dự toán chi phí  xây dựng lập theo đơn giá xây dựng địa phương được nhân với hệ số điều chỉnh (K
+ĐC
+NC) phù hợp với chế độ mức lương tối thiểu vùng.
+Hệ số điều chỉnh (K
+ĐC
+NC) xác định bằng mức lương tối thiểu vùng theo quy định mới chia cho mức lương tối thiểu đã tính trong đơn giá.
+1.1.2. Điều chỉnh chi phí máy thi công
+Chi phí máy thi công trong dự toán chi phí xây dựng lập theo đơn giá xây dựng địa phương được nhân với hệ số điều chỉnh (K
+ĐC
+MTC) phù hợp với mức lương tối thiểu vùng và giá nhiên liệu, năng lượng tại thời điểm tháng 01 năm 2009.
+Hệ số điều chỉnh chi phí máy thi công (K
+ĐC
+MTC) xác định bằng phương pháp bình quân gia quyền của chi phí theo nhóm máy.
+Theo nguyên tắc trên, hệ số điều chỉnh chi phí máy thi công trong dự toán chi phí xây dựng (K
+ĐC
+MTC) của các tỉnh, thành phố được hướng dẫn trong phụ lục kèm theo Thông tư này. Những tỉnh, thành phố có cơ cấu xây dựng đặc thù sẽ do UBND tỉnh, thành phố quyết định.
+Đối với các công trình thi công theo tuyến qua nhiều tỉnh, thành phố đã xây dựng bảng giá ca máy riêng thì Chủ đầu tư tính toán hệ số điều chỉnh để báo cáo Người quyết định đầu tư quyết định. Trường hợp công trình xây dựng thuộc dự án đầu tư xây dựng công trình do Thủ tướng Chính phủ quyết định đầu tư thì Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch UBND cấp tỉnh, Chủ tịch Tập đoàn kinh tế, Chủ tịch Hội đồng quản trị Tổng công ty nhà nước quyết định.
+1.1.3. Các khoản mục chi phí tính bằng định mức tỷ lệ (%) trong dự toán chi phí xây dựng.
+Các khoản mục chi phí tính bằng định mức tỷ lệ (%) trong dự toán chi phí xây dựng bao gồm: Chi phí trực tiếp khác, chi phí chung, thu nhập chịu thuế tính trước, thuế giá trị gia tăng, nhà tạm tại hiện trường để ở và điều hành thi công thực hiện theo quy định.
+1.2. Điều chỉnh dự toán chi phí khảo sát xây dựng.
+Chi phí nhân công trong dự toán khảo sát xây dựng (K
+ĐC
+NCKS) được điều chỉnh theo các hệ số trong phụ lục kèm theo Thông tư này.
+2. Trường hợp dự toán xây dựng công trình lập theo quy định tại điểm 1 của mục này đã điều chỉnh theo hướng dẫn của Thông tư số
+03/2008/TT-BXD
+ngày 25/01/2008 của Bộ Xây dựng. Khi thực hiện điều chỉnh dự toán theo mức lương tối thiểu vùng mới thì chi phí nhân công và máy thi công trong dự toán chi phí xây dựng, chi phí nhân công trong dự toán chi phí khảo sát xây dựng được nhân tiếp hệ số điều chỉnh tương ứng xác định bằng hệ số điều chỉnh theo mức lương tối thiểu vùng mới quy định trong phụ lục kèm theo Thông tư này chia cho hệ số điều chỉnh đã sử dụng để điều chỉnh theo Thông tư số
+03/2008/TT-BXD
+ngày 25/1/2008 của Bộ Xây dựng.
+3. Một số khoản mục chi phí khác trong dự toán xây dựng công trình
+Các khoản mục chi phí Quản lý dự án đầu tư xây dựng công trình, thiết kế xây dựng công trình, giám sát thi công xây dựng và lắp đặt thiết bị của công trình nêu tại điểm 1 mục I nói trên được tính bằng tỷ lệ (%) theo quy định.
+III. TỔ CHỨC THỰC HIỆN
+1. Chủ đầu tư tổ chức thực hiện và phê duyệt kết quả điều chỉnh dự toán  xây dựng công trình đối với những khối lượng còn lại thực hiện từ ngày 01/01/2009 của công trình xây dựng thuộc dự án đầu tư xây dựng công trình như quy định tại điểm 1 mục I Thông tư này. Nếu dự toán xây dựng công trình phê duyệt làm vượt tổng mức đầu tư thì Chủ đầu tư báo cáo Người quyết định đầu tư xem xét quyết định. Trường hợp công trình xây dựng thuộc dự án đầu tư xây dựng công trình do Thủ tướng Chính phủ quyết định đầu tư thì Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch UBND cấp tỉnh, Chủ tịch Tập đoàn kinh tế, Chủ tịch Hội đồng quản trị Tổng công ty nhà nước quyết định.
+2. Đối với công trình xây dựng được lập đơn giá riêng (đơn giá xây dựng công trình), Chủ đầu tư căn cứ vào chế độ, chính sách được Nhà nước cho phép áp dụng ở công trình và nguyên tắc điều chỉnh dự toán chi phí xây dựng công trình theo hướng dẫn của Thông tư này, xác định mức điều chỉnh  chi phí nhân công, chi phí máy thi công và các khoản chi phí khác (nếu có) trong dự toán xây dựng công trình.
+3. Việc điều chỉnh dự toán xây dựng công trình đối với công trình thuộc dự án đầu tư xây dựng công trình thực hiện theo Nghị định số
+99/2007/NĐ-CP
+ngày 13/6/2007 của Chính phủ về Quản lý chi phí đầu tư xây dựng công trình do Chủ đầu tư quyết định.
+Thông tư này có hiệu lực thi hành sau 45 ngày, kể từ ngày ký./.

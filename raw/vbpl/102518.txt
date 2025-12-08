@@ -1,0 +1,20 @@
+# ItemID: 102518
+# Source: vbpl.vn
+# Downloaded: 2025-12-06T21:22:37.479674
+#============================================================
+
+CHỈ THỊ CỦA UBND TỈNH BÀ RỊA – VŨNG TÀU
+V/v sử dụng bộ mã chữ Quốc ngữ TCVN 6909:2001 trong trao đổi
+thông tin điện tử giữa các tổ chức của Đảng và Nhà nước
+trên địa bàn tỉnh Bà Rịa - Vũng Tàu
+___________
+Thực hiện theo Quyết định số
+72/2002/QĐ-TTg
+ngày 10/6/2002 của Thủ tướng Chính phủ về việc "thống nhất sử dụng bộ mã chữ Quốc ngữ TCVN 6909:2001 trong trao đổi thông tin điện tử giữa các tổ chức của Đảng và Nhà nước" và Thông tư số 07/TT-BKHCN ngày 15/11/2002, UBND tỉnh chỉ thị:
+1. Kể từ ngày 01 tháng 01 năm 2003, việc trao đổi thông tin điện tử ở tất cả các tổ chức của Đảng và Nhà nước trong tỉnh Bà Rịa - Vũng Tàu phải thống nhất sử dụng dạng ký tự dựng sẵn trong bộ mã các ký tự chữ Việt TCVN 6909:2001. Các văn bản phát hành đều phải gõ bằng font chữ Times New Roman thay thế cho font VNI-TIMES hoặc font Vntime đã sử dụng trước đây.
+2. Các tổ chức, đơn vị sản xuất, kinh doanh hoặc cá nhân khi giao dịch với các cơ quan Nhà nước cũng phải thực hiện theo quy định trên.
+3. Các đơn vị của Đảng và Nhà nước thuộc tỉnh phải thống kê hồ sơ lưu trữ điện tử hiện có tại đơn vị và lập kế hoạch để chuyển đổi các cơ sở dữ liệu theo các bộ mã khác sang bộ mã TCVN 6909:2001.
+4. Sở Khoa học Công nghệ & Môi trường là đơn vị chủ trì triển khai thực hiện việc chuyển đổi, có trách nhiệm: cung cấp và tập huấn sử dụng phần mềm cơ bản hỗ trợ bộ mã TCVN 6909:2001 do Bộ KHCN cung cấp: hướng dẫn các đơn vị lập kế hoạch và thẩm định trình UBND tỉnh phê duyệt; theo dõi và hỗ trợ kỹ thuật cho các đơn vị trong quá trình thực hiện.
+5. Giao trách nhiệm cho Sở Tài chính - Vật giá phối hợp với Sở Khoa học Công nghệ và Môi trường nghiên cứu, đề xuất UBND tỉnh ban hành cơ chế tài chính cụ thể cho việc chuyển đổi sang TCVN 6909:2001 tại địa phương làm cơ sở để các đơn vị xây dựng kế hoạch, đồng thời phối hợp với Sở Kế hoạch & Đầu tư bố trí nguồn kinh phí để triển khai việc chuyển đổi trong năm 2003.
+6. Các cơ quan Đài, Báo của tỉnh có trách nhiệm thông báo chỉ thị này trên các phương tiện thông tin đại chúng.
+7. Nhận dược chỉ thị này, yêu cầu các cơ quan, đơn vị nghiêm túc tổ chức thực hiện./.

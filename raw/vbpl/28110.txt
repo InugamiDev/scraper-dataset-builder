@@ -1,0 +1,2583 @@
+# ItemID: 28110
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:41:04.115440
+#============================================================
+
+THÔNG TƯ
+H
+ướng dẫn việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+_______________________
+Căn cứ Luật Lý lịch tư pháp ngày 17 tháng 6 năm 2009;
+Căn cứ Luật L
+ư
+u trữ ngày 1
+1
+tháng
+11
+năm 20
+11;
+Căn cứ Luật Công nghệ thông tin ngày 29 th
+á
+ng 6 năm 2006;
+Căn cứ Nghị định số
+111
+/20
+1
+0/NĐ-CP ngày 23 tháng
+11
+năm 2010 c
+ủ
+a Chính phủ quy định ch
+i
+tiết và
+hướng dẫn
+thi hành một s
+ố
+đ
+iề
+u của Luật Lý lịch tư pháp;
+Căn cứ Nghị định số
+64/2007/NĐ-CP
+ngày
+1
+0 tháng 4 năm 2007
+củ
+a Ch
+í
+nh phủ về ứng dụng công nghệ thông tin trong hoạt động của cơ quan Nhà nước;
+Căn cứ Nghị định s
+ố
+93/2008/NĐ-CP
+ngày 22 th
+á
+ng 8 năm 2008 c
+ủ
+a Ch
+í
+nh phủ quy định chức năng, nhiệm vụ, quy
+ề
+n hạn và cơ c
+ấ
+u t
+ổ
+chức của Bộ Tư pháp;
+Bộ T
+ư
+pháp hư
+ớ
+ng d
+ẫ
+n việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp như sau.
+Chương
+I
+NHỮNG QUY ĐỊNH CHUNG
+Điều
+1. Phạm vi điều chỉnh và đối tượng áp dụng
+1.
+Thông tư này hướng dẫn việc quản lý, sử dụng và khai thác cơ s
+ở
+dữ liệu lý lịch tư pháp, trách nhiệm của Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp và các cơ quan, đơn vị có liên quan trong quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp.
+2.
+Thông tư này áp dụng đ
+ố
+i với công ch
+ứ
+c, viên chức, người lao động tại Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp (sau đây gọi là người làm công tác lý lịch tư pháp) và các cơ quan, đơn vị có liên quan trong quản lý, sử dụng và khai thác cơ sở dữ
+l
+iệu lý lịch tư pháp.
+Điều
+2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ sau đây được hi
+ể
+u như sau:
+1.
+“Quản lý cơ sở dữ liệu lý lịch tư pháp” là tập h
+ợ
+p nhiệ
+m
+vụ, quyền hạn của Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp trong xây dựng, lưu trữ, bảo vệ cơ sở dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp.
+2.
+“Sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp” là việc ti
+ế
+p cận cơ sở dữ liệu l
+ý
+lịch tư pháp đ
+ể
+tra cứu, tìm ki
+ế
+m, sao chép thông tin trong cơ s
+ở
+dữ liệu lý lịch tư pháp nhằm phục vụ các mục đích theo quy định c
+ủ
+a Luật Lý lịch tư pháp và các văn b
+ả
+n quy định chi ti
+ế
+t, hướng d
+ẫ
+n thi hành Luật này
+.
+3.
+“Phần mềm chuyên dụng” là phần mềm được xây dựng nh
+ằ
+m phục vụ hoạt động tiếp nhận, ki
+ể
+m tra, phân loại thông tin, lập Lý lịch tư pháp, cập nhật thôn
+g
+tin l
+ý
+lịch tư pháp, khai thác, sử dụn
+g
+cơ sở dữ liệu lý lịch tư pháp và ph
+ù
+hợp với tiêu chu
+ẩ
+n, quy chu
+ẩ
+n kỹ thuật v
+ề
+công nghệ thông tin.
+Điều
+3. Nguyên tắc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+1.
+Việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp phải tuân thủ theo quy định của Luật Lý lịch tư pháp, Nghị định s
+ố
+111/2010/NĐ-CP
+ngày 23 tháng 11 năm 2010 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật L
+ý
+lịch tư pháp (sau đây gọi là Nghị định số
+111/2010/NĐ-CP
+) và Thông tư này.
+2.
+Việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp phải đúng mục đích, bảo đảm tính chính xác,
+đầy
+đủ, thống nh
+ấ
+t, bảo đảm an toàn, an ninh thông tin và lưu trữ lâu dài, bảo đảm tôn trọng bí mật đ
+ờ
+i tư của cá nhân, tạo thuận l
+ợ
+i cho cơ quan, t
+ổ
+chức, cá nhân có yêu c
+ầ
+u c
+ấ
+p Phi
+ế
+u lý lịch tư pháp.
+3.
+Việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp phải được phân định quyền hạn, trách nhiệm rõ ràng theo nhiệm vụ, chức trách của người
+l
+àm công tác lý lịch tư pháp.
+Điều
+4. Trách nhiệm quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+1.
+Gi
+á
+m đ
+ố
+c Trung tâm Lý lịch tư pháp qu
+ố
+c gia có trách nhiệm sau đâ
+y
+:
+a)
+T
+ổ
+ng h
+ợ
+p và cập nhật tình hình, thực trạn
+g
+quản lý
+,
+sử dụng và khai thác cơ sở d
+ữ
+liệu lý lịch tư pháp trong phạm vi cả nư
+ớ
+c;
+b)
+Quản lý, sử dụng và khai thác cơ sở dữ liệu l
+ý
+lịch tư pháp trong phạm vi cả nước;
+c)
+Ki
+ể
+m tra việc thực hiện các quy định của pháp luật v
+ề
+quản lý, sử dụn
+g
+và khai thác cơ s
+ở
+dữ liệu lý lịch tư pháp tại các Sở Tư pháp;
+d)
+Hướng d
+ẫ
+n việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp;
+đ)
+Phối h
+ợp
+t
+ổ
+chức đào tạo, bồi dưỡng nghiệp vụ cho
+người
+làm công tác lý lý lịch tư pháp;
+e)
+Phân cấp qu
+y
+ền tiếp nhận, ki
+ể
+m tra, phân loại thông tin, lập Lý lịch tư pháp, cập nhật thông tin lý lịch tư pháp, quyền sử dụng và khai thác cơ s
+ở
+dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp qu
+ố
+c gia;
+g)
+Ban hành quy chế quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp qu
+ố
+c gia; quy ch
+ế
+mẫu về quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại Sở Tư pháp;
+h)
+Tổ chức thực hiện công tác thống kê, báo cáo việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp theo quy định của pháp luật.
+2.
+Giám đốc Sở Tư pháp có trách nhiệm sau đây:
+a)
+T
+ổ
+ng hợp và cập nhật tình hình, thực trạng quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại Sở Tư pháp;
+b)
+Quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp trong phạm vi tỉnh, thành ph
+ố
+trực thuộc Trung ương;
+c)
+T
+ổ
+chức cho người làm công tác lý lịch tư pháp tại Sở Tư pháp tham gia các l
+ớ
+p đào tạo, bồi dưỡng về lý lịch tư pháp do Bộ Tư pháp tổ chức;
+d)
+Phân cấp quyền tiếp nhận, kiểm tra, phân loại thông tin, lập Lý lịch tư pháp, cập nhật thông tin lý lịch tư pháp, quyền khai thác và sử dụng cơ sở dữ liệu lý lịch tư pháp tại Sở Tư pháp;
+đ) Ban hành quy chế quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại S
+ở
+Tư pháp trên cơ sở quy chế mẫu do Giám đốc Trung tâm Lý lịch tư pháp quốc gia ban hành;
+e)
+T
+ổ
+chức thực hiện công tác thống kê, báo cáo việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại Sở Tư pháp
+.
+3.
+Người làm công tác lý lịch tư pháp được giao nhiệm vụ trực tiếp thực hiện quản
+l
+ý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp có trách nhiệm sau đây:
+a)
+Thực hiện tiếp nhận, ki
+ể
+m tra, phân loại thông tin, lập Lý lịch tư pháp, cập nhật thông tin lý lịch tư pháp theo phạm vi, chức trách, nhiệm vụ được phân công;
+b)
+Rà soát, đối chiếu, bảo đảm tính chính xác của thông tin khi cập nhật vào cơ sở dữ liệu lý lịch tư pháp;
+c)
+Tuân thủ các quy định của pháp luật, quy chế của cơ quan, đơn vị về quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp;
+d)
+Trư
+ờ
+ng h
+ợ
+p phát hiện thông tin trong cơ sở dữ liệu lý lịch tư pháp bị mất, hủy hoại, thay đ
+ổ
+i và có hành vi khai thác, sử dụng thông tin lý lịch tư pháp sai mục đích, thẩm quyền thì báo cáo ngay cho Thủ trưởng cơ quan, đơn vị biết đ
+ể
+kịp thời có kế hoạch, biện pháp truy tìm, khắc phục hậu quả, xác định trách nhiệm cá nhân và có hình thức xử lý;
+đ) Kịp thời báo cáo Lãnh đạo cơ quan, đ
+ơ
+n vị khi có vướng mắc, khó khăn, sự cố xảy ra và đề xuất hướng giải quyết.
+Điều
+5. Trách nhiệm thực hiện ứng dụng công nghệ thông tin trong quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+1.
+Giám đốc Trung tâm Lý lịch tư pháp quốc gia có trách nhiệm sau đây:
+a)
+Chủ trì,
+phối hợp
+với Cục Công nghệ thôn
+g
+tin t
+ổ
+chức tri
+ể
+n khai thực hiện ứng dụng công nghệ thông tin trong quản l
+ý
+, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp;
+b)
+Theo d
+õ
+i, cập nhật tình hình và báo cáo Bộ trưởng việc tri
+ể
+n khai thực hiện ứng dụng công nghệ thông tin trong quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp;
+c)
+Quản lý việc k
+ế
+t nối, trao đ
+ổ
+i, chia sẻ thông tin dưới dạng dữ liệu điện tử giữa cơ s
+ở
+dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp quốc gia với các S
+ở
+Tư pháp và các cơ sở dữ liệu khác có liên quan.
+2.
+Cục trưởng Cục Công nghệ thông tin có trách nhiệm sau đây:
+a)
+Phối hợp với Trun
+g
+tâm Lý lịch tư pháp quốc gia tổ chức tri
+ể
+n khai và báo cáo Bộ trưởn
+g
+việc thực hiện ứng dụng công nghệ thông tin trong quản lý, sử dụng và khai thác cơ sở dữ
+l
+iệu lý lịch tư pháp;
+b)
+Khắc phục sự c
+ố
+kỹ thuật trong thực hiện kết nối, trao đ
+ổ
+i, chia sẻ thông tin dưới dạng dữ
+l
+iệu điện tử giữa cơ s
+ở
+dữ liệu lý lịch tư pháp tại Trung tâm L
+ý
+lịch tư pháp qu
+ố
+c gia với các Sở Tư pháp và các cơ sở dữ liệu khác có liên quan.
+3.
+Giám đ
+ố
+c Sở Tư pháp có trách nhiệm tri
+ể
+n khai thực hiện ứng dụng công nghệ thông tin trong quản lý, s
+ử
+dụng và khai thác cơ s
+ở
+d
+ữ
+liệu lý lịch tư pháp theo hướng dẫn của Bộ Tư pháp
+.
+Điều
+6. Liên kết, chia sẻ thông tin giữa cơ sở dữ liệu lý lịch tư pháp và các cơ sở dữ liệu khác có liên quan
+1.
+Trun
+g
+tâm Lý lịch tư pháp quốc gia có trách nhiệm nghiên cứu, đề xuất việc kết nối, chia sẻ thông tin giữa cơ sở dữ liệu
+l
+ý lịch tư pháp và các cơ sở dữ liệu chuyên ngành khác có liên quan của cơ quan Tòa án, Viện ki
+ể
+m sát, Công an, cơ quan quản
+l
+ý hộ tịch, cơ quan thi hành án dân sự.
+Việc ph
+ố
+i hợp cung cấp thông tin giữa cơ s
+ở
+dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp với
+cơ
+quan quản lý cơ sở dữ liệu về dân cư, hộ tịch, hộ kh
+ẩ
+u, ch
+ứ
+ng minh nhân dân được thực hiện theo quy định tại Điều 5, Điều 16 Nghị định số
+111/2010/NĐ-CP
+và Điều 24 Thông tư liên tịch số
+04/2012/TTLT-TANDTC-VKSNDTC-BCA-BQP
+ngày 10/5/2012 hướng dẫn trình t
+ự
+; thủ tục tra cứu, xác minh, trao đ
+ổ
+i, cung c
+ấ
+p thông tin lý lịch tư pháp (sau đây gọi là Thông tư liên tịch số
+04/2012/TTLT-TANDTC-VKSNDTC-BCA-BQP).
+2.
+Trun
+g
+tâm L
+ý
+lịch tư phá
+p q
+uốc
+g
+ia có trách nhiệm chủ trì,
+p
+hối hợ
+p
+với Cục Công nghệ thông tin nghiên cứu giải pháp kỹ thuật đ
+ể
+thực hiện việc trao đ
+ổ
+i, cung c
+ấ
+p, chia sẻ thông tin dưới dạng dữ liệu điện tử giữa
+cơ
+sở d
+ữ
+liệu lý lịch tư pháp với các cơ sở dữ liệu khác có liên quan theo quy định tại khoản 1 Điều này.
+Chương
+II
+QUẢN LÝ CƠ SỞ DỮ LIỆU LÝ LỊCH TƯ PHÁP
+M
+ục
+1
+XÂY DỰNG CƠ SỞ DỮ LIỆU LÝ LỊCH TƯ PHÁP
+Điều
+7. Thông tin lý lịch tư pháp
+Thông tin lý lịch tư pháp bao g
+ồ
+m thông tin lý lịch tư pháp dưới hình thức v
+ă
+n bản giấy và thông tin lý lịch tư pháp dưới hình thức dữ liệu điện tử (nghĩa là thông tin lý lịch tư pháp dưới dạng số theo tiêu chu
+ẩ
+n, quy chu
+ẩ
+n kỹ thuật v
+ề
+công nghệ thông tin, sau đây gọi là thông tin lý lịch tư pháp điện tử).
+Điều
+8. Tiếp nhận thông tin lý lịch tư pháp
+1.
+Kh
+i
+nhận được thông tin lý lịch tư pháp do các cơ quan có liên quan cung cấp theo quy định của Luật Lý lịch tư pháp và các văn bản khác có liên quan, Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp thực hiện ti
+ế
+p nhận thông tin lý lịch tư pháp theo quy định tại khoản 2 Điều 3 Thông tư liên tịch số
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP.
+Sau khi tiếp nhận thông tin lý lịch tư pháp do các
+cơ
+quan cung cấp, Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp thực hiện ghi vào S
+ổ
+tiếp nhận thông tin lý lịch tư pháp theo mẫu ban hành kèm theo Thông tư số
+13/2011/TT-BTP
+ngày 27/6/2011 của Bộ trưởng Bộ Tư pháp về việc ban hành và hướng dẫn sử dụng bi
+ể
+u mẫu và mẫu s
+ổ
+lý lịch tư pháp (sau đây gọi là Thông tư số
+13/2011/TT-BTP).
+2.
+Trường hợp cơ quan, t
+ổ
+chức cung cấp thông tin lý lịch tư pháp điện tử thì có trách nhiệm sử dụng chữ ký số theo quy định của pháp luật về giao dịch điện tử đ
+ể
+xác thực thông tin được cung cấp chính xác, toàn vẹn và đúng th
+ẩ
+m quyền. Trường h
+ợ
+p cơ quan, t
+ổ
+chức cung c
+ấ
+p thông tin lý lịch tư pháp điện tử nhưng không sử dụng chữ ký số thì phải có thông tin về người gửi và bảo đảm tính chính xác, đúng
+thẩm quyền
+và sự toàn vẹn của thông tin.
+Điều
+9. Kiểm tra, phân loại, cung cấp thông tin lý lịch tư pháp về án tích tại Sở Tư pháp
+1.
+Ki
+ể
+m tra, phân loại thông tin lý lịch tư pháp do Tòa án, Viện ki
+ể
+m sát nhân dân cấp tỉnh, công an cấp huyện, cơ quan Thi hành án dân sự cung cấp:
+a)
+Trường hợp người bị k
+ế
+t án thường trú hoặc không có nơi thường trú nhưng tạm trú tại tỉnh, thành phố trực thuộc Trung ương, nơi Sở Tư pháp có trụ sở thì Sở Tư pháp nơi nhận được thông tin thực hiện lập Lý lịch tư pháp theo quy định tại Đi
+ề
+u 11 hoặc cập nhật b
+ổ
+sung thông tin vào Lý lịch tư pháp đ
+ã
+được lập theo quy định tại Điều 13 Thông tư này;
+b)
+Trường hợp người bị kết án cư trú ở tỉnh, thành phố trực thuộc Trung ương khác, bao gồm cả trường hợp tạm trú tại địa phương nhưng vẫn còn hộ kh
+ẩ
+u thường trú ở tỉnh, thành phố trực thuộc Trung ương khác, Sở Tư pháp đã nhận được thông tin có nhiệm vụ gửi bản án, trích lục bản án và các quyết định, giấ
+y
+chứng nhận có liên quan đến quá tr
+ì
+nh thi hành án cho Sở Tư pháp, nơi người đó thường trú;
+c)
+Trường h
+ợ
+p người bị k
+ế
+t án không có nơi cư trú, bao gồm cả người nước ngoài mà không xác định được nơi thường trú hoặc nơi tạm trú tại Việt Nam, Sở Tư pháp đã nhận được thông tin có nhiệm vụ gửi bản án, trích lục bản án hoặc quyết định có liên quan đ
+ế
+n quá tr
+ì
+nh thi hành án đó cho Trung tâm Lý lịch tư pháp quốc gia;
+d)
+Trường h
+ợ
+p bản án, quy
+ế
+t định có nhi
+ề
+u bị cáo thường trú hoặc tạm trú ở các tỉnh, thành ph
+ố
+trực thuộc Trung ương khác nhau, Sở Tư pháp đ
+ã
+nhận được thông tin thực hiện thủ tục sao bản án, trích lục bản án, quyết định và gửi bản sao đó cho Sở Tư pháp, nơi người bị kết án thường trú hoặc tạm trú.
+Bản sao bản án, quyết định bao gồm: bản sao y bản chính, bản sao lục hoặc bản trích sao theo qu
+y
+định tại Nghị định số
+110/2004/NĐ-CP
+ngày 08/4/2004 của Chính phủ về công tác văn thư;
+đ) Trường hợp nhận được thông tin lý lịch tư pháp liên quan đ
+ế
+n tình trạng thi hành án của người đã bị Tòa án Việt Nam kết án bằng bản án c
+ó
+hiệu lực pháp luật trước ngày 01 tháng 7 năm 2010 như quyết định thi hành án, quy
+ế
+t định xóa án tích, giấy chứng nhận xóa án tích hoặc các thông tin khác có liên quan thì Sở Tư pháp nơi có th
+ẩ
+m quyền lập Lý lịch tư pháp đề nghị Tòa án có th
+ẩ
+m quyền cung cấp bản án đó theo quy định tại đi
+ể
+m a khoản 1 Đi
+ề
+u 4 Thông tư liên tịch số 04/20
+1
+2/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+.
+2.
+Kiểm tra, phân loại thông tin lý lịch tư pháp do Sở Tư pháp khác cung c
+ấ
+p:
+Trường hợp nhận được thông tin lý lịch tư pháp của người bị k
+ết
+án thường trú hoặc tạm trú tại địa phương do các Sở Tư pháp khác gửi đến, Sở Tư pháp thực hiện lập L
+ý
+lịch tư pháp theo quy định tại khoản 1 Điều 11 hoặc cập nhật thông tin lý
+l
+ịch tư pháp b
+ổ
+sung theo quy định tại Đi
+ề
+u 13 Thông tư này.
+3.
+Ki
+ể
+m tra, phân loại thông tin lý lịch tư pháp do Trung tâm Lý lịch tư pháp quốc gia
+cung cấp
+:
+a)
+Trường h
+ợ
+p Sở Tư pháp nhận được thôn
+g
+tin lý lịch tư pháp li
+ê
+n quan đến tình trạng thi hành án của người đã bị Tòa án Việt Nam kết án b
+ằ
+n
+g
+bản án có hiệu lực pháp luật trước ngày 01 tháng 7 năm 2010 như gi
+ấ
+y chứng nhận chấp hành xong án phạt tù, giấ
+y
+chứng nhận đặc xá hoặc các quyết định, gi
+ấ
+y chứng nhận khác thì Sở Tư pháp đề nghị Tòa án đã xét xử vụ án cung cấp bản án đó theo quy định tại đi
+ể
+m a khoản 1 Điều 4 Thông tư liên tịch s
+ố
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+để lập Lý lịch tư pháp;
+b)
+Trường hợp nhận được thông tin lý lịch tư pháp b
+ổ
+sung của
+người
+đã có Lý lịch tư pháp thì
+Sở
+Tư pháp thực hiện cập nhật thông tin b
+ổ
+sung vào Lý lịch tư pháp đã được lập theo quy định tại Điều 13 Thông tư này.
+4.
+Trường hợp cung cấp nhiều thông t
+i
+n lý lịch tư pháp cho Trung tâm Lý lịch tư pháp quốc gia thì Sở Tư pháp gửi kèm theo danh sách các thông tin đó. Danh sách thông tin c
+ầ
+n ghi rõ họ tên, loại thông tin, s
+ố
+văn bản, mã s
+ố
+Lý lịch tư pháp (nếu có).
+Điều
+10. Kiểm tra, phân loại, cung cấp thông tin lý lịch tư pháp về án tích tại Trung tâm Lý lịch tư pháp quốc gia
+1.
+Ki
+ể
+m tra, phân loại thông tin lý lịch tư pháp do Sở Tư pháp cung cấp:
+a)
+Trường h
+ợ
+p Lý lịch tư pháp chưa đ
+ầ
+y đủ, có sai sót thông tin như: mã số Lý lịch tư pháp, số bản án, ngày tháng năm tuyên án hoặc ngày tháng năm ra quyết định, Tòa án đã tuyên án hoặc Tòa án đã ra quyết định, họ và tên, ngày tháng năm sinh, nơi cư trú hoặc các thông tin khác của người có Lý lịch tư pháp thì Trung tâm Lý lịch tư pháp quốc gia yêu cầu Sở Tư pháp đã cung c
+ấ
+p thông tin thực hiện b
+ổ
+sung, đính chính;
+b)
+Trường h
+ợ
+p Lý lịch tư pháp được lập trên cơ sở bản án h
+ì
+nh sự phúc th
+ẩ
+m nhưng không có thông tin của bản án hình sự sơ th
+ẩ
+m thì Trung tâm Lý lịch tư pháp quốc gia yêu cầu Sở Tư pháp b
+ổ
+sung, cập nhật thông tin của bản án sơ th
+ẩ
+m vào Lý lịch tư pháp đã lập và cung cấp thông tin lý lịch tư pháp đã b
+ổ
+sung cho Trung tâm Lý lịch tư pháp qu
+ố
+c gia;
+c)
+Đối với bản Lý lịch tư pháp do Sở Tư pháp
+l
+ập sai
+thẩm quyền
+, Trung tâm L
+ý
+lịch tư pháp quốc gia có nhiệm vụ sau đây
+:
+Trường hợp Lý lịch tư pháp được lập đ
+ố
+i với người bị k
+ế
+t án cư trú tại tỉnh, thành phố trực thuộc Trung ương khác thì Trung tâm Lý lịch tư pháp qu
+ố
+c gia yêu cầu Sở Tư pháp đã lập Lý
+l
+ịch tư pháp thực hiện gửi thông tin lý lịch tư pháp của người bị kết án cho Sở Tư pháp, nơi
+người
+đó cư trú đ
+ể
+lập Lý lịch tư pháp.
+Trường hợp Lý lịch tư pháp được lập đ
+ố
+i với người bị k
+ế
+t án mà không xác định được nơi thường trú hoặc nơi tạm trú thì Trung tâm Lý lịch tư pháp quốc gia yêu cầu Sở Tư pháp gửi thông tin lý lịch tư pháp của người đó cho Trung tâm Lý lịch tư pháp quốc gia đ
+ể
+lập Lý lịch tư pháp
+.
+Trung tâm Lý lịch tư pháp quốc gia thông báo bằng văn bản cho Sở Tư pháp đã lập Lý lịch tư pháp sai th
+ẩ
+m quyền để Sở Tư pháp tiến hành h
+ủ
+y mã số Lý lịch tư pháp của bản Lý lịch tư pháp đó. Mã số Lý lịch tư pháp đã hủy được dùng cho bản Lý lịch tư pháp được lập mới.
+2.
+Kiểm tra, phân loại thông tin lý lịch tư pháp do cơ quan Công an, Tòa án quân sự Trung ư
+ơ
+ng cung c
+ấ
+p
+Đối với thông tin lý lịch tư pháp do trại giam, trại tạm giam, Phòng Cảnh sát thi hành án hình sự và hỗ trợ tư pháp Công an cấp tỉnh, Tòa án quân sự Trung ương cung cấp, Trung tâm Lý lịch tư pháp quốc gia tiến hành phân loại theo các tỉnh, thành phố trực thuộc Trung ương, nơi người bị kết án cư trú đ
+ể
+thực hiện cung cấp cho các Sở Tư pháp.
+3.
+Kiểm tra, phân loại thông tin lý lịch tư pháp do Viện Ki
+ể
+m sát nhân dân t
+ố
+i cao cung c
+ấ
+p
+Đối với thông tin lý lịch tư pháp c
+ủ
+a người Việt Nam phạm tội
+ở
+nước ngoài do Viện Ki
+ể
+m sát nhân dân t
+ố
+i cao cung c
+ấ
+p, Trung tâ
+m
+Lý lịch tư pháp qu
+ố
+c gia thực hiện th
+ủ
+tục dịch sang tiếng Việt và chứng thực theo quy định c
+ủ
+a pháp luật.
+Đ
+ố
+i với quy
+ế
+t định tạm đình chỉ chấp hành án phạt tù trong trường h
+ợ
+p kháng nghị theo thủ t
+ụ
+c giám đốc th
+ẩ
+m, tái th
+ẩ
+m do Viện Ki
+ể
+m sát nhân dân t
+ố
+i cao cung c
+ấ
+p, Trung tâm L
+ý
+lịch tư pháp qu
+ố
+c gia ti
+ế
+n hành phân loại theo các tỉnh, thành phố trực thuộc Trung ương, nơi người bị k
+ế
+t án cư trú đ
+ể
+thực hiện cung c
+ấ
+p cho các Sở Tư pháp.
+4.
+Sau khi ki
+ể
+m tra, phân loại các thông tin nhận được, Trung tâm L
+ý
+lịch tư pháp quốc gia thực hiện sao gửi các quyết
+định
+, giấy chứng nhận cho S
+ở
+Tư pháp theo quy định tại khoản 2 Điều 22 Luật Lý lịch tư pháp và khoản 2 Đi
+ề
+u 11 Thông tư s
+ố
+13/2011/TT-BTP
+. Trường h
+ợ
+p cung c
+ấ
+p nhi
+ề
+u thông tin lý lịch tư pháp thì Trung tâm Lý lịch tư pháp quốc
+g
+ia gửi kèm theo danh sách thôn
+g
+tin được cung cấp. Danh sách thôn
+g
+tin cần ghi rõ họ tên, loại thông tin, s
+ố
+văn bản, mã số Lý lịch tư pháp (nếu có).
+5.
+Đối với thông tin lý lịch tư pháp của người bị kết án mà không xác định được nơi thường trú hoặc nơi tạm trú do Sở Tư pháp, cơ quan Công an, Viện ki
+ể
+m sát nhân dân tối cao cung c
+ấ
+p, Trung tâm Lý lịch tư pháp qu
+ố
+c gia thực hiện lập Lý lịch tư pháp theo quy định tại
+Đ
+iều 11 Thông tư này hoặc thực hiện cập nhật thông tin bổ su
+ng
+vào Lý lịch tư pháp đã
+được
+lập theo quy định tại Điều 13 Thông tư này
+.
+Điều
+11. Lập Lý lịch tư pháp
+1.
+Việc lập L
+ý
+lịch tư pháp đ
+ố
+i với người bị Tòa án kết án k
+ể
+từ
+ngày
+01 tháng 7 năm 2010 được thực hiện như sau:
+a)
+Sở Tư pháp thực hiện lập Lý lịch tư pháp theo quy định tại khoản 1, khoản 3, khoản 4, khoản 5 Điều 26 Luật Lý lịch tư pháp trên cơ sở thông tin
+l
+ý lịch tư pháp do các cơ quan, t
+ổ
+chức cung c
+ấ
+p;
+b)
+Trung tâm Lý lịch tư pháp quốc gia thực hiện lập Lý lịch tư pháp theo quy định tại khoản 2, khoản 3, khoản 4, kho
+ả
+n 5 Điều 26 Luật Lý lịch tư pháp trên cơ sở thông tin do Sở Tư pháp và các cơ quan khác có liên quan cung c
+ấ
+p.
+2.
+Việc lập Lý lịch tư pháp đối với người bị Tòa án kết án tr
+ư
+ớc ngày 0
+1
+tháng 7 năm 2010 được thực hiện như sau:
+a)
+Trường hợp Sở Tư pháp nhận được thông tin lý lịch tư pháp của người bị Tòa án Việt Nam kết án trước ngà
+y
+01 tháng 7 năm 2010 như quyết định thi hành án hình sự, giấy chứn
+g
+nhận chấp hành xong án phạt tù, đặc xá, đại xá, giấy xác nhận kết quả thi hành án dân sự hoặc các thông tin lý lịch tư pháp khác có liên quan đến người bị kết án, nhưng chưa nhận được bản án có
+hiệu
+lực pháp luật thì Sở Tư pháp lập Lý lịch tư pháp trên cơ sở quyết định, giấy chứng nhận đã nhận được và ghi rõ nguồn thông tin để lập Lý lịch tư pháp. Đồng thời, Sở Tư pháp đề nghị Tòa án đã xét xử vụ án cung cấp bản án có hiệu lực pháp luật theo quy định tại đi
+ể
+m a khoản 1 Điều 4 của Thông tư liên tịch s
+ố
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+. Trên cơ sở bản án do Tòa án cung cấp, Sở Tư pháp thực hiện cập nhật b
+ổ
+sung những thông tin còn thi
+ế
+u vào Lý lịch tư pháp đ
+ã
+được lập;
+b)
+Trường hợp Trung tâm Lý lịch tư pháp qu
+ố
+c gia nhận được thông tin lý lịch tư pháp của người bị Tòa án Việt Nam kết án trước ngày 01 tháng 7 năm 2010 mà không xác định được nơi thường trú hoặc nơi tạm trú thì Trung tâm Lý lịch tư pháp quốc gia thực hiện lập Lý lịch tư pháp trên cơ sở quy
+ế
+t định, giấy chứng nhận theo quy định tại
+điểm
+a khoản này;
+c)
+Trường hợp kết quả tra cứu, xác minh của cơ quan công an, Tòa án, cơ quan có thẩm quyền thuộc Bộ Quốc phòng cho th
+ấ
+y người được c
+ấ
+p Phi
+ế
+u lý lịch tư pháp “có án tích”, nhưng trong cơ sở dữ liệu lý lịch tư pháp chưa có Lý lịch tư pháp của người đó, thì Trung tâm Lý lịch tư pháp qu
+ố
+c gia hoặc Sở Tư pháp nơi thực hiện cấp Phiếu lý lịch tư pháp tiến hành lập Lý lịch tư pháp trên cơ sở kết quả tra cứu, xác minh của cơ quan Công an, Tòa án. Đ
+ồ
+ng thời, Trung t
+â
+m Lý lịch tư pháp quốc gia hoặc S
+ở
+Tư pháp đ
+ề
+nghị Tòa án đã xét xử vụ án cung cấp bản án theo quy định tại đi
+ể
+m a khoản 1 Điều 4 Thông tư liên tịch s
+ố
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+. Trên cơ sở bản án do Tòa án cung cấp, Trung tâm Lý lịch tư pháp quốc gia hoặc Sở Tư pháp thực hiện
+b
+ổ
+sung những thông tin còn thiếu vào Lý lịch tư pháp đã được lập.
+3.
+Việc lập Lý lịch tư pháp trong trường hợp nhận được bản án phúc th
+ẩ
+m được thực hiện như sau
+:
+a)
+Trường hợp bản án phúc th
+ẩ
+m không ch
+ấ
+p nhận kháng cáo, kháng nghị và giữ nguyên bản án sơ thẩm thì Sở Tư pháp lập Lý lịch tư pháp trên cơ sở bản án sơ th
+ẩ
+m có hiệu lực pháp luật, đồng thời cập nhật cả bản án xét xử phúc th
+ẩ
+m vào Lý lịch tư pháp;
+b)
+Tr
+ườ
+ng hợp bản án phúc th
+ẩ
+m sửa bản án sơ th
+ẩ
+m thì Sở Tư pháp lập Lý lịch tư pháp trên cơ sở bản án phúc th
+ẩ
+m đồng thời cập nhật cả bản án xét xử sơ th
+ẩ
+m vào Lý lịch tư pháp;
+c)
+Trường hợp bản án phúc th
+ẩ
+m hủy án s
+ơ
+th
+ẩ
+m và chuy
+ể
+n h
+ồ
+sơ vụ án để điều tra lại hoặc xét xử lại thì Sở Tư pháp chưa lập Lý lịch tư pháp mà ch
+ờ
+bản án có hiệu lực pháp luật đ
+ể
+lập Lý lịch tư pháp;
+d) Trường hợp
+bản án
+p
+húc th
+ẩ
+m hủy bản án sơ th
+ẩ
+m và đình chỉ vụ án thì Sở Tư pháp không lập Lý lịch tư pháp;
+đ) Trường hợp nhận được quyết định đình chỉ xét xử phúc th
+ẩ
+m thì Sở Tư pháp lập Lý lịch tư pháp trên cơ sở bản án hình sự sơ th
+ẩ
+m có hiệu lực pháp luật;
+e)
+Mã s
+ố
+bản án của bả
+n
+án hình sự sơ th
+ẩ
+m có kháng cáo, kháng nghị cập nhật trong Lý lịch tư pháp được sử dụng theo m
+ã
+số của bản án hình sự phúc th
+ẩ
+m, thêm ký hiệu ST.
+Ví dụ: B
+ả
+n án hình sự phúc th
+ẩ
+m có mã s
+ố
+bản án trong Lý lịch tư pháp là 31HM2011/00001/01 thì bản án hình sự sơ th
+ẩ
+m có kháng cáo, kháng nghị có mã số bản án là 31HM2011/00001/01ST.
+4.
+Trường hợp nhận được bản án tuyên án tử hình nhưng chưa nhận được quy
+ế
+t định thi hành bản án hoặc quyết định thi hành án tử hình do Tòa án cung c
+ấ
+p thì Sở Tư pháp ti
+ế
+n hành lập Lý lịch tư pháp của n
+g
+ười bị kết án.
+5.
+Trường hợp nhận được b
+ả
+n án xét xử phúc th
+ẩ
+m, bản án tuyên án tử hình đ
+ố
+i với người bị kết án mà không xác định được nơi thường trú hoặc tạm trú thì Trung tâm Lý lịch tư pháp quốc gia thực hiện lập L
+ý
+lịch tư pháp theo quy định tại khoản 3, khoản 4 Điều này.
+Điều
+12. Trường hợp không lập Lý lịch tư pháp
+Trung tâm Lý lịch tư pháp qu
+ố
+c gia,
+Sở
+Tư pháp không lập L
+ý
+lịch tư pháp của người bị k
+ế
+t án trong nh
+ữ
+ng trường h
+ợ
+p sau đây:
+1.
+Nhận được quy
+ế
+t định đình chỉ việc chấp hành án phạt t
+ù
+trong trườn
+g
+h
+ợ
+p người đang ch
+ấ
+p hành án phạt tù chết, thông báo phạm nhân chết nhưng chưa nhận được bản án hoặc các
+quyết
+định, giấy chứng nhận khác có liên quan đến án tích của người đó.
+2.
+Nhận được bản án có hiệu lực pháp luật tuyên bị cáo vô tội hoặc tuyên miễn trách nhiệm hình sự.
+3.
+Nhận
+được
+quyết định thi hành bản án hoặc quyết định thi hành án tử hình nh
+ư
+ng chưa nhận được b
+ả
+n án hoặc các quyết định, giấy chứng nhận khác có liên quan đ
+ế
+n án tích của người đó.
+Điều
+13. Cập nhật thông tin lý lịch tư pháp bổ sung
+1.
+Sở Tư pháp thực hiện cập nhật thông tin b
+ổ
+sung vào Lý lịch tư pháp đã lập trên cơ sở các thông tin lý lịch tư pháp nhận được, cụ th
+ể
+như sau:
+a)
+Trường hợp nhận được thông tin lý lịch tư pháp theo quy định tại Điều 16, Điều 20, Điều 21, khoản 2 Điều 22 Luật Lý lịch tư pháp và Điều 13, kho
+ả
+n 3 Điều 15, khoản 4 Điều 16, Điều 17 Thôn
+g
+tư liên tịch số 04/20
+1
+2/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP và các thông tin lý lịch
+t
+ư pháp khác do Trun
+g
+tâm Lý lịch tư pháp quốc gia cung cấp, Sở Tư pháp thực hiện cập nhật thông tin b
+ổ
+sung vào Lý lịch tư pháp đã được
+l
+ập theo quy định tại Điều 27, Điều 28, Điều 29, khoản 1 Điều 30 và Điều 33 Luật Lý lịch tư pháp;
+b)
+Trường hợp bản án có thông tin về tiền án của người bị kết án và nội dung của tiền án chưa có trong Lý lịch tư pháp của người đó, Sở Tư pháp thực hiện cập nhật bổ sung thông tin của tiền án như một bản án
+t
+iếp theo vào Lý lịch tư pháp của người đó và ghi chú rõ là tiền án trong bản án nào. Đồng thời, Sở Tư pháp đề nghị Tòa án đã xét xử vụ án cung cấp bản án có liên quan theo quy định tại điểm a khoản 1 Điều 4 Thông tư liên tịch số
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+. Trên cơ sở bản án do Tòa án cung cấp, Sở Tư pháp thực hiện b
+ổ
+sung những thông tin còn thi
+ế
+u vào Lý lịch tư pháp của ngư
+ờ
+i bị kết án;
+c)
+Trường hợp Lý lịch tư pháp được lập trên cơ sở bản án hình sự phúc th
+ẩ
+m theo quy định tại khoản 3 Điều 11 Thông tư này, Sở Tư pháp b
+ổ
+sung những thông tin còn thi
+ế
+u của bản án hình sự phúc th
+ẩ
+m vào Lý lịch tư pháp của ngư
+ờ
+i bị k
+ế
+t án khi nhận được bản án hình sự sơ th
+ẩ
+m;
+d)
+Trường hợp nhận được quyết định giám đốc th
+ẩ
+m hoặc tái th
+ẩ
+m, Sở Tư pháp thực hiện cập nhật thông tin vào Lý lịch tư pháp như sau:
+Đối với quyết định giám đốc th
+ẩ
+m hoặc tái th
+ẩ
+m không chấp nhận kháng nghị và giữ nguyên bản án hoặc quyết định đã có hiệu lực pháp luật thì Sở Tư pháp ghi nội dung quyết định đó vào Lý
+l
+ịch tư pháp theo quy định tại đi
+ể
+m a khoản 4 Điều 6 và điểm c khoản 1 Điều 7 Thông tư số
+13/2011/TT-BTP.
+Đối với qu
+y
+ết định giám đốc th
+ẩ
+m hoặc tái thấm hủy bản án, quyết định đã có hiệu lực pháp luật và Lý lịch tư pháp của người bị k
+ế
+t án chỉ được lập trên
+cơ
+sở bản án hoặc quyết định bị hủy thì Lý lịch tư pháp của người đó được xóa bỏ trong cơ sở dữ liệu lý lịch tư pháp. Đồng thời, Sở Tư pháp căn cứ vào quyết định giám đốc thẩm hoặc tái th
+ẩ
+m đ
+ể
+xem xét, quyết định tiêu hủy hồ sơ lý lịch tư pháp bằng giấy và xóa bỏ dữ liệu lý lịch tư pháp điện tử của người đó theo quy định tại Điều 24 và khoản 2, khoản 3 Điều 26 Thông tư này.
+Trường hợp Lý lịch tư pháp được lập trên cơ sở nhiều bản án, quyết định thì thông tin về bản án, quyết định bị hủy trong Lý lịch tư pháp b
+ằ
+ng giấy được
+g
+ạch chéo và ghi rõ “xóa bỏ theo quy
+ế
+t định giám đ
+ố
+c th
+ẩ
+m” hoặc “xóa bỏ theo quyết định tái thẩm”; đối với dữ liệu lý lịch tư pháp điện tử th
+ì
+được xóa bỏ và ghi
+rõ
+"xóa bỏ theo quyết định giám đốc th
+ẩ
+m” hoặc “xóa bỏ theo quyết định tái th
+ẩ
+m”;
+đ) Trường h
+ợ
+p người yêu cầu cấp Phiếu lý lịch tư pháp đã có Lý lịch tư pháp và kết quả tra cứu, xác minh của cơ quan công an, Tòa án cho thấy người đó "có án tích” mà án tích này chưa có trong Lý lịch tư pháp của người đó thì S
+ở
+Tư pháp, nơi thực hiện cấp Phiếu lý lịch tư pháp thực hiện cập nhật thông tin đó vào Lý lịch tư pháp của người đó theo quy định tại đi
+ể
+m b khoản 1 Điều này;
+e)
+Trường h
+ợ
+p Sở Tư pháp nhận được qu
+y
+ết định thi hành án, quyết định đình chỉ
+p
+húc th
+ẩ
+m, quyết định ủy thác thi hành án, quy
+ế
+t định đình chỉ thi hành án thì cập nhật thông tin b
+ổ
+sung vào mục Quy
+ế
+t định thi hành bản án hình sự trong Lý lịch tư pháp theo mẫu số 01/TT-LLTP ban hành kèm theo Thông tư số
+13/2011/TT-BTP;
+g)
+Trường hợp nhận được quyết định t
+ổ
+ng hợp hình phạt, thông báo của giám thị trại giam, giám thị trại tạm giam về việc phạm nhân chết thì Sở Tư pháp cập nhật nội dung của thông báo này vào Lý lịch tư pháp của người bị kết án
+.
+Đ
+ồ
+ng thời, Sở Tư pháp căn cứ vào quy
+ế
+t định đình chỉ việc ch
+ấ
+p hành án phạt tù do Tòa án cun
+g
+cấp đ
+ể
+xem xét, quy
+ế
+t định tiêu hủ
+y
+hồ sơ lý lịch tư pháp b
+ằ
+ng gi
+ấ
+y của người đó theo quy định tại Điều 24 Thông tư này;
+h)
+Trường h
+ợ
+p nhận được quyết định của Chủ tịch nước về việc ân gi
+ả
+m án tử hình thì Sở Tư pháp cập nhật nội dung của qu
+y
+ết định này vào mục Quy
+ế
+t định ân giảm án phạt tử hình trong L
+ý
+lịch tư pháp của người bị kết án;
+i)
+Trường hợp Sở Tư pháp nhận được quyết định thi hành án dân sự thì cập nhật thông tin b
+ổ
+sung vào mục Quyết định thi hành án phạt tiền, án phạt tịch thu tài sản, án phí và nghĩa vụ dân sự khác tại phần Tình trạng thi hành án trong Lý lịch tư pháp của n
+g
+ười đó;
+k) Sở Tư pháp thực hiện cung c
+ấ
+p thông tin lý lịch tư pháp b
+ổ
+sung cho Trung tâm Lý lịch tư pháp qu
+ố
+c
+gi
+a trong thời hạn 05 ngày làm việc, k
+ể
+từ ngày hoàn thành việc cập nhật thông tin.
+2.
+Trung tâm Lý lịch tư pháp quốc
+gi
+a thực hiện cập nhật thông tin b
+ổ
+sung vào Lý lịch tư pháp đã
+l
+ập theo quy định tại khoản 1 Điều này trên
+c
+ơ sở thông tin do
+Sở
+Tư pháp và các
+cơ
+quan có liên quan cun
+g
+cấp.
+-
+Trư
+ờ
+ng h
+ợ
+p nhận được văn bản thông báo về việc thi hành án phạt trục xu
+ấ
+t, quyết định tạm đình chỉ chấp hành án phạt tù trong trường h
+ợ
+p kháng nghị theo thủ tục giám đốc th
+ẩ
+m, tái th
+ẩ
+m thì Trung tâm Lý lịch tư pháp quốc gia cập nhật nội dung của văn bản thông báo, quyết định tạm đình chỉ vào Lý lịch tư pháp của người bị kết án.
+Trường h
+ợ
+p côn
+g
+dân Việt Nam đ
+ã
+có Lý lịch tư pháp mà sau đó nhận được trích lục bản án hoặc trích
+l
+ục án tích của người đó do Viện ki
+ể
+m sát nhân dân t
+ố
+i cao cung cấp thì Trung tâm Lý lịch tư pháp quốc gia cập nhật thông tin v
+ề
+trích lục bản án hoặc trích lục án tích như một bản án tiếp theo vào Lý lịch tư pháp của người đó.
+Trường hợp nhận được thông báo về quyết định đặc xá, đại xá, miễn, giảm hình phạt của nước chuy
+ể
+n giao đối với người đang chấp hành hình phạt tù từ nước ngoài v
+ề
+Việt Nam thì Trung tâm Lý lịch tư pháp quốc gia cập nhật thông tin về việc đặc xá, đại xá, miễn, giảm hình phạt vào Lý lịch tư pháp của người bị kết án theo quy định tại Điều 27 và khoản 2 Điều 30 Luật Lý lịch tư pháp.
+Điều
+14. Xử lý thông tin về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã
+1.
+Sở Tư pháp thực hiện tiếp nhận, cung cấp thông tin về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp,
+h
+ợ
+p tác xã theo quy định tại khoản 3 Điều 37 Luật Lý lịch tư pháp, Điều 11, Điều 14 Thông tư liên tịch số
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+. Trường hợp người bị Tòa án c
+ấ
+m đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã là người nước ngoài và không có n
+ơ
+i cư trú tại Việt Nam thì Sở Tư pháp gửi thông tin lý lịch tư pháp của người đó cho Trung tâm Lý lịch tư pháp quốc gia.
+2.
+Sở Tư pháp thực hiện lập Lý lịch tư pháp của người bị cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác x
+ã
+theo quy định tại khoản 1 Điều 38 Luật Lý lịch tư pháp, Điều 14 Nghị định số
+111/2010/NĐ-CP
+. Trường hợp người bị Tòa án cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã là người nước ngoài và không có nơi cư trú tại Việt Nam thì Trung tâm Lý lịch tư pháp quốc gia thực hiện lập Lý lịch tư pháp trên c
+ơ
+sở quy
+ế
+t định tuyên bố phá sản của Tòa án.
+3.
+Trường hợp người bị Tòa án cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã đã có Lý lịch tư pháp thì S
+ở
+Tư pháp b
+ổ
+sung thông tin cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, h
+ợ
+p tác xã vào Lý lịch tư pháp của người đó theo quy định tại khoản 2 Điều 38 Luật Lý lịch tư pháp.
+4.
+Trường h
+ợ
+p hết thời hạn không được thành lập, quản lý doanh nghiệp, hợp tác xã theo quyết định tuyên bố phá sản của Tòa án thì thông tin v
+ề
+việc cá nhân không đư
+ợ
+c thành lập, quản lý doanh nghiệp, h
+ợ
+p tác xã trong Lý lịch tư pháp bằng giấy của người đó được gạch chéo và ghi rõ “đã h
+ế
+t thời hạn c
+ấ
+m”; đ
+ố
+i với d
+ữ
+liệu lý lịch tư pháp điện tử thì được xóa bỏ và ghi rõ “đã hết thời hạn c
+ấ
+m”.
+Điều
+15. Tạo lập dữ liệu lý lịch tư pháp điện tử
+1.
+Dữ
+l
+iệu lý lịch tư pháp điện tử là dữ liệ
+u
+được s
+ố
+hóa từ văn bản chứa thông tin lý lịch tư pháp và dữ liệu được tạo lập, chuy
+ể
+n đ
+ổ
+i từ thông tin lý lịch tư pháp điện tử do các cơ quan, t
+ổ
+chức cung cấp cho Trung tâm Lý lịch tư pháp quốc gia và Sở Tư pháp theo đúng tiêu chu
+ẩ
+n của d
+ữ
+liệu lý lịch tư pháp điện tử.
+2.
+Dữ liệu lý lịch tư pháp điện tử bao gồm: Lý lịch tư pháp được tạo lập bằng ph
+ầ
+n mềm chuyên dụng (sau đây gọi là Lý lịch tư pháp điện tử) và thông tin lý lịch tư pháp điện tử bảo đảm tiêu chuẩn của d
+ữ
+liệu lý lịch tư pháp điện tử theo quy định tại khoản 3 của Điều này.
+Đối với thông tin
+l
+ý lịch tư pháp điện tử chưa bảo đảm phù hợp với tiêu chu
+ẩ
+n của dữ liệu lý lịch tư pháp điện tử, Trung tâm Lý lịch tư pháp
+quốc gia
+, Sở Tư pháp có nhiệm vụ thực hiện việc chu
+ẩ
+n hóa và chuy
+ể
+n đ
+ổ
+i dữ
+l
+iệu sang dạng dữ liệu lý lịch tư pháp điện tử.
+3.
+Dữ liệu lý lịch tư pháp điện tử bảo đảm các tiêu chuẩn sau đây:
+a)
+Nội dung, cấu trúc và kiểu thông tin của dữ liệu lý
+l
+ịch tư pháp điện tử phải phù h
+ợ
+p với nội dung các bi
+ể
+u mẫu theo quy định của Luật Lý lịch tư pháp, Thông tư số
+13/2011/TT-BTP,
+Thông tư liên tịch số
+04/2012/TTLT-BTP-TANDTC-VKSNDTC-BCA-BQP
+và các v
+ă
+n bản khác quy định chi tiết, hướng
+dẫ
+n thi hành Luật Lý lịch tư pháp;
+b)
+Dữ liệu lý lịch tư pháp điện tử phải th
+ố
+ng nh
+ấ
+t, phù hợp với tiêu chu
+ẩ
+n, quy chu
+ẩ
+n kỹ thuật về công nghệ thông tin;
+c)
+Dữ liệu lý lịch tư pháp điện tử phải bảo đảm được truy cập và kết xuất đ
+ể
+thuận tiện trong việc liên kết, tích hợp, trao đ
+ổ
+i, cung cấp thông tin lý lịch tư pháp với các cơ sở dữ
+l
+iệu khác có liên quan.
+4.
+D
+ữ
+liệu lý lịch tư pháp điện tử được tạo lập tại Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp b
+ằ
+ng phần mềm chuyên dụng và được tập h
+ợ
+p, sắp x
+ế
+p theo nguyên t
+ắ
+c cá th
+ể
+hóa người có Lý lịch tư pháp.
+Điều
+16. Cập nhật thông tin lý lịch tư pháp bổ sung vào Lý lịch tư pháp điện tử
+1.
+Người làm công tác lý lịch tư pháp thực hiện cập nhật thông tin lý lịch tư pháp b
+ổ
+sung vào Lý lịch tư pháp điện tử đã được tạo lập trong
+cơ
+sở dữ liệu lý lịch tư pháp.
+2.
+Việc cập nhật thông tin lý lịch tư pháp b
+ổ
+sung vào Lý lịch tư pháp điện tử được thực hiện theo quy định tại Đi
+ề
+u 13 Thông tư này.
+3.
+Thông tin lý lịch tư pháp b
+ổ
+sung được cập nhật vào L
+ý
+lịch tư pháp điện tử phải bảo đảm các tiêu chu
+ẩ
+n của dữ liệu lý lịch tư pháp điện tử theo quy định tại khoản 3 Điều 15 Thông tư này.
+4.
+Việc chỉnh sửa dữ liệu đã được cập nhật vào dữ liệu lý lịch tư pháp điện t
+ử
+chỉ
+được
+thực hiện khi có sự phê duyệt của Thủ trưởng cơ quan quản lý cơ sở dữ liệu
+l
+ý lịch tư pháp hoặc người được ủy quyền.
+Điều
+17. Lập hồ sơ lý lịch tư pháp bằng giấy
+1. "
+H
+ồ
+sơ lý lịch tư pháp bằng giấy
+"
+bao gồm L
+ý
+lịch tư pháp của cá nhân, các văn bản có chứa thôn
+g
+ti
+n
+lý lịch tư pháp do các cơ quan, t
+ổ
+chức cung c
+ấ
+p và các văn bản khác có liên quan đến cá nhân người có Lý lịch tư pháp
+n
+hư quyết định thay đ
+ổ
+i, cải chính hộ tịch, gi
+ấ
+y chứng tử, kết quả xác minh điều kiện đương nhiên được xóa án tích, được tập hợp và đưa vào hồ sơ theo ngu
+y
+ên tắc phân loại, sắp xếp thành hồ sơ của từng cá nhân.
+2.
+Sau khi Lý lịch tư pháp đã được lập, người làm công tác lý lịch tư pháp có nhiệm vụ lập h
+ồ
+sơ lý lịch tư pháp bằng giấy đ
+ể
+lưu trữ vào cơ sở dữ liệu
+l
+ý lịch tư pháp, Lý lịch tư pháp đã lập phải được đóng dấu của cơ quan quản lý
+cơ sở
+d
+ữ
+liệu lý lịch tư pháp ở
+góc
+bên trái, phía trên, nơi ghi tên cơ quan lập Lý lịch tư pháp. Lý lịch tư pháp có nhiều tờ th
+ì
+phải được đóng dấu giáp
+l
+ai.
+3.
+Tài liệu trong hồ sơ lý lịch tư pháp b
+ằ
+ng giấy được sắp xếp theo th
+ứ
+tự như sau:
+a)
+Danh mục tài liệu;
+b)
+Lý lịch tư pháp;
+c)
+Các văn bản có chứa thông tin lý lịch tư pháp do các cơ quan, t
+ổ
+chức cung cấp cho Trung tâm Lý lịch tư pháp quốc gia và
+Sở
+Tư pháp;
+d)
+Các văn bản khác có liên quan.
+4.
+Các văn bản quy định tại đi
+ể
+m b, điểm c, đi
+ể
+m d khoản 3 Điều này được sắp x
+ế
+p theo thứ tự thời gian nhận được văn bản, đánh số tờ, bắt đầu từ tờ số 01 cho đến tờ cuối cùng
+.
+Trường hợp b
+ổ
+sung thêm số tờ của Lý lịch tư pháp trong quá trình cập nhật thông tin bổ sung thì đánh số trùng với số tờ trước đó của Lý lịch tư pháp và thêm chữ cái a, b, c....Việc đánh s
+ố
+tờ phải rõ ràng, chính xác, đánh bằng bút chì đen, mềm và cách mép bên phải, phía trên tờ gi
+ấ
+y 1 c
+m
+.
+5.
+Hồ sơ lý lịch tư pháp bằng giấy được lập phải
+được
+đánh số lưu trữ hồ sơ. Số lưu trữ hồ sơ được đánh từ 01 đến n theo thứ tự thời gian đưa hồ sơ b
+ằ
+ng giấy vào lưu trữ, không quay vòng theo năm.
+6.
+Danh mục tài liệu được lập theo mẫu ban hành kèm theo Thông tư này (mẫu số 01/TT-BTP), bao gồm những thông tin sau: số thứ tự, tên văn bản, số hiệu văn bản, tờ số, ngày lưu văn bản, người lưu văn bản.
+Ví dụ: Hồ sơ lý lịch tư pháp gồm Lý lịch tư pháp gồm 03 trang, tờ s
+ố
+01, 02, 03 và
+Q
+uyết định thi hành án hình phạt tù gồm 01 trang, tờ số 04, sau đó Lý lịch tư pháp được b
+ổ
+sung thêm 02 tờ thì Danh mục tài liệu được ghi như sau:
+STT
+Tên văn bản
+Số hiệu văn bản
+T
+ờ
+số
+Ngày lưu
+Người lưu
+1
+Lý lịch tư pháp
+31HM2011/00001
+01, 02, 03
+2
+Quyết định thi hành án hình phạt tù
+01/QĐ-THA
+04
+3
+Lý lịch
+tư pháp
+31HM2011/00001
+03a, 03b
+7.
+Bìa hồ sơ lý lịch tư pháp theo mẫu ban hành kèm theo Thông tư này (mẫu số 02/TT-BTP), bao gồm những thông tin sau: Tên cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp; mã số Lý lịch tư pháp; số lưu trữ h
+ồ
+sơ; họ và tên người có Lý lịch tư pháp; ngày, tháng, năm sinh; số Ch
+ứ
+ng minh nhân dân hoặc hộ chiếu; nơi thường trú; n
+ơ
+i tạm trú.
+Thông tin trên bìa hồ sơ lý lịch tư pháp phải ghi rõ ràng bằng bút dạ mực đen, không viết tắt, họ và tên của người có Lý lịch tư pháp viết bằng chữ in hoa, các mục khác viết chữ thườn
+g
+, mục ngày, tháng, năm sinh dùng d
+ấ
+u gạch ngang.
+8.
+Hồ sơ lý lịch tư pháp bằng giấy phải được lập và đưa vào lưu trữ trong thời hạn 10 ngày làm việc kể từ ngày hoàn thành việc lập Lý lịch tư pháp; trường h
+ợ
+p Trung tâm Lý lịch tư pháp quốc gia nhận được Lý lịch tư pháp do Sở Tư pháp cung cấp thì thời hạn là 20 ngày, k
+ể
+từ ngày nhận được Lý lịch tư pháp đó.
+Điều
+18. Bổ sung tài liệu vào hồ sơ lý lịch tư pháp bằng giấy
+1.
+Sau khi cập nhật thông tin lý lịch tư pháp b
+ổ
+sung vào Lý lịch tư pháp đã được lập trong dữ liệu lý lịch tư pháp điện tử, người làm công tác lý
+l
+ịch tư pháp có trách nhiệm b
+ổ
+sung các văn bản có chứa thông tin lý lịch tư pháp b
+ổ
+sung vào hồ sơ lý lịch tư pháp bằng giấy.
+2.
+Khi b
+ổ
+sung tài liệu vào hồ sơ lý lịch tư pháp bằng giấy, người làm công tác lý lịch tư pháp thực hiện đánh số tờ của tài liệu đối với các văn bản có chứa thông tin lý lịch tư pháp b
+ổ
+sung theo quy định tại khoản 4 Điều 17 và ghi vào Danh mục tài liệu theo quy định tại khoản 6 Điều 17 của Thông tư này. Việc b
+ổ
+sung tài liệu vào h
+ồ
+sơ lý lịch tư pháp bằng giấy phải được sự phê duyệt của người có th
+ẩ
+m quyền.
+Trong quá trình b
+ổ
+sung tài liệu vào hồ sơ
+l
+ý lịch tư pháp bằng giấy, người làm công tác lý lịch tư pháp có trách nhiệm bảo qu
+ả
+n hồ sơ, không được làm m
+ấ
+t, hư hỏng, thay đ
+ổ
+i tài
+l
+iệu có trong h
+ồ
+sơ.
+3.
+Khi người bị k
+ế
+t án đã ch
+ấ
+p hành xon
+g
+bản án và thông tin v
+ề
+việc chấp hành xong bản án được cập nhật vào Lý lịch tư pháp điện tử thì người làm công tác lý lịch tư pháp có nhiệm vụ in toàn bộ phần thông tin v
+ề
+tình trạng thi hành bản án đã được cập nhật, b
+ổ
+sung đ
+ể
+đưa vào h
+ồ
+sơ
+l
+ý
+l
+ịch tư pháp b
+ằ
+ng gi
+ấ
+y của người đó.
+4.
+Trường hợp b
+ổ
+sung, đính chính thông tin v
+ề
+cá nhân hoặc thông tin v
+ề
+bản án trong Lý lịch tư pháp điện tử thì người làm công tác lý lịch tư pháp in phần thông tin cá nhân hoặc thông tin về bản án đã được chỉnh sửa đ
+ể
+b
+ổ
+sung vào h
+ồ
+sơ lý lịch tư pháp b
+ằ
+ng gi
+ấ
+y của người đó kèm theo các văn bản chứa thông tin b
+ổ
+sung, đính chính. Việc b
+ổ
+sung thông tin phải có sự xác nhận, phê duyệt của người có thẩm quyền.
+Điều
+19. Hiệu chỉnh thông tin lý lịch tư pháp trong dữ liệu lý lịch tư pháp điện tử và hồ sơ lý lịch tư pháp bằng giấy
+1.
+Khi có sự sai lệch về nội dung giữa dữ liệu lý lịch tư pháp điện tử và hồ sơ lý lịch tư pháp bằng giấy thì Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp phải tiến hành ki
+ể
+m tra, xác minh đ
+ể
+hiệu chỉnh cho phù hợp. Văn bản có chứa thôn
+g
+tin lý lịch tư pháp do các cơ quan, t
+ổ
+chức cung c
+ấ
+p và các giấy t
+ờ
+khác c
+ó
+liên quan như quyết định thay đ
+ổ
+i, cải chính hộ tịch, gi
+ấy
+chứng tử, k
+ế
+t quả xác minh điều kiện đương nhiên được xóa án tích có giá trị là văn bản g
+ố
+c đ
+ể
+đ
+ố
+i chi
+ế
+u và hiệu chỉnh thông tin.
+2.
+Trong trường h
+ợ
+p S
+ở
+Tư pháp ti
+ế
+n hành hiệu chỉnh đ
+ố
+i với Lý lịch tư pháp đã cung c
+ấ
+p cho Trung tâm Lý lịch tư pháp qu
+ố
+c gia thì sau khi hiệu ch
+ỉ
+nh phải có văn bản thông báo v
+ề
+việc hiệu chỉnh đó gửi cho Trung tâm Lý lịch tư pháp quốc gia.
+3.
+Trong trường hợp Trung tâm Lý lịch tư pháp qu
+ố
+c gia phát hiện sự sai lệch thông tin lý lịch tư pháp do Sở Tư pháp gửi thì phải thông báo b
+ằ
+ng văn bản đ
+ể
+Sở Tư pháp hiệu chỉnh cho phù hợp.
+Điều
+20. Tiếp nhận, xử lý thông tin thay đổi, cải chính hộ tịch, chứng tử
+1.
+Thông tin thay đ
+ổ
+i, cải chính hộ tịch, giấy chứng tử được ghi vào S
+ổ
+tiếp nhận riêng và được xử lý, phân loại, sắp x
+ế
+p, lưu trữ đ
+ể
+phục vụ công tác kiểm tra, đối chi
+ế
+u, xác minh thông tin v
+ề
+nhân thân của người c
+ó
+Lý lịch tư pháp.
+2.
+Trường hợp xác định được thông tin v
+ề
+nhân thân trong Lý lịch tư pháp của cá nhân có sự thay đ
+ổ
+i, cải chính thì Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp tiến hành cập nhật thông tin trong Lý lịch tư pháp của người đó đúng với thông tin mới về thay đ
+ổ
+i, cải chính hộ tịch và ghi rõ trong mục ghi chú thông tin về thay đ
+ổ
+i, cải chính hộ tịch.
+3.
+Trường hợp nhận được giấy chứng tử của người đã có Lý lịch tư pháp, Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp thực hiện ghi chú vào Lý lịch tư pháp điện tử của người đó và xem xét, quy
+ế
+t định loại bỏ, tiêu hủy h
+ồ
+sơ lý lịch tư pháp bằng giấy theo quy định tại Điều 24 Thông tư này.
+M
+ục
+2
+LƯU TRỮ VÀ BẢO VỆ HỒ SƠ LÝ LỊCH TƯ PHÁP BẰNG GIẤY
+Điều
+21. Giao nhận hồ sơ lý lịch tư pháp bằng giấy
+1.
+Hồ sơ lý lịch tư pháp b
+ằ
+ng giấy chỉ được đưa vào lưu trữ trong cơ sở dữ liệu lý lịch tư pháp khi
+được
+lập và ghi đúng theo quy định tại Đi
+ề
+u 17 Thông tư này.
+2.
+Người làm công tác lý lịch tư pháp có trách nhiệm bàn giao hồ sơ lý
+lị
+ch tư pháp b
+ằ
+ng giấy cho người được phân công làm nhiệm vụ lưu trữ h
+ồ
+sơ lý lịch tư pháp b
+ằ
+ng giấy (sau đây gọi là người làm công tác lưu trữ). Trường hợp giao nhiều
+hồ sơ
+thì người làm công tác lý lịch tư pháp phải lập danh sách h
+ồ
+sơ lý lịch tư pháp để đối chiếu khi giao nhận. Danh sách hồ sơ lý lịch tư pháp bao gồm: số thứ tự, họ và tên ngư
+ờ
+i có Lý lịch tư pháp, mã số Lý lịch tư pháp.
+Việc giao nhận hồ sơ phải được ký xác nhận giữa bên giao và bên nhận.
+3.
+Người làm công tác lưu trữ có trách nhiệm sau đây:
+a)
+Tiếp nhận hồ sơ, kiểm tra hồ sơ, đối chiếu giữa danh mục tài liệu với tài liệu có trong hồ sơ lý lịch tư pháp bằng giấy;
+b)
+Vào s
+ổ
+lưu trữ hồ sơ lý lịch tư pháp bằng giấy
+.
+S
+ổ
+l
+ưu
+trữ bao gồm những thông tin sau: mã số Lý lịch tư pháp, số thứ tự lưu trữ, họ và tên người có Lý lịch tư pháp, ngày đưa hồ sơ vào lưu trữ trong cơ sở dữ liệu lý lịch tư pháp.
+4.
+Trường hợp người làm công tác lý lịch tư pháp kiêm nhiệm công tác lưu trữ hồ sơ lý lịch tư pháp bằng giấy th
+ì
+có trách nhiệm vào s
+ổ
+l
+ưu
+trữ h
+ồ
+sơ lý lịch tư pháp bằng giấy theo quy định tại đi
+ể
+m b khoản 3 Điều này và phải có ký xác nhận của người phụ trách trực tiếp.
+Điều
+22. Sắp xếp, rà soát, thống kê hồ sơ lý lịch tư pháp bằng giấy
+1.
+Hồ sơ lý lịch tư pháp b
+ằ
+ng giấy được sắp xếp vào tủ hoặc giá chuyên
+dụng theo thứ tự số lưu trữ hồ sơ được quy định tại khoản 5 Điều 17 Thông tư này.
+2.
+Ngăn tủ hoặc giá lưu trữ hồ sơ phải ghi các thông tin sau:
+a)
+Tên cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp;
+b)
+Từ Hồ sơ số... đến Hồ sơ số...
+3.
+Định kỳ h
+ằ
+ng tháng hoặc khi có yêu c
+ầ
+u, người làm công tác lưu tr
+ữ
+h
+ồ
+sơ lý lịch tư pháp b
+ằ
+ng giấy có nhiệm vụ tiến hành rà soát, thống kê số lượng hồ sơ lý lịch tư pháp; trường h
+ợ
+p phát hiện có sự chênh lệch giữa số lượng hồ sơ lý lịch tư pháp b
+ằ
+ng giấy với s
+ổ
+lưu trữ hồ sơ lý lịch tư pháp bằng giấy hoặc phát hiện h
+ồ
+sơ bị m
+ấ
+t, hư hỏng thì phải báo cáo với lãnh đạo cấp trên trực tiếp đ
+ể
+có biện pháp xử lý kịp thời.
+Điều
+23. Giao nhận hồ sơ lý lịch tư pháp bằng giấy để bổ sung tài liệu
+1.
+Trườn
+g
+hợp c
+ầ
+n b
+ổ
+sung tài liệu vào hồ sơ lý lịch tư pháp bằng giấ
+y
+theo quy định tại Điều 18 Thông tư này, người làm công tác l
+ý
+lịch tư pháp yêu c
+ầ
+u người làm công tác lưu trữ bàn giao hồ sơ lý lịch tư pháp đ
+ể
+b
+ổ
+sung tài liệu.
+Trường h
+ợ
+p cần bổ sung nhiều hồ sơ thì người làm công tác l
+ý
+lịch tư pháp thực hiện lập danh sách hồ sơ lý lịch tư pháp cần b
+ổ
+sung đ
+ể
+đối chiếu khi
+g
+iao, nhận. Danh sách h
+ồ
+sơ lý lịch tư pháp bằng giấ
+y
+c
+ầ
+n b
+ổ
+sung bao gồm: số lưu tr
+ữ
+; mã số Lý lịch tư pháp; họ và tên người có Lý lịch tư pháp.
+2.
+Người làm côn
+g
+tác lưu trữ có trách nhiệm tìm kiếm hồ sơ lý lịch tư pháp cần b
+ổ
+sung và bàn giao cho ngư
+ờ
+i có yêu cầu.
+Việc giao, nhận h
+ồ
+sơ l
+ý
+lịch tư pháp phải được ký xác nhận giữa b
+ê
+n
+gi
+ao, bên nhận và ghi r
+õ
+ngày giao, nhận.
+3.
+Sau khi hoàn thành việc b
+ổ
+sung hồ sơ, ngư
+ờ
+i làm công tác lý lịch tư pháp có nhiệm vụ bàn giao hồ sơ đã b
+ổ
+sung cho người làm công tác lưu trữ. Việc bàn giao
+hồ sơ
+đã b
+ổ
+sung phải được ký xác nhận giữa bên giao, bên nhận.
+4.
+Khi nhận lại hồ sơ l
+ý
+lịch tư pháp bằng giấy đã
+được
+bổ sung thông tin, người làm công tác lưu trữ có
+nhiệm vụ
+s
+ắ
+p xếp hồ sơ lý lịch tư pháp bằng giấy vào đún
+g
+vị trí của hồ sơ đó trong kho lưu trữ.
+Điều
+24. Tiêu hủy hồ sơ lý lịch tư pháp bằng giấy
+1.
+H
+ồ
+sơ lý lịch tư pháp b
+ằ
+ng giấy được tiêu hủy nếu thuộc một trong nh
+ữ
+ng trường h
+ợ
+p sau đây:
+a)
+Người có Lý lịch tư pháp chết thuộc trường hợp quy định tại đi
+ể
+m g khoản 1 Điều 13 và khoản 3 Điều 20 Thông tư này;
+b)
+Lý lịch tư pháp của người bị kết án chỉ được lập trên cơ s
+ở
+bản án tuyên duy nh
+ấ
+t về một tội mà tội phạm đó được xóa bỏ theo quy định của pháp
+l
+uật hình sự;
+c)
+Lý lịch tư pháp của người bị kết án chỉ được lập trên cơ sở bản án, quyết định bị h
+ủ
+y theo quyết định giá
+m
+đốc thẩm, tái thẩm theo quy định tại
+điểm
+d khoản 1 Điều 13 Thông tư này;
+d)
+Lý lịch tư pháp của người bị tuyên án tử hình và Trung tâm L
+ý
+lịch tư pháp quốc gia, Sở Tư pháp nhận được quyết định thi hành án tử hình do T
+ò
+a án cung cấp;
+đ) Lý lịch tư pháp chỉ được lập trên cơ sở quyết định tuyên b
+ố
+phá sản của Tòa án, trong đó có nội dung cấm cá nhân thành lập, quản lý doanh nghiệp,
+hợp tác xã
+và đã hết thời hạn cấm thành lập, quản lý doanh nghiệp h
+ợ
+p tác xã theo quyết định tuyên bố phá sản của Tòa án.
+2.
+Việc tiêu hủy hồ sơ lý lịch tư pháp bằng giấy
+được
+ti
+ế
+n hành như sau:
+a)
+Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp, nơi có h
+ồ
+sơ lý lịch tư pháp bằng giấy cần tiêu hủy có trách nhiệm lập danh sách h
+ồ
+sơ lý lịch tư pháp bằng giấy c
+ầ
+n tiêu hủy;
+b)
+Giám đốc Trung tâm Lý lịch tư pháp quốc gia, Giám đốc Sở Tư pháp quyết định việc thành lập Hội đ
+ồ
+ng xác định giá trị hồ sơ lý lịch tư pháp b
+ằ
+ng giấy cần tiêu hủy (sau đây gọi là Hội đồng xác định giá trị hồ sơ). Thành ph
+ầ
+n Hội đồng gồm có Phó Giám đốc Trung tâm Lý lịch tư pháp quốc gia/Phó Giám đốc Sở Tư pháp; lãnh đạo phòng; người làm công tác lý lịch tư pháp và người làm công tác lưu trữ hồ sơ lý lịch tư pháp;
+c)
+Giám đốc Trung tâm Lý lịch tư pháp quốc gia, Giám đốc Sở Tư pháp quyết định việc tiêu hủ
+y
+hồ sơ lý lịch tư pháp bằng giấy trên cơ sở văn bản th
+ẩ
+m định c
+ủ
+a Hội đồng xác định giá trị hồ sơ;
+d)
+Việc tiêu hủy hồ sơ lý lịch tư pháp b
+ằ
+ng giấy phải được lập thành biên bản.
+3.
+Việc tiêu hủy hồ sơ lý lịch tư pháp bằng giấy phải được lập thành hồ sơ và được lưu tr
+ữ
+tại Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp nơi có hồ sơ lý lịch tư pháp bằng giấy đ
+ã
+tiêu h
+ủy
+trong thời hạn 20 năm k
+ể
+từ ngày tiêu hủy hồ sơ đó. Hồ sơ tiêu hủy hồ sơ lý lịch tư pháp bằng giấy gồm có:
+a)
+Quy
+ế
+t định thành lập Hội đ
+ồ
+ng xác định giá trị hồ sơ;
+b)
+Danh sách hồ sơ lý lịch tư pháp bằng giấy cần tiêu hủy;
+c)
+Văn bản th
+ẩ
+m định của Hội đ
+ồ
+ng xác định giá trị h
+ồ
+sơ;
+d)
+Quyết định tiêu h
+ủy
+hồ sơ lý lịch tư pháp bằng giấy;
+đ) Biên bản tiêu h
+ủy
+hồ sơ lý lịch tư pháp bằng giấy.
+4.
+Mã số Lý lịch tư pháp của hồ sơ lý lịch tư pháp bằng giấy đã bị hủy không được dùng cho bản Lý lịch tư pháp được lập mới.
+5.
+Sau khi tiêu hủy h
+ồ
+sơ lý lịch tư pháp bằng giấy, Sở Tư pháp có nhiệm vụ gửi văn bản thông báo về việc tiêu hủy kèm theo danh sách hồ sơ lý lịch tư pháp đã tiêu hủy cho Trung tâm Lý lịch tư pháp quốc gia
+.
+Điều
+25. Trách nhiệm bảo vệ hồ sơ lý lịch tư pháp bằng giấy
+Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp có trách nhiệm tổ chức thực hiện các biện pháp bảo vệ hồ sơ lý lịch tư pháp bằng giấy theo quy định tại khoản 1, khoản 2 Điều 23 Nghị định số
+111/2010/NĐ-CP,
+cụ thể như sau:
+1.
+B
+ố
+trí kho lưu trữ hồ sơ lý lịch tư pháp bằng giấy theo nh
+ữ
+ng yêu cầu sau:
+a)
+Vị trí phòng kho bảo quản tránh nơi ẩm thấp hoặc chịu tác động trực ti
+ế
+p của ánh sáng mặt trời;
+b)
+Phòng kho bảo quản phải bảo đảm chắc chắn, phòng chống xâm nhập, hư hạ
+i
+do con người hoặc tự nhiên gâ
+y
+ra;
+c)
+Môi trường trong phòng kho bảo quản phải bảo đảm sạch sẽ, thoáng mát. Môi trường trong kho phải duy trì ở nhiệt độ 20°
+C
+(± 2°C) và độ
+ẩ
+m 50% (± 5 %); độ chi
+ế
+u sáng trong kho bảo quản h
+ồ
+sơ từ 50-80 lux; không khí trong kho phải được lưu thông với tốc độ khoảng 5m/gi
+â
+y;
+d)
+Diện tích kho lưu trữ phù hợp với s
+ố
+lượng hồ sơ l
+ý
+lịch tư pháp b
+ằng
+giấy đưa vào lưu trữ và điều kiện thực tế.
+2.
+Bố trí trang thiết bị đ
+ể
+phục vụ việc lưu trữ hồ sơ lý lịch tư pháp bằng giấy, cụ th
+ể
+như sau:
+a)
+Tủ hoặc giá lưu trữ chuyên dụng thiết kế phù h
+ợ
+p với điều kiện của cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp và bảo đảm thuận tiện cho việc lưu trữ, sử dụng và khai thác hồ sơ
+l
+ý lịch tư pháp bằng giấy;
+b)
+Túi hồ sơ có bìa theo mẫu bìa hồ sơ ban hành kèm theo Thông tư này;
+c)
+Các phương tiện, thiết bị phòng cháy, chữa cháy
+được
+thực hiện theo các tiêu chu
+ẩ
+n hiện hành do Nhà nước quy định.
+3.
+T
+ổ
+chức thực hiện các biện pháp kỹ thuật nhằm bảo quản hồ sơ l
+ý
+lịch tư pháp bằng giấy trong kho lưu tr
+ữ
+theo qu
+y
+định như sau:
+a)
+Dùng thông gió, dùn
+g
+hóa chất hút
+ẩ
+m hoặc dùng máy hút
+ẩ
+m đ
+ể
+chống
+ẩ
+m cho
+hồ sơ lý lịch
+tư pháp bằng giấy;
+b)
+Thường xuyên vệ sinh tài liệu. Khi phát hiện thấy nấm mốc, mối, mọt phải cách
+l
+y tài liệu đó và phun, quét, chải chất chống n
+ấ
+m mốc vào bìa hồ s
+ơ.
+Định kỳ 2 năm khử trùng trong kho một lần để ngăn chặn mối, mọt, côn trùng vào kho.
+4.
+Thực hiện tu b
+ổ
+, phục chế hồ sơ
+lý l
+ịch tư pháp theo quy định của pháp luật lưu trữ khi h
+ồ
+sơ bị hư, hỏng do mối, mọt và các nguyên nhân khác.
+M
+ục
+3
+LƯU TRỮ VÀ BẢO VỆ DỮ LIỆU LÝ LỊCH TƯ PHÁP ĐIỆN TỬ
+Điều
+26. Lưu trữ và xóa bỏ dữ liệu lý lịch tư pháp điện tử
+1.
+Dữ liệu lý lịch tư pháp điện tử chỉ được đưa vào lưu trữ tại cơ sở dữ
+l
+iệu
+l
+ý lịch tư pháp khi được sự phê duyệt của người có thẩm quyền về tính chính xác, đầy đủ của thông tin theo quy định của Luật Lý
+l
+ịch tư pháp và các văn bản quy định chi tiết, hướng dẫn thi hành.
+2.
+Dữ liệu lý lịch tư pháp điện tử được xóa bỏ trong cơ sở dữ liệu
+l
+ý
+l
+ịch tư pháp trong các trường hợp quy định tại đi
+ể
+m b, c, d, đ khoản 1 Điều 24 Thông tư này. Mã số Lý lịch tư pháp của dữ liệu lý lịch tư pháp điện tử đã được xóa b
+ỏ
+không được dùng cho bản Lý lịch tư pháp được lập mới.
+3.
+Việc xóa bỏ dữ liệu lý lịch tư pháp điện tử phải được sự phê duyệt của Thủ trưởng cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp hoặc người được ủy quy
+ề
+n.
+4.
+Sau khi xóa bỏ dữ liệu lý lịch tư pháp điện tử, Sở Tư pháp có nhiệm vụ gửi v
+ă
+n bản thông báo về việc xóa bỏ dữ liệu lý lịch tư pháp điện tử cho Trung tâm Lý lịch tư pháp qu
+ố
+c gia.
+Điều
+27. Yêu cầu về bảo vệ dữ liệu lý lịch tư pháp điện tử
+1.
+Dữ liệu lý lịch tư pháp điện tử phải được bảo vệ trước sự xâm nhập trái phép của các nhân tố bên ngoài và sự xâm nhập, tấn công của vi rút, mã độc và ph
+ầ
+n m
+ề
+m độc hại.
+2.
+Dữ liệu lý lịch tư pháp điện tử phải được bảo vệ, bảo đảm không bị tha
+y
+đổi, sao chép, tiết lộ hoặc có hành vi khác đe dọa đến an toàn, an ninh thông tin.
+3.
+Trang thiết bị, hệ thống mạng phục vụ hoạt động quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp phải được đảm bảo an toàn, vận hành thông suốt.
+4.
+Mọi tác nghiệp đ
+ố
+i với cơ sở dữ liệu lý lịch tư pháp phải được lưu v
+ế
+t và s
+ẵ
+n sàng cho việc ki
+ể
+m tra, giám sát kh
+i
+c
+ầ
+n thi
+ế
+t.
+Điều
+28. Kiểm soát truy cập, sao lưu dự phòng dữ liệu lý lịch tư pháp điện tử
+1.
+Cơ sở dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp phải được thi
+ế
+t lập chức năng ki
+ể
+m soát truy cập, cảnh báo, ngăn chặn người truy cập trái phép vào dữ liệu lý lịch tư pháp điện tử.
+2.
+Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp có trách nhiệm thực hiện quản trị cơ sở dữ liệu lý lịch tư pháp trong phạm vi quy
+ề
+n hạn theo quy định, tạo tài khoản và phân quy
+ề
+n truy cập phù hợp tới từng chức năng trong ph
+ầ
+n m
+ề
+m và phù h
+ợ
+p với nhiệm vụ, quy
+ề
+n hạn của người làm công tác
+l
+ý lịch tư pháp; thực hiện các biện pháp xác thực, lưu vết khi có truy cập cơ sở dữ liệu lý lịch tư pháp.
+3.
+Dữ
+l
+iệu
+l
+ý lịch tư pháp điện tử phải được sao lưu dự phòng nhằm mục đích bảo vệ, khôi phục dữ liệu lý lịch tư pháp điện tử theo những nguyên tắc sau đây:
+a)
+Bảo đảm tính toàn vẹn và đ
+ầ
+y đủ của dữ liệu lý lịch tư pháp điện tử được sao lưu;
+b)
+Phân loại theo thời gian sao lưu, phương pháp sao lưu và thời gian ki
+ể
+m tra phục h
+ồ
+i hệ th
+ố
+ng;
+c)
+Dữ liệu lý lịch tư pháp điện tử sao lưu phải được lưu trữ riêng biệt và được thường xuyên ki
+ể
+m tra đ
+ể
+bảo đảm sẵn sàng cho việc sử dụng;
+d)
+T
+ổ
+chức, cá nhân không được phép khai thác, sử dụng dữ liệu lý lịch tư pháp điện tử sao lưu nếu không có sự đồng ý bằng văn bản của Thủ trưởng cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp hoặc người được ủy quy
+ề
+n; trường h
+ợ
+p phát h
+i
+ện có rủi ro hoặc nguy cơ xảy ra rủi ro với dữ liệu lý lịch tư pháp điện tử phải báo cáo ngay cho Thủ trư
+ở
+ng cơ quan quản lý
+c
+ơ sở dữ liệu lý lịch tư pháp hoặc người được ủ
+y
+quy
+ề
+n đ
+ể
+có biện pháp xử lý, khắc phục;
+đ) Việc sao lưu dữ liệu lý lịch tư pháp điện tử được thực hiện thường xuyên, ít nh
+ấ
+t vào cuối ngày làm việc.
+Chương
+III
+SỬ DỤNG VÀ KHAI THÁC CƠ SỞ DỮ LIỆU LÝ LỊCH TƯ PHÁP
+Mục
+1
+MỤC ĐÍCH, ĐỐI TƯỢNG, PHƯƠNG THỨC, THẨM QUYỀN SỬ DỤNG VÀ KHAI THÁC CƠ SỞ DỮ LIỆU LÝ LỊCH TƯ PHÁP
+Điều
+29. Mục đích sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+Việc sử dụng và khai thác cơ s
+ở
+dữ
+l
+iệu lý
+l
+ịch tư pháp nh
+ằ
+m phục vụ các mục đích sau đây:
+1.
+Phục vụ công tác cấp Phiếu l
+ý
+lịch tư pháp theo yêu cầu của cá nhân, c
+ơ
+quan, t
+ổ
+chức.
+2.
+Cung cấp thông tin lý lịch tư pháp cho các cơ quan, tổ ch
+ứ
+c có liên quan theo quy định của Luật Lý lịch tư pháp.
+3.
+Phục vụ công tác thống kê, báo cáo về lý lịch tư pháp.
+Điều
+30. Đối tượng sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+Cơ quan quản lý cơ s
+ở
+dữ liệu lý lịch tư pháp, người làm công tác l
+ý
+lịch tư pháp có quyền sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp theo thẩm quyền, phạm vi chức trách, nhiệm vụ được giao.
+Điều
+31. Phương thức sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+1.
+Trung tâm Lý lịch tư pháp quốc gia, Sở Tư pháp sử dụng và khai thác dữ liệu lý lịch tư pháp điện tử thông qua phần mềm chuyên dụng.
+2.
+Trung tâm Lý lịch tư pháp qu
+ố
+c gia,
+Sở
+Tư pháp sử dụng và khai thác h
+ồ
+sơ lý lịch tư pháp bằng giấy thông qua nghiệp vụ tra cứu, tìm kiếm hồ sơ được lưu trữ.
+Điều
+32. Thẩm quyền của Trung tâm Lý lịch tư pháp quốc gia và Sở Tư pháp trong sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp
+1.
+Trung tâm Lý lịch tư pháp quốc gia có th
+ẩ
+m quyền sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp tại Trung tâm Lý lịch tư pháp quốc gia và tại các Sở
+Tư pháp
+.
+Trường h
+ợ
+p thực hiện việc sao chép dữ liệu lý lịch tư pháp điện tử trong
+cơ sở
+d
+ữ
+liệu lý lịch tư pháp tại Sở Tư pháp, Trung tâm Lý lịch tư pháp quốc gia phải thông báo cho Sở Tư pháp.
+Trung tâm Lý lịch tư pháp quốc gia có quyền yêu cầu
+Sở
+Tư pháp tra cứu, cung c
+ấ
+p thông tin h
+ồ
+sơ lý
+l
+ịch tư pháp bằng giấy trong cơ sở dữ liệu lý
+l
+ịch tư pháp.
+2.
+Sở Tư pháp có thẩm quyền sử dụng và khai thác cơ sở dữ liệu lý
+l
+ịch tư pháp tại Sở Tư pháp và có quyền yêu cầu Trung tâm Lý lịch tư pháp qu
+ố
+c gia, Sở Tư pháp khác cung c
+ấ
+p thông tin trong cơ sở dữ liệu lý lịch tư pháp đ
+ể
+phục vụ hoạt động quản
+l
+ý lý lịch tư pháp.
+3.
+Yêu cầu cung cấp thông tin có thể gửi qua mạng máy tính hoặc qua bưu điện.
+M
+ục
+2
+SỬ DỤNG VÀ KHAI THÁC HỒ SƠ LÝ LỊCH TƯ PHÁP BẰNG GIẤY
+Điều
+33. Yêu cầu sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy
+1.
+Việc sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy phải bảo đảm đúng mục đích, phạm vi, quy
+ề
+n hạn được giao
+.
+2.
+Khi sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy, người làm công tác lý lịch tư pháp phải có văn bản yêu cầu.
+3.
+Việc sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy chỉ được thực hiện khi có sự phê duyệt của Thủ trưởng cơ quan quản lý cơ sở dữ
+l
+iệu lý lịch tư pháp hoặc người được ủy quyền.
+4.
+Việc sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy phải được ghi vào s
+ổ
+giao, nhận hồ sơ lý lịch tư pháp bằng giấy.
+Điều
+34. Trách nhiệm của người làm công tác lý lịch tư pháp trong sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy
+1.
+Bảo vệ, bảo quản h
+ồ
+sơ, không đ
+ể
+rách nát, hư hỏng, thất lạc hoặc làm lộ bí mật nội dung hồ sơ, tài liệu trong quá trình sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy.
+2.
+Không được tự ý sao chụp, thay đổi, rút tài liệu lưu trữ khi chưa được Thủ trưởng cơ quan quản lý cơ sở dữ liệu lý lịch tư pháp hoặc người được ủy quyền phê duyệt.
+Điều
+35. Trình tự, thủ tục sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy
+1.
+Trường h
+ợ
+p cần sử dụng và khai thác hồ sơ lý lịch tư pháp bằng giấy, người làm công tác lý lịch tư pháp có văn bản yêu cầu. Văn bản yêu cầu sử dụng và khai thác h
+ồ
+sơ lý lịch tư pháp bằng giấy phải được Thủ trư
+ở
+ng đơn vị hoặc ngư
+ờ
+i được ủy quyền phê duyệt.
+2.
+Người làm công tác lưu trữ thực hiện tìm kiếm hồ sơ lý lịch tư pháp bằng giấy sau khi có v
+ă
+n bản yêu cầu đã được phê duyệt và bàn giao hồ sơ cho người có yêu cầu.
+3.
+Việc giao nhận hồ sơ lý lịch tư pháp đ
+ể
+sử dụng và khai thác phải được ký xác nhận giữa bên giao, bên nhận trong số giao nhận hồ
+sơ
+lý lịch tư pháp bằng giấy và ghi rõ ngày giao nhận.
+4.
+Người làm công tác lý lịch tư pháp có trách nhiệm hoàn trả hồ sơ lý lịch tư pháp sau khi thực hiện xong nhiệm vụ, Thời hạn hoàn trả hồ sơ không quá 05 ngày làm việc, k
+ể
+từ ngày nhận hồ sơ, trừ
+trường hợp
+đặc biệt có sự cho phép của Thủ trưởng đơn vị hoặc người được ủy quyền.
+5.
+Người làm công tác lưu tr
+ữ
+có nhiệm vụ ki
+ể
+m tra
+hồ sơ
+lý lịch tư pháp được hoàn trả. Trường h
+ợ
+p phát hiện có sự sửa chữa, t
+ẩ
+y xóa, làm thay đ
+ổ
+i, mất tài liệu trong hồ sơ, người làm công tác
+l
+ưu trữ phải lập biên bản và báo cáo lãnh đạo đơn vị xử lý.
+Việc hoàn trả hồ sơ sau khi sử dụng và khai thác phải được ký xác nhận theo quy định tại khoản 3 Đi
+ề
+u này.
+M
+ục
+3
+SỬ DỤNG VÀ KHAI THÁC DỮ LIỆU LÝ LỊCH TƯ PHÁP ĐIỆN TỬ
+Điều
+36. Yêu cầu sử dụng và khai thác dữ liệu lý lịch tư pháp điện tử
+1.
+Việc sử dụng và khai thác dữ liệu l
+ý
+lịch tư pháp điện tử phải bảo đảm đ
+ú
+ng mục đích, phạm vi, quyền hạn được giao.
+2.
+Việc sử dụn
+g
+và khai thác dữ liệu l
+ý
+lịch tư pháp điện tử đ
+ể
+cung c
+ấ
+p thông tin theo yêu c
+ầ
+u của cá nhân, cơ quan, t
+ổ
+chức chỉ được thực hiện khi có sự phê duyệt của Thủ trưởng
+cơ
+quan quản lý
+c
+ơ sở dữ liệu lý lịch tư pháp hoặc người được ủy quyền.
+3.
+Việc s
+ử
+dụng và khai thác dữ liệu lý lịch tư pháp điện tử phải được lưu vết trên ph
+ầ
+n mềm chuyên dụng nhằm phục vụ hoạt động rà soát, đối chiếu, thống kê, báo cáo.
+Điều
+37. Trách nhiệm của người làm công tác lý Iịch tư pháp trong sử dụng và khai thác dữ liệu lý lịch tư pháp điện tử
+1.
+Người làm công tác lý lịch tư pháp chỉ được sử dụng và khai thác d
+ữ
+liệu lý lịch tư pháp điện tử trong phạm vi nhiệm vụ, qu
+y
+ền hạn được giao theo phân quyền truy cập vào cơ sở dữ liệu lý lịch tư pháp.
+2.
+Người làm công tác lý lịch tư pháp chịu trách nhiệm bảo đảm bí mật tài khoản được c
+ấ
+p; sử dụng tài khoản đúng mục đích; khi phát hiện có lỗi hoặc sự c
+ố
+phải báo cáo ngay với Bộ phận quản trị hệ thống để kịp thời ngăn chặn, xử l
+ý
+.
+3.
+Trường hợp phát hiện d
+ữ
+liệu có sai lệch, mất hoặc thiếu thông tin, người làm công tác lý lịch tư pháp có trách nhiệm thông báo cho Lãnh đạo cơ quan, đơn vị hoặc người được ủy quy
+ề
+n đ
+ể
+có biện pháp kịp thời khắc phục chỉnh sửa, b
+ổ
+sung thông tin trong cơ sở dữ liệu lý lịch tư pháp.
+4.
+Trường h
+ợ
+p người làm công tác lý lịch tư pháp liên quan đến quản lý, s
+ử
+dụng và khai thác dữ liệu l
+ý
+lịch tư pháp điện tử chấm dứt hoặc thay đ
+ổ
+i công việc thì phải cam k
+ế
+t bảo mật thông tin, bàn giao tài khoản truy cập cơ s
+ở
+dữ liệu lý lịch tư pháp. Việc cam kết và bàn giao tài khoản phải được lập thành văn bản. Bộ phận quản trị hệ th
+ố
+ng có trách nhiệm thực hiện biện pháp xử lý đ
+ố
+i với tài khoản đã được bàn giao sau khi có sự cho phép của Thủ trưởng cơ quan quản l
+ý
+cơ s
+ở
+dữ liệu lý lịch tư pháp hoặc người được ủy quyền.
+Điều
+38. Trình tự, thủ tục sử dụng và khai thác dữ liệu lý lịch tư pháp điện tử
+1.
+Sau khi nhận được đề nghị tra cứu thông tin đã được phê duyệt của người có thẩm quyền, người làm công tác lý lịch tư pháp sử dụng tài khoản để truy cập, tra cứu, tìm ki
+ế
+m dữ liệu lý lịch tư pháp điện tử.
+2.
+K
+ế
+t quả tra cứu dữ liệu lý lịch tư pháp điện tử được th
+ể
+hiện bằng văn bản và có xác nhận của người đã thực hiện tra cứu, tìm ki
+ế
+m.
+Trường hợp cung cấp thông tin, k
+ế
+t quả tra cứu qua mạng máy tính thì k
+ế
+t quả tra cứu phải có xác thực bằng chữ ký s
+ố
+.
+3.
+Việc sử dụng và khai thác dữ liệu lý lịch tư pháp điện t
+ử
+được lưu v
+ế
+t thông qua phần mềm chuyên dụng đ
+ể
+phục hoạt động ki
+ể
+m tra, giám sát khi c
+ầ
+n thi
+ế
+t.
+Chương
+IV
+ĐIỀU KHOẢN THI HÀNH
+Điều
+39. Hiệu lực thi hành
+1.
+Thông tư này có hiệu lực k
+ể
+từ ngày 01 tháng 4 năm 2013.
+2.
+Trong quá trình thực hiện, n
+ế
+u có vướng m
+ắ
+c, các cơ quan, đơn vị, cá nhân có liên quan phản ánh kịp thời v
+ề
+Bộ Tư pháp đ
+ể
+nghiên cứu sửa đ
+ổ
+i, b
+ổ
+sung cho phù hợp./.

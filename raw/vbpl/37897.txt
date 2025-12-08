@@ -1,0 +1,95 @@
+# ItemID: 37897
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T11:08:43.538004
+#============================================================
+
+THÔNG TƯ
+Quy định định mức kinh tế - kỹ thuật tạo lập cơ sở dữ liệu tài liệu lưu trữ
+__________________
+Căn cứ Luật Lưu trữ số
+01/2011/QH13
+ngày 11 tháng 11 năm 2011;
+Căn cứ Nghị định số
+01/2013/NĐ-CP
+ngày 03 tháng 01 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật lưu trữ;
+Căn cứ Nghị định số
+61/2012/NĐ-CP
+ngày 10 tháng 8 năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ;
+Bộ trưởng Bộ Nội vụ ban hành Thông tư quy định định mức kinh tế - kỹ thuật tạo lập cơ sở dữ liệu tài liệu lưu trữ,
+Điều
+1. Phạm vi điều chỉnh
+Thông tư này quy định định mức kinh tế - kỹ thuật tạo lập cơ sở dữ liệu tài liệu lưu trữ đối với tài liệu lưu trữ nền giấy và dữ liệu tài liệu lưu trữ số ở dạng thô.
+Điều
+2. Đối tượng áp dụng
+Thông tư quy định định mức kinh tế - kỹ thuật tạo lập cơ sở dữ liệu tài liệu lưu trữ áp dụng tại các Lưu trữ cơ quan và Lưu trữ lịch sử.
+Điều
+3. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+1. Tạo lập cơ sở dữ liệu (CSDL) là quá trình thu thập, chuyển đổi các tài liệu/dữ liệu gốc sang các đơn vị dữ liệu số để lưu trữ dưới dạng điện tử và nhập các thông tin cần thiết vào CSDL theo thiết kế, yêu cầu của các phần mềm quản lý CSDL tài liệu lưu trữ.
+2. Dữ liệu tài liệu lưu trữ ở dạng thô là dữ liệu ở dạng số được chuyển từ tài liệu lưu trữ bằng phương pháp chụp, quét ảnh để lưu trữ trên máy tính cùng với dữ liệu tài liệu lưu trữ khác.
+3. Dữ liệu đặc tả là những thông tin mô tả các đặc tính của dữ liệu như nội dung, định dạng, chất lượng, điều kiện và các đặc tính khác nhằm tạo thuận lợi cho quá trình tìm kiếm, truy nhập, quản lý và lưu trữ dữ liệu.
+4. Xây dựng dữ liệu đặc tả là công việc xây dựng các trường thông tin và nội dung các trường thông tin mô tả về dữ liệu được số hóa trong CSDL phục vụ tìm kiếm, khai thác, sử dụng nội dung dữ liệu, đáp ứng mục tiêu và yêu cầu sử dụng dữ liệu.
+5. Phiếu tin là biểu mẫu được thiết kế trên cơ sở thông tin đầu vào của CSDL.
+6. Nhập dữ liệu là công việc đưa các dữ liệu vào CSDL để quản lý và khai thác, sử dụng.
+7. Chuẩn hóa và chuyển đổi dữ liệu là công việc chuyển đổi dữ liệu dạng số sang dạng có cùng cấu trúc thiết kế với CSDL.
+8. Định mức kinh tế kỹ thuật tạo lập CSDL tài liệu lưu trữ là quy định các mức hao phí cần thiết về lao động, thiết bị, vật tư văn phòng phẩm để hoàn thành một đơn vị khối lượng công việc liên quan tới tạo lập CSDL tài liệu lưu trữ đã chỉnh lý.
+Điều
+4. Nội dung định mức kinh tế - kỹ thuật tạo lập CSDL tài liệu lưu trữ
+1. Định mức lao động tạo lập CSDL tài liệu lưu trữ (T
+sp
+) bao gồm thời gian lao động hao phí để xử lý 01 trang tài liệu được tính bằng tổng của định mức lao động công nghệ (T
+cn
+), định mức lao động phục vụ (T
+pv
+) và định mức lao động quản lý (T
+ql
+): T
+sp
+= T
+cn
++ T
+pv
++ T
+ql
+.
+a) Định mức lao động tạo lập CSDL tài liệu lưu trữ đối với tài liệu chưa biên mục phiếu tin và chưa số hóa quy định tại Phụ lục I đính kèm.
+b) Định mức lao động đối với công việc biên mục phiếu tin tài liệu tiếng nước ngoài được tính tăng với hệ số 1,5 so với định mức lao động quy định tại Phụ lục I.
+c) Định mức lao động chuẩn hóa, chuyển đổi dữ liệu và số hóa tài liệu lưu trữ đối với tài liệu đã biên mục phiếu tin và chưa số hóa tài liệu quy định tại Phụ lục II đính kèm.
+d) Định mức lao động đối với bước công việc số hóa tài liệu trong trường hợp tài liệu có tình trạng vật lý kém và khổ giấy của tài liệu khác khổ A4, được tính tăng với hệ số k so với định mức lao động quy định tại các Phụ lục I, II, cụ thể:
+- Đối với tài liệu có tình trạng vật lý kém (nấm, mốc, ố vàng, chữ mờ, rách, thủng, dính bết): k
+1
+= 1,2;
+- Đối với tài liệu có kích thước khác A4: k
+2
+.
++ Tài liệu khổ A
+3
+: (k
+2
+) = 2;
++ Tài liệu khổ A
+2
+: (k
+2
+) = 4;
++ Tài liệu khổ A
+1
+: (k
+2
+) = 8;
++ Tài liệu khổ A
+0
+: (k
+2
+) = 16.
+đ) Định mức lao động chuẩn hóa và chuyển đổi dữ liệu tài liệu lưu trữ đối với tài liệu đã biên mục phiếu tin và số hóa quy định tại Phụ lục III đính kèm.
+e) Định mức lao động các bước công việc lập kế hoạch, xây dựng tài liệu hướng dẫn tạo lập CSDL tài liệu lưu trữ của một phông lưu trữ quy định tại Phụ lục IV đính kèm.
+2. Định mức trang thiết bị, vật tư văn phòng phẩm tạo lập CSDL tài liệu lưu trữ quy định tại Phụ lục V đính kèm.
+Điều
+5. Hiệu lực thi hành
+Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 8 năm 2014.
+Điều
+6. Trách nhiệm thi hành
+Các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Thông tư này.
+Các cơ quan, tổ chức khác được áp dụng Thông tư này để thực hiện việc tạo lập CSDL tài liệu lưu trữ.
+Trong quá trình thực hiện, nếu phát sinh vướng mắc, đề nghị phản ánh về Bộ Nội vụ để nghiên cứu, sửa đổi, bổ sung cho phù hợp./.

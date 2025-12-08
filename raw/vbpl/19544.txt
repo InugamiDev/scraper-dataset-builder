@@ -1,0 +1,39 @@
+# ItemID: 19544
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T06:33:17.464085
+#============================================================
+
+QUYẾT ĐỊNH CỦA BỘ TRƯỞNG BỘ BƯU CHÍNH, VIỄN THÔNG
+Về việc ban hành Tiêu chuẩn Ngành
+BỘ TRƯỞNG BỘ BƯU CHÍNH, VIỄN THÔNG
+Căn cứ Pháp lệnh Chất lượng hàng hóa ngày
+04/01/2000
+;
+Căn cứ Nghị định số
+90/2002/NĐ-CP
+ngày
+11/11/2002
+của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Bưu chính, Viễn thông;
+Căn cứ Quyết định số
+27/2001/QĐ-TCBĐ
+ngày
+09/01/2001
+của Tổng cục Bưu điện (nay là Bộ Bưu chính, Viễn thông) về việc xây dựng, ban hành và công bố tiêu chuẩn trong ngành Bưu điện;
+Theo đề nghị của Vụ trưởng Vụ Khoa học - Công nghệ,
+QUYẾT ĐỊNH:
+Điều 1.
+Ban hành kèm theo Quyết định này 04 Tiêu chuẩn Ngành:
+1. Thiết bị điện thoại không dây (loại kéo dài thuê bao) – Yêu cầu kỹ thuật, Mó s? TCN 68-143: 2003;
+2. Thiết bị đầu cuối viễn thông – Yêu cầu an toàn điện, Mã số TCN 68-190: 2003;
+3. Tương thích điện từ (EMC) - Thiết bị viễn thông – Yêu cầu chung về phát xạ, Mã số TCN 68-191: 2003.
+4. Tương thích điện từ (EMC) - Thiết bị thông tin vô tuyến điện – Yêu cầu chung về tương thích điện từ, Mó số TCN 68-192: 2003.
+Điều 2.
+Các tiêu chuẩn nêu ở Điều 1 được áp dụng thay thế các Tiêu chuẩn Ngành tương ứng:
+1. Thiết bị điện thoại không dây (loại kéo dài thuê bao) – Yêu cầu kỹ thuật, Mã số TCN 68-143: 2000;
+2. Thiết bị đầu cuối viễn thông – Yêu cầu an toàn điện, Mã số TCN 68-190: 2000;
+3. Tương thích điện từ (EMC) - Thiết bị viễn thông – Yêu cầu chung về phát xạ, Mã số TCN 68-191: 2000.
+4. Tương thích điện từ (EMC) - Thiết bị thông tin vô tuyến điện – Yêu cầu chung về tương thích điện từ, Mã số TCN 68-192: 2000.
+Điều 3.
+Hiệu lực bắt buộc áp dụng các tiêu chuẩn nêu ở Điều 1 sau 15 ngày kể từ ngày ký Quyết định này.
+Điều 4.
+Chánh văn phòng, Vụ trưởng Vụ Khoa học - Công nghệ, thủ trưởng các đơn vị chức năng, các đơn vị trực thuộc Bộ Bưu chính, Viễn thông và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành quyết định này.

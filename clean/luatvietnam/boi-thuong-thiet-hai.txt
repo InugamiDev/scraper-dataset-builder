@@ -1,29 +1,3 @@
-Điều mà nhiều thí sinh tự do đang thắc mắc là muốn trúng tuyển vào các trường đại học thì phải làm thế nào? Thắc mắc trên sẽ được giải đáp trong bài viết về thí sinh tự do thi lại đại học 2020 dưới đây.
-Thí sinh tự do chưa đỗ tốt nghiệp THPT
-Đối với thí sinh tự do chưa đỗ tốt nghiệp trung học phổ thông (THPT) phải đăng ký dự thi tốt nghiệp sau đó mới sử dụng kết quả đó để xét tuyển vào các trường đại học hoặc đăng ký dự thi theo kỳ thi do từng trường tổ chức.
-* Hồ sơ đăng ký dự thi tốt nghiệp THPT
-Theo điểm b khoản 2 Điều 13 Quy chế thi tốt nghiệp THPT ban hành kèm theo Thông tư
-15/2020/TT-BGDĐT
-, hồ sơ đăng ký dự thi đối với người đã học xong chương trình THPT nhưng chưa thi tốt nghiệp THPT hoặc đã thi nhưng chưa đỗ tốt nghiệp ở những năm trước gồm:
-- 02 Phiếu đăng ký dự thi giống nhau.
-- Bản chính hoặc bản sao học bạ THPT hoặc học bạ giáo dục thường xuyên cấp THPT hoặc phiếu kiểm tra của người học theo hình thức tự học đối với giáo dục thường xuyên do Hiệu trưởng trường phổ thông cấp.
-- Các giấy chứng nhận hợp lệ để được hưởng chế độ ưu tiên, khuyến khích (nếu có), bản sao sổ hộ khẩu để được hưởng chế độ ưu tiên liên quan đến nơi đăng ký hộ khẩu thường trú.
-- 02 ảnh cỡ 4 x 6 cm.
-- Giấy xác nhận của trường phổ thông nơi thí sinh học lớp 12 hoặc nơi thí sinh đăng ký dự thi về xếp loại học lực đối với những học sinh xếp loại kém về học lực.
-- Bản sao Bằng tốt nghiệp trung học cơ sở.
-- Giấy xác nhận điểm bảo lưu (nếu có) do Hiệu trưởng trường phổ thông nơi thí sinh đã dự thi năm trước xác nhận.
-* Nơi nộp hồ sơ
-Theo điểm b khoản 1 Điều 13 Quy chế thi tốt nghiệp THPT ban hành kèm theo Thông tư 15/2020/TT-BGDĐT, thí sinh tự do nộp hồ sơ đăng ký dự thi tại địa điểm do Sở Giáo dục và Đào tạo quy định.
-Thí sinh tự do cần theo dõi thông tin trên trang web của Sở Giáo dục và Đào tạo tỉnh/thành phố nơi mình thường trú để biết nơi nộp hồ sơ.
-Thí sinh tự do thi lại đại học 2020 như thế nào? (Ảnh minh họa)
-Thí sinh tự do đã đỗ tốt nghiệp THPT
-Với các thí sinh đã có bằng tốt nghiệp THPT từ những năm trước thì chủ động đăng ký tham gia kỳ thi tuyển sinh do trường đại học tự tổ chức hoặc sử dụng kết quả thi, học bạ để tham gia xét tuyển. Các hình thức tuyển sinh đại học phổ biến, gồm:
-- Xét tuyển kết quả thi tốt nghiệp THPT.
-- Xét kết quả học bạ THPT.
-- Tham gia kiểm tra đánh giá năng lực.
-- Sử dụng các chứng chỉ ngoại ngữ quốc tế.
-- Các phương thức xét khác như phỏng vấn.
-- Phối hợp một số phương thức trên.
-Trên đây là quy định về thí sinh tự do thi lại đại học 2020. Phương thức tuyển sinh đại học năm 2020 do các trường đại học tự quyết định nên thí sinh phải chủ động theo dõi trên trang web của các trường mà mình muốn dự tuyển. Để biết các quy định về kỳ thi 2020 quý phụ huynh và các sĩ tử hãy xem
-tại đây
-.
+version https://git-lfs.github.com/spec/v1
+oid sha256:7bcb798db22575bb599e1e8be6ed06d9d4df9a934e1577992eb93e2154a6b5e6
+size 3644

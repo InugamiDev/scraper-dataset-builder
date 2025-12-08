@@ -1,0 +1,16 @@
+{
+  "downloaded_ids": [
+    "Bo-luat-dan-su-2015-296215",
+    "Bo-luat-hinh-su-2015-296211",
+    "Bo-luat-to-tung-hinh-su-2015-296220",
+    "Luat-Nha-o-2023-586367"
+  ],
+  "discovered_urls": [],
+  "last_updated": "2025-12-06T21:06:19.223881",
+  "stats": {
+    "checked": 19,
+    "downloaded": 4,
+    "skipped": 0,
+    "failed": 15
+  }
+}

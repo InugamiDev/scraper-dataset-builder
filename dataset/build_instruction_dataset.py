@@ -532,6 +532,130 @@ def generate_qa_from_templates() -> List[Dict]:
     return []
 
 
+def generate_qa_from_articles(articles: List[Dict], max_examples: int = 50) -> List[Dict]:
+    """
+    Generate QA examples by extracting key information from legal articles.
+
+    Creates instruction-tuning examples where:
+    - instruction: Question about the document's content
+    - input: Context from the document
+    - output: Answer extracted from the document
+
+    Args:
+        articles: List of article dicts with 'content', 'source', 'filename'
+        max_examples: Maximum number of examples to generate
+
+    Returns:
+        List of QA instruction examples
+    """
+    examples = []
+
+    # Question templates based on document content patterns
+    qa_patterns = [
+        {
+            "trigger": "Điều 1",
+            "instruction": "Theo văn bản pháp luật dưới đây, Điều 1 quy định nội dung gì?",
+        },
+        {
+            "trigger": "quyền",
+            "instruction": "Văn bản này quy định những quyền gì? Liệt kê các quyền chính được đề cập.",
+        },
+        {
+            "trigger": "nghĩa vụ",
+            "instruction": "Theo văn bản pháp luật này, các nghĩa vụ được quy định bao gồm những gì?",
+        },
+        {
+            "trigger": "điều kiện",
+            "instruction": "Văn bản này quy định những điều kiện gì? Tóm tắt các điều kiện chính.",
+        },
+        {
+            "trigger": "thủ tục",
+            "instruction": "Thủ tục được quy định trong văn bản này bao gồm những bước nào?",
+        },
+        {
+            "trigger": "xử phạt",
+            "instruction": "Các hình thức xử phạt được quy định trong văn bản này là gì?",
+        },
+        {
+            "trigger": "BÊN A",
+            "instruction": "Đây là mẫu hợp đồng gì? Các bên trong hợp đồng có những quyền và nghĩa vụ gì?",
+        },
+        {
+            "trigger": "Căn cứ",
+            "instruction": "Văn bản này được ban hành dựa trên những căn cứ pháp lý nào?",
+        },
+    ]
+
+    random.shuffle(articles)
+
+    for article in articles:
+        if len(examples) >= max_examples:
+            break
+
+        content = article['content']
+        if len(content) < 500:
+            continue
+
+        # Find matching patterns and generate questions
+        for pattern in qa_patterns:
+            if pattern['trigger'] in content and len(examples) < max_examples:
+                # Extract relevant section (up to 2000 chars for context)
+                excerpt = content[:2000]
+
+                # Generate answer by extracting key points
+                answer = generate_answer_from_content(content, pattern['trigger'])
+
+                if answer and len(answer) > 100:
+                    examples.append({
+                        "instruction": pattern['instruction'],
+                        "input": excerpt + ("..." if len(content) > 2000 else ""),
+                        "output": answer,
+                    })
+                    break  # One example per article
+
+    return examples
+
+
+def generate_answer_from_content(content: str, trigger: str) -> str:
+    """
+    Generate an answer by extracting relevant information from content.
+
+    Args:
+        content: Full document content
+        trigger: The keyword that triggered this extraction
+
+    Returns:
+        Extracted answer text
+    """
+    lines = content.split('\n')
+
+    # Find the trigger and extract surrounding context
+    relevant_lines = []
+    in_section = False
+
+    for i, line in enumerate(lines):
+        if trigger in line:
+            in_section = True
+            relevant_lines.append(line)
+        elif in_section:
+            if line.strip():
+                relevant_lines.append(line)
+            # Stop after collecting ~10 lines or hitting a new section
+            if len(relevant_lines) > 10 or (line.startswith('Điều') and 'Điều 1' not in line):
+                break
+
+    if not relevant_lines:
+        return ""
+
+    answer = '\n'.join(relevant_lines[:10])
+
+    # Clean up and format
+    if len(answer) > 1500:
+        answer = answer[:1500] + "..."
+
+    return answer.strip()
+
+
 def write_jsonl(examples: List[Dict], output_path: Path) -> None:
     """
     Write examples to JSONL file.
@@ -583,13 +707,13 @@ def main():
     if articles:
         logger.info(f"Loaded {len(articles)} cleaned articles")
 
-        # Generate summarization examples from actual documents (increase limit)
-        summarization_examples = generate_summarization_examples(articles, max_examples=100)
+        # Generate summarization examples from actual documents - USE ALL DOCS
+        summarization_examples = generate_summarization_examples(articles, max_examples=50000)
         all_examples.extend(summarization_examples)
         logger.info(f"Added {len(summarization_examples)} summarization examples from documents")
 
-        # Generate additional QA examples from documents
-        qa_from_docs = generate_qa_from_articles(articles, max_examples=50)
+        # Generate additional QA examples from documents - USE ALL DOCS
+        qa_from_docs = generate_qa_from_articles(articles, max_examples=20000)
         all_examples.extend(qa_from_docs)
         logger.info(f"Added {len(qa_from_docs)} QA examples from documents")
 

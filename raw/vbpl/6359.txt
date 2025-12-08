@@ -1,0 +1,50 @@
+# ItemID: 6359
+# Source: vbpl.vn
+# Downloaded: 2025-12-06T23:53:32.745475
+#============================================================
+
+THÔNG TƯ
+Hướng dẫn cách tính số lao động sử dụng theo quy định
+tại Điều 54 Nghị định số 12/CP ngày 18/2/1997 của Chính phủ
+_______________________
+Thi hành Nghị định số 12/CP ngày 18/1/1997 của Chính phủ quy định chi tiết thi hành Luật đầu tư nước ngoài tại Việt Nam, sau khi có ý kiến của một số Bộ, ngành có liên quan, Bộ Lao động - Thương binh và Xã hội hướng dẫn cách tính số lao động sử dụng như sau:
+I- ĐỐI TƯỢNG ÁP DỤNG:
+Đối tượng áp dụng cách tính số lao động sử dụng là những đối tượng áp dụng Luật đầu tư nước ngoài tại Việt Nam quy định tại Nghị định số 12/CP ngày 18/2/1997 của Chính phủ quy định chi tiết thi hành Luật đầu tư nước ngoài tại Việt Nam.
+II- CÁCH TÍNH SỐ LAO ĐỘNG SỬ DỤNG:
+1. Số lao động sử dụng bình quân năm được tính theo công thức sau:
+1/01/clip_image002.jpg"
+width="141" />
+Trong đó:
+1/01/clip_image003.gif"
+width="15" />Lk :  là số lao động sử dụng bình quân năm k;
+k: là năm;
+1/01/clip_image004.gif"
+width="11" />li: là số lao động sử dụng bình quân của tháng thứ i trong năm k;
+t
+1/01/clip_image005.gif"
+width="12" />å l
+i
+:  là tổng của số lao động sử dụng bình quân các tháng trong
+i =1           năm k;
+t:  là số tháng trong năm k.
+Riêng đối với các doanh nghiệp mới bắt đầu hoạt động thì số tháng trong năm được tính theo số tháng thực tế hoạt động trong năm.
+2. Số lao động sử dụng bình quân tháng được tính theo công thức sau:
+1/01/clip_image007.jpg"
+width="161" />
+Trong đó:
+1/01/clip_image004.gif"
+width="11" />li: là số lao động sử dụng bình quân của tháng thứ i trong năm;
+Xj: là số lao động của ngày thứ j trong tháng, bao gồm: số lao động (hợp đồng lao động và lao động không thuộc diện giao kết hợp đồng lao động) thực tế đang có mặt làm việc và nghỉ việc do: ốm, thai sản, con ốm mẹ nghỉ, tai nạn lao động, nghỉ phép năm, đi học do đơn vị cử, nghỉ việc riêng có hưởng lương theo bảng chấm công của đơn vị, bao gồm cả  cán bộ quản lý và cán bộ của các tổ chức đoàn thể. Đối với những ngày nghỉ thì lấy số lao động theo bảng chấm công của ngày làm việc liền kề trước những ngày nghỉ đó.
+n
+å x
+j
+:  là tổng số lao động các ngày trong tháng;
+j=1
+n: là số ngày theo ngày dương lịch của tháng (không kể đơn vị có làm đủ hay không đủ số ngày trong tháng).
+i: là tháng trong năm;
+j: là ngày trong tháng.
+3. Cách tính đối với số lẻ: Khi tính số lao động sử dụng bình quân năm theo công thức trên nếu có số lẻ thì làm tròn số theo nguyên tắc: phần lẻ từ 0,5 thì làm tròn thành 1, dưới 0,5 thì không được tính (ví dụ: 499,51 thì làm tròn lên là 500; 499,45 thì làm tròn là 499). Đối với số lao động sử dụng bình quân tháng có số lẻ thì được giữ nguyên sau dấu phẩy hai số và không làm tròn số.
+III- TỔ CHỨC THỰC HIỆN:
+1. Hằng quý các đơn vị có trách nhiệm báo cáo số lao động đang sử dụng với Sở Lao động - Thương binh và Xã hội địa phương sở tại.
+2. Thông tư này có hiệu lực kể từ ngày ký. Đối với những đơn vị chưa tính số lao động đang sử dụng của năm 1999 thì được áp dụng theo cách tính này.
+Trong quá trình thực hiện Thông tư này có gì vướng mắc đề nghị phản ánh về  Bộ Lao động - Thương binh và Xã hội để xem xét giải quyết.

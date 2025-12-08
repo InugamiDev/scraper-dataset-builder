@@ -1,0 +1,52 @@
+# ItemID: 56695
+# Source: vbpl.vn
+# Downloaded: 2025-12-06T23:36:55.388440
+#============================================================
+
+THÔNG TƯ
+Quy định Danh mục tiêu chuẩn bắt buộc áp dụng
+về chữ ký số và dịch vụ chứng thực chữ ký số
+______________
+Căn cứ Luật giao dịch điện tử ngày 29 tháng 11 năm 2005;
+Căn cứ Nghị định số
+26/2007/NĐ-CP
+ngày 15 tháng 02 năm 2007 của Chính phủ quy định chi tiết thi hành Luật giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số, Nghị định số
+106/2011/NĐ-CP
+ngày 23 tháng 11 năm 2011 và Nghị định số
+170/2013/NĐ-CP
+ngày 13 tháng 11 năm 2013;
+Căn cứ Nghị định số
+132/2013/NĐ-CP
+ngày 16 tháng 10 năm 2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông
+;
+Theo đề nghị của Vụ trưởng Vụ Khoa học và Công nghệ,
+Bộ trưởng Bộ Thông tin và Truyền thông ban hành Thông tư quy định
+Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số.
+Điều
+1. Phạm vi điều chỉnh
+Thông tư này quy định Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số (Phụ lục kèm theo).
+Điều
+2. Đối tượng áp dụng
+Thông tư này áp dụng đối với:
+1. Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia;
+2. Tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng;
+3. Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng được Bộ Thông tin và Truyền thông cấp giấy chứng nhận đủ điều kiện đảm bảo an toàn cho chữ ký số;
+4. Tổ chức cung cấp dịch vụ chứng thực chữ ký số nước ngoài được Bộ Thông tin và Truyền thông cấp giấy công nhận.
+Điều
+3. Tổ chức thực hiện
+1. Theo từng thời kỳ, Bộ Thông tin và Truyền thông xem xét, sửa đổi, bổ sung Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số quy định tại Điều 1 của Thông tư này phù hợp với tình hình phát triển công nghệ và chính sách quản lý của Nhà nước.
+2. Vụ Khoa học và Công nghệ có trách nhiệm chủ trì định kỳ rà soát, cập nhật Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số quy định tại Điều 1 của Thông tư này.
+3. Trung tâm Chứng thực điện tử quốc gia có trách nhiệm hướng dẫn việc áp dụng các tiêu chuẩn thuộc Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số quy định tại Điều 1 của Thông tư này.
+Điều
+4. Điều khoản thi hành
+1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2015.
+2. Quyết định số
+59/2008/QĐ-BTTTT
+ngày 31 tháng 12 năm 2008 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số hết hiệu lực kể từ ngày Thông tư này có hiệu lực, trừ quy định về “Hàm băm bảo mật” tại mục 2.3 của Danh mục tiêu chuẩn bắt buộc áp dụng về chữ ký số và dịch vụ chứng thực chữ ký số ban hành kèm theo Quyết định số
+59/2008/QĐ-BTTTT
+tiếp tục có hiệu lực đến hết ngày 31 tháng 3 năm 2016.
+3. Trong trường hợp có sự khác nhau giữa quy định của Thông tư này với quy định của Thông tư
+22/2013/TT-BTTTT
+ngày 23 tháng 12 năm 2013 ban hành danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước về cùng một tiêu chuẩn liên quan đến sử dụng chữ ký số và dịch vụ chứng thực chữ ký số do các tổ chức cung cấp dịch vụ chứng thực chữ ký số cung cấp trong cơ quan nhà nước thì áp dụng quy định của Thông tư này.
+4. Chánh Văn phòng, Vụ trưởng Vụ Khoa học và Công nghệ, Giám đốc Trung tâm Chứng thực điện tử quốc gia, Thủ trưởng các cơ quan, đơn vị thuộc Bộ, các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+5. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các cơ quan, tổ chức và cá nhân phản ánh kịp thời về Bộ Thông tin và Truyền thông để xem xét, giải quyết./.

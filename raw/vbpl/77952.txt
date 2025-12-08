@@ -1,0 +1,19 @@
+# ItemID: 77952
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T08:31:09.745391
+#============================================================
+
+THÔNG TƯ
+Sửa đổi thủ tục chuyển vốn kiến thiết cơ bản do ngân sách Trung ương trợ cấp cho ngân sách tỉnh và thành phố trực thuộc Trung ương quy định trong Thông tư số 85 - TC/TDT ngày 7/6/1968
+________________________
+Nhằm đảm bảo cho nguồn vốn kiến thiết cơ bản do ngân sách Trung ương trợ cấp cho ngân sách tỉnh và thành phố trực thuộc Trung ương được chuyên dùng vào kiến thiết cơ bản và chi tiêu đúng mục đích, đẩy nhanh tốc độ xây dựng ... , sau khi đã bàn bạc nhất trí với Ngân hàng Nhà nước Trung ương, Bộ Tài chính sửa đổi lại cách chuyển vốn như sau :
+vốn sẽ chuyển thẳng từ ngân sách trung ương về trợ cấp cho ngân sách tỉnh và thành phố qua tài khoản 740 của từng Chi hàng kiến thiết. Không chuyển trước qua tài khoản 670 của từng Sở, Ty Tài chính như trước đây nữa
+.
+Dưới đây, Bộ hướng dẫn các thủ tục giấy tờ, cách thi thu, ghi chi, ghi Nợ, ghi Có ở các tỉnh và thành phố như sau :
+- Căn cứ thông tri duyệt y dự toán của Vụ Ngân sách địa phương (có 1 bản gửi cho Ngân hàng kiến thiết trung ương "để theo dõi", 1 bản gửi cho Sở, Ty Tài chính "để thi hành", 2 bản lưu ở Vụ Tổng dự toán và Vụ ngân sách địa phương), Vụ Tổng dự toán lập lệnh chi (8 liên) trợ cấp cho ngân sách tỉnh và thành phố, đồng thời phát hành luôn lệnh thánh toán (8 liên) (thay cho việc Sở, Ty Tài chính làm trước đây chuyển vốn kiến thiết cơ bản trợ cấp sang Chi hàng kiến thiết).
+- Khi nhận được lệnh chi và lệnh thanh toán của Ngân hàng Nhà nước trung ương, Chi nhánh Ngân hàng Nhà nước lập giấy báo Có, báo Nợ ngân sách tỉnh, thành phố cho Sở, Ty Tài chính đồng thời lập giấy báo Có tài khoản 740 cho Chi hàng kiến thiết.
+- Nhận được giấy báo Nợ, báo Có của Chi nhánh Ngân hàng Nhà nước, Sở, Ty Tài chính ghi thu do ngân sách T.W trợ cấp vốn kiến thiết cơ bản, đồng thời ghi chi
+tạm ứng
+vốn KTCB do Trung ương trợ cấp, cho Chi hàng kiến thiết. Chi hàng kiến thiết nhận được giấy báo Có của Chi nhánh Ngân hàng Nhà nước thì ghi Có tài khoản 740 (về vốn tạm ứng kiến thiết cơ bản của ngân sách trung ương trợ cấp do Sở, Ty Tài chính chuyển sang).
+Bộ lưu ý, các Sở, Ty Tài chính và Chi hàng kiến thiết là ngoài điểm sửa đổi về cách chuyển vốn nói trên những điều quy định khác trong thông tư 85 - TC/TDT ngày 7/6/1968 (kể cả biểu mẫu) vẫn như trước, không thay đổi.
+Thông tư này thi hành kể từ 01/10/1974.

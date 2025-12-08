@@ -1,0 +1,32 @@
+# ItemID: 84718
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T10:28:11.748541
+#============================================================
+
+QUYẾT ĐỊNH
+V/v thống nhất sử dụng bộ mã các ký tự chữ Việt theo tiêu chuẩn TCVN 6909:2001 trong trao đổi thông tin điện tử giữa các tổ chức của Đảng và Nhà nước thuộc tỉnh Sơn La.
+______________________________
+ỦY BAN NHÂN DÂN TỈNH SƠN LA
+Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;
+Căn cứ Luật ban hành văn bản qui phạm pháp luật của HĐND, UBND số
+31/2004/QH11
+ngày 03/12/2004;
+Căn cứ Quyết định số
+72/2002/QĐ-TTg
+ngày 10/6/2002 của Thủ tướng Chính phủ “về việc thống nhất dùng Bộ mã các ký tự chữ Việt theo tiêu chuẩn TCVN 6909:2001 trong trao đổi thông tin điện tử giữa các tổ chức của Đảng và Nhà nước”;
+Căn cứ Thông tư liên tịch số
+55/2005/TTLT-BNV-VPCP,
+ngày 6/5/2005 của Bộ Nội và Văn phòng Chính Phủ, hướng dẫn về thể thức và kỹ thuật trình bày văn bản;
+Căn cứ công văn số 11053/TV-HCSN, ngày 11/10/2002 của Bộ tài chính về việc hướng dẫn cơ chế tài chính cho việc chuyển đổi sang bộ mã TCVN 6909:2001;
+Xét đề nghị của Chánh Văn phòng UBND tỉnh Sơn La tại tờ trình số: 43/TTr-VPUB, ngày 08/6/2006,
+QUYẾT ĐỊNH:
+Điều
+1.
+Kể từ ngày 01 tháng 7 năm 2006, thống nhất dùng bộ mã các ký tự Việt theo tiêu chuẩn TCVN 6909:2001 (bộ mã TCVN 6909:2001) trong trao đổi thông tin điện tử giữa các tổ chức Đảng và Nhà nước thuộc tỉnh Sơn La.
+Điều
+2.
+Giao cho Văn phòng UBND tỉnh chủ trì triển khai: tập huấn, cung cấp tài liệu, các công cụ chuyển đổi và phần mềm cơ bản hỗ trợ bộ mã TCVN 6909:2001 (phần mềm phông chữ Unicode), hoàn thành việc chuyển đổi trước thời hạn quy định tại Điều 1 của quyết định này.
+Giao cho Sở Tài chính bố trí kinh phí tập huấn từ nguồn kinh phí sự nghiệp khoa học năm 2006 của tỉnh để Văn phòng UBND tỉnh tổ chức triển khai
+Điều
+3
+. Chánh Văn phòng UBND tỉnh, Giám đốc các sở, ban, ngành; Chủ tịch UBND các huyện, thị xã và các đơn vị có liên quan chịu trách nhiệm thi hành quyết định này./.

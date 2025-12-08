@@ -1,0 +1,612 @@
+# ItemID: 167040
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T05:09:19.414403
+#============================================================
+
+Bãi bỏ Quyết định số
+23/2013/QĐ-UBND
+ngày 24 tháng 5 năm 2013
+của Ủy ban nhân dân tỉnh về việc ban hành Quy định về quản lý
+các Dự án, nhiệm vụ từ nguồn chi sự nghiệp môi trường cấp tỉnh
+trên địa bàn tỉnh Bà Rịa - Vũng Tàu và Quyết định số
+52/2013/QĐ-UBND
+ngày 23 tháng 12 năm 2013 sửa đổi, bổ sung một số điều của Quyết định
+số
+23/2013/QĐ-UBND
+ngày 24 tháng 5 năm 2013 của Ủy ban nhân dân tỉnh
+quy định về quản lý các dự án, nhiệm vụ từ nguồn chi sự nghiệp môi trường
+cấp tỉnh trên địa bàn tỉnh Bà Rịa – Vũng Tàu
+__________________________
+ỦY BAN NHÂN DÂN TỈNH BÀ RỊA – VŨNG TÀU
+Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;
+Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019
+;
+Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015
+;
+Căn cứ L
+uật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật
+ngày 18 tháng 6 năm 2020;
+Căn cứ Lu
+ậ
+t B
+ả
+o v
+ệ
+m
+ô
+i tr
+ườ
+ng ng
+à
+y 17 th
+á
+ng 11 n
+ă
+m 2020;
+C
+ă
+n c
+ứ
+Ngh
+ị
+đ
+ị
+nh s
+ố
+34/2016/N
+Đ
+-CP
+ng
+à
+y 14 tháng 5 năm 2016 c
+ủ
+a Ch
+í
+nh ph
+ủ
+quy
+đ
+ị
+nh chi ti
+ế
+t m
+ộ
+t s
+ố
+đ
+i
+ề
+u v
+à
+bi
+ệ
+n ph
+á
+p thi h
+à
+nh Lu
+ậ
+t Ban h
+à
+nh v
+ă
+n b
+ả
+n quy ph
+ạ
+m ph
+á
+p lu
+ậ
+t;
+Căn cứ Ngh
+ị
+đ
+ị
+nh s
+ố
+163/2016/N
+Đ
+-CP
+ng
+à
+y 21 th
+á
+ng 12 n
+ă
+m 2016 c
+ủ
+a Ch
+í
+nh ph
+ủ
+quy
+đ
+ị
+nh chi ti
+ế
+t thi h
+à
+nh m
+ộ
+t s
+ố
+đ
+i
+ề
+u c
+ủ
+a Lu
+ậ
+t Ng
+â
+n s
+á
+ch nh
+à
+n
+ướ
+c;
+C
+ă
+n c
+ứ
+Ngh
+ị
+đ
+ị
+nh s
+ố
+154/2020/N
+Đ
+-CP
+ng
+à
+y 31 tháng 12 năm 2020 c
+ủ
+a Ch
+í
+nh ph
+ủ
+s
+ử
+a
+đ
+ổ
+i, b
+ổ
+sung m
+ộ
+t s
+ố
+đ
+i
+ề
+u c
+ủ
+a Ngh
+ị
+đ
+ị
+nh s
+ố
+34/2016/N
+Đ
+-CP
+quy
+đ
+ị
+nh chi ti
+ế
+t m
+ộ
+t s
+ố
+đ
+i
+ề
+u v
+à
+bi
+ệ
+n ph
+á
+p thi h
+à
+nh Lu
+ậ
+t Ban h
+à
+nh v
+ă
+n b
+ả
+n quy ph
+ạ
+m ph
+á
+p lu
+ậ
+t;
+Căn cứ Ngh
+ị
+đ
+ị
+nh s
+ố
+08/2022/N
+Đ
+-CP
+ng
+à
+y 10 th
+á
+ng 01 n
+ă
+m 2022 c
+ủ
+a Ch
+í
+nh ph
+ủ
+quy
+đ
+ị
+nh chi ti
+ế
+t m
+ộ
+t s
+ố
+đ
+i
+ề
+u c
+ủ
+a Lu
+ậ
+t B
+ả
+o v
+ệ
+m
+ô
+i tr
+ườ
+ng;
+Căn cứ Thông t
+ư
+s
+ố
+02/2017/TT-BTC
+ng
+à
+y 06 th
+á
+ng 01 n
+ă
+m 2017 c
+ủ
+a B
+ộ
+tr
+ưở
+ng B
+ộ
+T
+à
+i ch
+í
+nh h
+ướ
+ng d
+ẫ
+n qu
+ả
+n l
+ý
+kinh ph
+í
+s
+ự
+nghi
+ệ
+p b
+ả
+o v
+ệ
+m
+ô
+i tr
+ườ
+ng;
+Căn cứ Thông t
+ư
+s
+ố
+31/2023/TT-BTC
+ng
+à
+y 25 th
+á
+ng 5 n
+ă
+m 2023 c
+ủ
+a B
+ộ
+tr
+ưở
+ng B
+ộ
+T
+à
+i ch
+í
+nh s
+ử
+a
+đ
+ổ
+i, b
+ổ
+sung m
+ộ
+t s
+ố
+đ
+i
+ề
+u c
+ủ
+a Th
+ô
+ng t
+ư
+s
+ố
+02/2017/TT-BTC
+ng
+à
+y 06 th
+á
+ng 01 n
+ă
+m 2017 c
+ủ
+a B
+ộ
+tr
+ưở
+ng B
+ộ
+T
+à
+i ch
+í
+nh h
+ướ
+ng d
+ẫ
+n qu
+ả
+n l
+ý
+kinh ph
+í
+s
+ự
+nghi
+ệ
+p b
+ả
+o v
+ệ
+m
+ô
+i tr
+ườ
+ng;
+Theo đề nghị của
+Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 209/TTr-STNMT ngày 10 tháng 4 năm 2024 dự thảo Quyết định bãi b
+ỏ
+Quy
+ế
+t
+đ
+ị
+nh s
+ố
+23/2013/Q
+Đ
+-UBND
+ng
+à
+y 24 th
+á
+ng 5 n
+ă
+m 2013 v
+ề
+vi
+ệ
+c ban h
+à
+nh Quy đ
+ị
+nh v
+ề
+qu
+ả
+n l
+ý
+c
+á
+c D
+ự
+á
+n, nhi
+ệ
+m v
+ụ
+t
+ừ
+ngu
+ồ
+n chi s
+ự
+nghi
+ệ
+p m
+ô
+i tr
+ườ
+ng c
+ấ
+p t
+ỉ
+nh tr
+ê
+n
+đ
+ị
+a b
+à
+n t
+ỉ
+nh B
+à
+R
+ị
+a - V
+ũ
+ng T
+à
+u v
+à
+Quy
+ế
+t
+đ
+ị
+nh s
+ố
+52/2013/Q
+Đ
+-UBND
+ng
+à
+y 23 th
+á
+ng 12 n
+ă
+m 2013 s
+ử
+a
+đ
+ổ
+i, b
+ổ
+sung m
+ộ
+t s
+ố
+đ
+i
+ề
+u c
+ủ
+a Quy
+ế
+t
+đ
+ị
+nh s
+ố
+23/2013/Q
+Đ
+-UBND
+ngày 24 tháng 5 n
+ă
+m 2013 c
+ủ
+a
+Ủ
+y ban nh
+â
+n d
+â
+n t
+ỉ
+nh quy
+đ
+ị
+nh v
+ề
+qu
+ả
+n l
+ý
+c
+á
+c d
+ự
+á
+n, nhi
+ệ
+m v
+ụ
+t
+ừ
+ngu
+ồ
+n chi s
+ự
+nghi
+ệ
+p m
+ô
+i tr
+ườ
+ng c
+ấ
+p t
+ỉ
+nh tr
+ê
+n
+đ
+ị
+a b
+à
+n t
+ỉ
+nh B
+à
+R
+ị
+a - V
+ũ
+ng T
+à
+u
+.
+QUYẾT ĐỊNH:
+Điều
+1.
+Bãi bỏ văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh
+Bãi bỏ Quyết định số
+23/2013/QĐ-UBND
+ngày 24 tháng 5 năm 2013 về việc ban hành Quy định về quản lý các Dự án, nhiệm vụ từ nguồn chi sự nghiệp môi trường cấp tỉnh trên địa bàn tỉnh Bà Rịa - Vũng Tàu và Quyết định số
+52/2013/QĐ-UBND
+ngày 23 tháng 12 năm 2013 sửa đổi, bổ sung một số điều của Quyết định số
+23/2013/QĐ-UBND
+ngày 24 tháng 5 năm 2013 của Ủy ban nhân dân tỉnh quy định về quản lý các dự án, nhiệm vụ từ nguồn chi sự nghiệp môi trường cấp tỉnh trên địa bàn tỉnh Bà Rịa - Vũng Tàu.
+Lý do bãi bỏ: Không còn phù hợp theo quy định của pháp luật hiện hành.
+Điều
+2. Hiệu lực thi hành
+Quyết định này có hiệu lực thi hành kể từ ngày 30 tháng 5 năm 2024.
+Điều
+3.
+Trách nhiệm thi hành
+Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở: Tài nguyên và Môi trường, Tài chính; Cục trưởng Cục Thuế, Giám đốc Kho bạc Nhà nước tỉnh, Thủ trưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.

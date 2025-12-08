@@ -1,0 +1,52 @@
+# ItemID: 17617
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T05:39:05.347113
+#============================================================
+
+QUYẾT ĐỊNH
+Về việc ban hành bảng Danh mục và mã số
+các đơn vị hành chính Việt Nam
+THỦ TƯỚNG CHÍNH PHỦ
+Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;
+Căn cứ Luật Thống kê ngày 26 tháng 6 năm 2003;
+Căn cứ Nghị định số
+40/2004/NĐ-CP
+ngày 13 tháng 02 năm 2004 của Chính phủ về quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thống kê.
+Theo đề nghị của Tổng cục trưởng Tổng cục Thống kê
+QUYẾT ĐỊNH:
+Điều
+1.
+Ban hành kèm theo Quyết định này Bảng danh mục và mã số các đơn vị hành chính Việt Nam có đến 30 tháng 6 năm 2004 để thực hiện thống nhất trong cả nước.
+Mã số cấp cho một đơn vị hành chính là số định danh duy nhất, không thay đổi trong suốt quá trình đơn vị hành chính đó tồn tại thực tế. Khi có thay đổi, mã số được cấp theo nguyên tắc sau:
+a) Đối với cấp tỉnh:
+- Trường hợp tách tỉnh:
++ Tỉnh có trụ sở Uỷ ban nhân dân đóng trên địa điểm cũ thì mã số đơn vị hành chính cấp tỉnh, cấp huyện và cấp xã không thay đổi.
++ Tỉnh có trụ sở Uỷ ban nhân dân đóng trên địa điểm mới được xếp vào vị trí phù hợp và cấp mã mới. Mã số đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh đó không thay đổi.
+- Trường hợp nhập tỉnh:
++ Tỉnh hợp nhất có trụ sở Uỷ ban nhân dân đóng tại tỉnh nào thì mang mã số của tỉnh đó, mã số của tỉnh còn lại sẽ bị đóng và không cấp lại cho đơn vị hành chính khác. Mã số cấp huyện và cấp xã của tỉnh hợp nhất không thay đổi.
+b) Đối với cấp huyện:
+- Trường hợp tách huyện:
++ Huyện có trụ sở Uỷ ban nhân dân đóng trên địa điểm cũ có mã số cấp huyện, cấp xã không thay đổi.
++ Huyện có trụ sở Uỷ ban nhân dân đóng trên địa điểm mới được xếp vào vị trí phù hợp và cấp mã mới, mã số đơn vị hành chính cấp xã thuộc huyện đó không thay đổi.
+- Trường hợp nhập huyện:
++ Huyện có trụ sở Uỷ ban nhân dân đóng tại huyện cũ nào thì mang mã số của huyện đó, mã số còn lại sẽ bị đóng và không cấp lại cho các đơn vị hành chính khác. Mã số của đơn vị hành chính cấp xã thuộc huyện hợp nhất không thay đổi.
+- Trường hợp đơn vị hành chính cấp huyện chuyển tỉnh thì mã số đơn vị hành chính cấp huyện, cấp xã không thay đổi.
+c) Đối với cấp xã:
+- Trường hợp tách xã
++ Xã có trụ sở Uỷ ban nhân dân đóng trên địa điểm cũ thì mang mã số cũ.
++ Xã có trụ sở Uỷ ban nhân dân đóng trên địa điểm mới được xếp vào vị trí phù hợp và cấp mã số mới.
+- Trường hợp nhập xã:
+Xã hợp nhất có trụ sở Uỷ ban nhân dân đóng tại xã nào thì mang mã số của xã đó, mã số của xã còn lại bị đóng và không cấp lại cho đơn vị hành chính khác.
+- Trường hợp đơn vị hành chính cấp xã chuyển huyện thì mã số của đơn vị hành chính cấp xã đó không thay đổi.
+d) Trường hợp đơn vị hành chính các cấp đổi tên, chuyển từ khu vực nông thôn sang thành thị hoặc ngược lại thì mã số không thay đổi.
+Điều
+2.
+Giao Tổng cục Thống kê:
+- Quản lý, sắp xếp và cấp mã số mới cho đơn vị hành chính các cấp khi có thay đổi.
+- Hướng dẫn các Bộ, ngành, cơ quan thực hiện theo đúng quy định của Quyết định này.
+Điều
+3.
+Quyết định này có hiệu lực thi hành sau 30 ngày, kể từ ngày đăng Công báo. Các văn bản trước đây trái với Quyết định này đều bãi bỏ.
+Điều
+4.
+Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này.

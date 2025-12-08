@@ -1,0 +1,92 @@
+# ItemID: 105208
+# Source: vbpl.vn
+# Downloaded: 2025-12-06T23:04:05.345132
+#============================================================
+
+QUYẾT ĐỊNH CỦA CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH BẾN TRE
+“Về việc cấm khai thác nghêu tại khu vực cửa sông Ba Lai”
+CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH BẾN TRE
+Căn cứ Luật Tổ chức HĐND và UBND được Quốc hội nước Cộng hòa xã
+hội chủ nghĩa Việt Nam thông qua ngày 21-6-1994;
+-   Căn cứ Pháp lệnh Bảo vệ và phát triển nguồn lợi thủy sản ngày 25-4-1989 của Hội đồng Nhà nước và Nghị định 195/HĐBT ngày 02-6-1990 của Hội đồng Bộ trưởng về việc thi hành Pháp lệnh Bảo vệ và phát triển nguồn lợi thủy sản.
+-   Theo kết quả nghiên cứu của Viện NCNT Thủy sản II và qua khảo sát thực tế của Sở Thủy sản, Chi cục BVNL Thủy sản, UBND huyện Bình Đại, Ba Tri xác định khu vực nguồn nghêu giống bố mẹ.
+-   Xét đề nghị của Giám đốc Sở Thủy sản tại Tờ trình số 21/TT-TS ngày 24-3-1999.
+QUYẾT ĐỊNH
+Điều 1:
+Nghiêm cấm tất cả tổ chức, cá nhân khai thác nghêu giống bố mẹ tại khu vực triền bãi bồi lòng cửa sông Ba Lai từ các điểm 1,2,3,4 nối liền (trên bản đồ kèm theo) có tọa độ như sau:
+A.
+Phía bờ thuộc huyện Bình Đại:
+Từ tọa độ (1):
+φ
+= 10
+0
+02.227N; λ = 106
+0
+41.248E (thuộc khu vực trạm kiểm soát Biên phòng Thới Bình) đến
+Tọa độ (2):
+φ
+= 10
+0
+00.288N; λ = 106
+0
+44.320E (thuộc khu vực cồn Ông Bái)
+B.
+Phía bờ thuộc huyện Ba Tri:
+Từ tọa độ (3):
+φ
+= 09
+0
+59.720N; λ = 106
+0
+44.553E (thuộc khu vực đối diện cồn Ông Bái về hướng Nam) đến
+Tọa độ (4):
+φ
+= 10
+0
+02.350N; λ = 106
+0
+41.023E (thuộc khu vực cửa vàm Rạch Bắc Kỳ)
+Điều 2:
+Giao cho Giám đốc Sở Thuỷ sản, Bộ Chỉ huy Bộ đội Biên phòng, UBND huyện Ba Tri, Bình Đại phối hợp tổ chức thực hiện quản lý nguồn nghêu giống bố mẹ nói trên và triển khai phổ biến rộng rãi trong quần chúng nhân dân Pháp lệnh Bảo vệ và phát triển nguồn lợi thủy sản.
+Điều 3:
+Các ông (bà) Chánh VP.UBND tỉnh, Giám đốc Sở Thủy sản, Chủ tịch UBND các huyện Ba Tri, Bình Đại, Chi cục trưởng Chi cục BVNLTS, Chủ tịch UBND các xã Thới Thuận, Bảo Thuận, Bảo Thạnh, An Thủy, Tân Thủy và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành quyết định này. Quá trình thực hiện, tùy vào sự biến động của khu vực xuất hiện nghêu giống bố mẹ sẽ điều chỉnh, bổ sung.
+Quyết định này có hiệu lực kể từ ngày ký.
+TM. ỦY BAN NHÂN DÂN TỈNH BẾN TRE
+KT.CHỦ TỊCH
+PHÓ CHỦ TỊCH
+Đã ký
+TRỊNH VĂN Y
+SƠ ĐỒ
+VÙNG CẤM KHAI THÁC NGHÊU
+(Khu vực cửa sông Ba Lai)
+1/01/clip_image002.jpg"
+width="603" />
+PHỤ CHÚ:  Khu vực cấm khai thác nghêu.
+-   Tọa độ cấm khai thác: (1):
+φ
+= 10
+0
+02.227N; λ = 106
+0
+41.248E
+(2):
+φ
+= 10
+0
+00.288N; λ = 106
+0
+44.320E
+(3):
+φ
+= 09
+0
+59.720N; λ = 106
+0
+44.553E
+(4):
+φ
+= 10
+0
+02.350N; λ = 106
+0
+41.023E

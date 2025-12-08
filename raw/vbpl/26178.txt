@@ -1,0 +1,23 @@
+# ItemID: 26178
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:02:25.897167
+#============================================================
+
+QUYẾT ĐỊNH
+Về việc ban hành Quy chế quản lý, sử dụng hệ thống tin học trong ngành Ngân hàng
+__________________________
+THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC
+Căn cứ Luật Ngân hàng Nhà nước Việt Nam số
+01/1997/QH10
+ngày 12/12/1997; Luật các tổ chức tín dụng số
+02/1997/QH10
+ngày 12/12/1997;
+Căn cứ Nghị định số 15/CP ngày 02 tháng 03 năm 1993 của Chính phủ quy định về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ;
+Theo đề nghị của Cục trưởng Cục Công nghệ Tin học Ngân hàng,
+QUYẾT ĐỊNH:
+Điều 1.
+Ban hành kèm theo Quyết định này “Quy chế quản lý, sử dụng hệ thống tin học trong ngành Ngân hàng”.
+Điều 2.
+Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký và thay thế Quyết định số 218/QĐ-NH16 ngày 15 tháng 11 năm 1993 của Thống đốc Ngân hàng Nhà nước ban hành Quy chế quản lý, sử dụng máy tính, thiết bị tin học và bảo mật thông tin, dữ liệu trong ngành Ngân hàng.
+Điều 3.
+Chánh Văn phòng, Cục trưởng Cục Công nghệ Tin học Ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước; Giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương; Tổng Giám đốc (Giám đốc) các tổ chức tín dụng Nhà nước; Tổng Công ty vàng bạc đá quý chịu trách nhiệm thi hành Quyết định này./.

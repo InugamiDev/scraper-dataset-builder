@@ -1,0 +1,62 @@
+# ItemID: 12937
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T02:19:18.654210
+#============================================================
+
+QUYẾT ĐỊNH
+Ban hành khung giá bán buôn điện cho khu công nghiệp
+____________________
+BỘ TRƯỞNG BỘ CÔNG THƯƠNG
+Căn cứ Nghị quyết số
+01/2007/QH12
+ngày 31 tháng 7 năm 2007 của Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XII, kỳ họp thứ nhất về cơ cấu, tổ chức của Chính phủ và số Phó Thủ tướng Chính phủ nhiệm kỳ khoá XII;
+Căn cứ Nghị định số
+178/2007/NĐ-CP
+ngày 03 tháng 12 năm 2007 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ và cơ quan ngang Bộ;
+Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004;
+Căn cứ Nghị định số
+105/2005/NĐ-CP
+ngày 17 ngày 8 năm 2005 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Điện lực;
+Căn cứ Quyết định số
+276/2006/QĐ-TTg
+ngày 04 tháng 12 năm 2006 của Thủ tướng Chính phủ về giá bán điện;
+Theo đề nghị của Cục trưởng Cục Điều tiết điện lực,
+QUYẾT ĐỊNH:
+Điều
+1
+. Ban hành khung
+giá bán buôn điện cho Khu công nghiệp, cụ thể như sau:
+1. Khung giá bán buôn điện tại thanh cái 110kV của trạm biến áp 110 kV Khu công nghiệp, được áp dụng đối với trường hợp Ban quản lý Khu công nghiệp mua buôn điện tại thanh cái 110kV của Khu công nghiệp và bán lẻ điện cho các khách hàng sử dụng điện trong Khu công nghiệp tại thanh cái trung thế máy biến áp của các trạm tiêu dùng trong Khu công nghiệp, theo quy mô công suất của trạm, áp dụng như sau:
+Tổng công suất đặt các MBA của trạm biến áp 110/35-22-10-6kV
+Khung giá bán buôn điện đ/kWh
+Giờ bình thường
+Giờ thấp điểm
+Giờ cao điểm
+> 100MVA
+772-785
+418- 425
+1565-1590
+từ 50MVA ÷ 100MVA
+762-777
+412-421
+1542-1574
+< 50MVA
+754-769
+408-417
+1526-1558
+2. Trường hợp Ban quản lý Khu công nghiệp mua buôn điện và bán lẻ điện ở cùng một cấp điện áp, giá bán buôn điện áp dụng theo mức giá bán điện tại cấp điện áp đó áp dụng cho các ngành sản xuất quy định tại Quyết định số
+276/2006/QĐ-TTg
+ngày 04 tháng 12 năm 2006 của Thủ tướng Chính phủ về giá bán điện (sau đây viết tắt là Quyết định số
+276/2006/QĐ-TTg
+) trừ lùi 2%.
+3. Trường hợp Ban quản lý Khu công nghiệp mua buôn điện ở cấp điện áp trung thế và bán lẻ điện cho các khách hàng sử dụng ở cấp điện áp hạ thế, giá bán buôn điện theo mức giá bán tại điện áp mua điện áp dụng cho các ngành sản xuất quy định tại Quyết định số
+276/2006/QĐ-TTg.
+4. Hướng dẫn áp dụng khung giá bán buôn điện cho Khu công nghiệp (Phụ lục kèm theo).
+Điều
+2
+. Hiệu lực thi hành
+1. Quyết định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo.
+2. Quyết định này bãi bỏ khoản 1 mục VI của Thông tư số
+11/2006/TT-BCN
+ngày 20 tháng 12 năm 2006 của Bộ trưởng Bộ Công nghiệp hướng dẫn thực hiện giá bán điện; bãi bỏ các quy định trước đây trái với Quyết định này.
+3. Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Cục trưởng, Vụ trưởng thuộc Bộ, Tổng giám đốc Tập đoàn Điện lực Việt Nam và các đơn vị điện lực có liên quan chịu trách nhiệm thi hành Quyết định này./.

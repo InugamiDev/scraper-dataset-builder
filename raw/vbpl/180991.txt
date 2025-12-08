@@ -1,0 +1,28 @@
+# ItemID: 180991
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T10:25:32.245587
+#============================================================
+
+Điều
+1.
+Phê duyệt chế độ phụ cấp chức vụ lãnh đạo cho các chức danh lãnh đạo của Cục Văn thư và Lưu trữ nhà nước như sau:
+Chức vụ lãnh đạo
+Hệ số
+- Cục trưởng:
+1,1
+- Phó Cục trưởng;
+0,85
+- Chánh Văn phòng Cục, Trưởng phòng chức năng thuộc Cục, Giám đốc các Trung tâm và Tổng Biên tập Tạp chí Văn thư Lưu trữ Việt Nam:
+0,7
+- Phó Chánh Văn phòng Cục, Phó Trưởng phòng chức năng thuộc Cục, Phó Giám đốc các Trung tâm và Phó Tổng Biên tập Tạp chí Văn thư Lưu trữ Việt Nam:
+0,5
+- Trưởng phòng các đơn vị trực thuộc Văn phòng cục và các Trung tâm, Tạp chí:
+0,4
+- Phó Trưởng phòng các đơn vị trực thuộc Văn phòng Cục và các Trung tâm, Tạp chí:
+0,3
+Điều
+2.
+Thời gian hưởng các mức phụ cấp chức vụ lãnh đạo này được thực hiện từ ngày 01/10/2003.
+Điều
+3.
+Chánh Văn phòng Bộ, Cục trưởng Cục Văn thư và Lưu trữ nhà nước, Vụ trưởng Vụ Tổ chức cán bộ và Thủ trưởng các tổ chức có liên quan chịu trách nhiệm thi hành Quyết định này./.

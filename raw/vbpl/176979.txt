@@ -1,0 +1,52 @@
+# ItemID: 176979
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:02:40.665936
+#============================================================
+
+THÔNG TƯ
+Quy hoạch phân kênh tần số vô tuyến điện cho nghiệp vụ cố định băng tần 71-76 GHz và 81-86 GHz
+________________________-
+Căn cứ Luật Tần số vô tuyến điện ngày 23 tháng 11 năm 2009; Luật sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện ngày 09 tháng 11 năm 2022;
+Căn cứ Nghị định số
+55/2025/NĐ-CP
+ngày 02 tháng 3 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ;
+Căn cứ Quyết định số
+71/2013/QĐ-TTg
+ngày 21 tháng 11 năm 2013 của Thủ tướng Chính phủ ban hành Quy hoạch phổ tần số vô tuyến điện quốc gia; Quyết định số
+38/2021/QĐ-TTg
+ngày 29 tháng 12 năm 2021 của Thủ tướng Chính phủ sửa đổi, bổ sung một số điều của Quyết định số
+71/2013/QĐ-TTg
+ngày 21 tháng 11 năm 2013 của Thủ tướng Chính phủ ban hành Quy hoạch phổ tần số vô tuyến điện quốc gia được sửa đổi, bổ sung một số điều theo Quyết định số
+02/2017/QĐ-TTg
+ngày 17 tháng 01 năm 2017 của Thủ tướng Chính phủ; Quyết định số
+15/2024/QĐ-TTg
+ngày 04 tháng 10 năm 2024 của Thủ tướng Chính phủ sửa đổi, bổ sung một số điều của Quyết định số
+71/2013/QĐ-TTg
+ngày 21 tháng 11 năm 2013 của Thủ tướng Chính phủ ban hành Quy hoạch phổ tần số vô tuyến điện quốc gia được sửa đổi, bổ sung một số điều theo Quyết định số
+38/2021/QĐ-TTg
+ngày 29 tháng 12 năm 2021 của Thủ tướng Chính phủ;
+Theo đề nghị của Cục trưởng Cục Tần số vô tuyến điện;
+Bộ trưởng Bộ Khoa học và Công nghệ ban hành Thông tư Quy hoạch phân kênh tần số vô tuyến điện cho nghiệp vụ cố định băng tần 71-76 GHz và 81-86 GHz.
+Điều
+1. Phạm vi điều chỉnh và đối tượng áp dụng
+1. Thông tư này quy hoạch phân kênh tần số vô tuyến điện cho nghiệp vụ Cố định băng tần 71-76 GHz và 81-86 GHz.
+2. Thông tư này áp dụng đối với tổ chức, cá nhân tham gia quản lý, sử dụng tần số vô tuyến điện; tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh thiết bị vô tuyến điện để sử dụng tại Việt Nam.
+Điều
+2. Giải thích từ ngữ
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+1. Phân kênh tần số vô tuyến điện là việc sắp xếp các kênh tần số vô tuyến điện trong cùng một đoạn băng tần, được xác định bằng các tham số cơ bản bao gồm tần số trung tâm, khoảng cách giữa hai kênh lân cận, khoảng cách tần số thu phát.
+2. Song công là phương thức khai thác mà truyền dẫn được thực hiện đồng thời theo hai chiều của một kênh thông tin.
+3. Ghép kênh song công phân chia theo tần số (Frequency Division Duplex - FDD) là phương pháp ghép song công trong đó truyền dẫn đường lên và đường xuống sử dụng hai tần số vô tuyến điện riêng biệt.
+4. Hệ thống viba là hệ thống thông tin vô tuyến điện thuộc nghiệp vụ Cố định khai thác trong dải tần trên 30 MHz, sử dụng truyền lan tầng đối lưu và thông thường bao gồm một hoặc nhiều đài vô tuyến điện chuyển tiếp.
+5. Liên lạc điểm-điểm (áp dụng cho hệ thống viba) là tuyến liên lạc giữa hai đài vô tuyến điện đặt tại hai điểm cố định xác định.
+Điều
+3. Mục tiêu quy hoạch
+Thiết lập trật tự sử dụng kênh tần số vô tuyến điện, thống nhất tiêu chuẩn áp dụng, bảo đảm quản lý, sử dụng tần số vô tuyến điện hợp lý, hiệu quả, tiết kiệm nhằm đáp ứng nhu cầu truyền dẫn tốc độ cao bằng vô tuyến trong băng tần 71 - 76 GHz và 81 - 86 GHz.
+Điều
+4. Nội dung quy hoạch
+Quy hoạch phân kênh tần số vô tuyến điện cho nghiệp vụ Cố định băng tần 71 - 76 GHz và 81 - 86 GHz được quy định tại Phụ lục ban hành kèm theo Thông tư này.
+Điều
+5. Điều khoản thi hành
+1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 5 năm 2025.
+2. Chánh Văn phòng, Cục trưởng Cục Tần số vô tuyến điện, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Khoa học và Công nghệ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+3. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị phản ánh kịp thời về Bộ Khoa học và Công nghệ (Cục Tần số vô tuyến điện) để xem xét, giải quyết./.

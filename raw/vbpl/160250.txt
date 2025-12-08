@@ -1,0 +1,498 @@
+# ItemID: 160250
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T00:59:10.177265
+#============================================================
+
+QUYẾT ĐỊNH
+Ban hành Quy chế bảo vệ bí mật nhà nước
+của Ủy
+ban nhân dân tỉnh
+Sơn La
+ỦY BAN NHÂN DÂN TỈNH SƠN LA
+Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;
+Căn cứ Luật Ban hành văn bản quy phạm pháp luật  ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020.
+Căn cứ Luật Bảo vệ bí mật nhà nước ngày
+15 tháng 11 năm 2018;
+Căn cứ Nghị định số
+34/2016/NĐ-CP,
+ngày 14 tháng 05 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành
+Luật Ban hành văn bản quy phạm pháp luật;
+Căn cứ Nghị định số
+154/2020/NĐ-CP,
+ngày 31 tháng 12 năm 2020 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số
+34/2016/NĐ-CP,
+ngày 14 tháng 05 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành
+Luật Ban hành văn bản quy phạm pháp luật;
+Căn cứ Nghị định số
+26/2020/NĐ-CP,
+ngày 28 tháng 02 năm 2020 của Chính phủ quy định chi tiết thi hành một số điều của Luật Bảo vệ bí mật nhà nước;
+Căn cứ Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ Công an về Ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước;
+Căn cứ văn bản số 4114/BCA-ANCTNB ngày 25/11/2022 của Bộ Công an về việc hướng dẫn thực hiện một số quy định của Luật Bảo vệ bí mật nhà nước;
+Theo đề nghị của Giám đốc Công an tỉnh tại Tờ trình số 425/TTr-CAT-ANCTNB ngày 31 tháng 3 năm 2023.
+QUYẾT ĐỊNH:
+Điều 1.
+Ban hành kèm theo Quyết định này Quy chế bảo vệ bí mật nhà nước của Ủy ban nhân dân tỉnh Sơn La.
+Điều 2.
+Quyết định này có hiệu lực kể từ ngày 25 tháng 04 năm 2023.
+Điều 3.
+Chánh Văn phòng UBND tỉnh, Giám đốc Công an tỉnh, người đứng đầu các Sở, ban, ngành trực thuộc UBND tỉnh; Chủ tịch UBND các huyện, thành phố và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.
+QUY CHẾ
+Bảo vệ bí mật nhà nước của Ủy ban nhân dân tỉnh Sơn La
+(Kèm theo Quyết định số:
+11/2023/QĐ-UBND
+Ngày  13  tháng 04 năm 2023 của Uỷ ban nhân dân tỉnh Sơn La )
+Chương
+I
+QUY ĐỊNH CHUNG
+Điều
+1. Phạm vi điều chỉnh
+Quy chế này quy định về một số nội dung liên quan đến công tác bảo vệ bí mật nhà nước, bao gồm: Xác định bí mật nhà nước và độ mật của bí mật nhà nước; sao, chụp, thống kê, lưu trữ, bảo quản, vận chuyển, giao, nhận, mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ; cung cấp, chuyển giao bí mật nhà nước; hội nghị, hội thảo, cuộc họp có nội dung bí mật nhà nước; thời hạn và gia hạn thời hạn bảo vệ bí mật nhà nước; điều chỉnh độ mật; giải mật; tiêu hủy tài liệu, vật chứa bí mật nhà nước; quy định về biểu mẫu và sử dụng biểu mẫu trong công tác bảo vệ bí mật nhà nước; trách nhiệm bảo vệ bí mật nhà nước; khen thưởng, xử lý vi phạm và giải quyết khiếu nại, tố cáo trong lĩnh vực bảo vệ bí mật nhà nước; chế độ báo cáo về công tác bảo vệ bí mật nhà nước.
+Điều
+2. Đối tượng áp dụng
+Quy chế này áp dụng đối với:
+1. Các cơ quan thuộc Ủy ban nhân dân tỉnh Sơn La bao gồm các cơ quan chuyên môn là các sở, cơ quan ngang sở, các Ban trực thuộc Ủy ban nhân dân tỉnh Sơn La và các cơ quan khác có liên quan trên địa bàn tỉnh Sơn La.
+2. Ủy ban nhân dân huyện, thành phố Sơn La và các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, thành phố Sơn La.
+3. Ủy ban nhân dân phường, xã, thị trấn trên địa bàn tỉnh Sơn La.
+4. Doanh nghiệp Nhà nước thuộc UBND tỉnh Sơn La; các tổ chức chính trị - xã hội và tương đương tỉnh Sơn La
+5. Cán bộ, công chức, viên chức, người lao động và các cá nhân có liên quan đến tiếp cận, quản lý, khai thác, sử dụng và bảo vệ bí mật nhà nước trên địa bàn tỉnh Sơn La.
+6. Các đối tượng điều chỉnh tại khoản 1, 2, 3 Điều này gọi tắt là cơ quan, đơn vị, địa phương.
+Điều
+3. Kinh phí thực hiện công tác Bảo vệ bí mật nhà nước
+Do ngân sách nhà nước bảo đảm phân cấp quản lý ngân sách nhà nước hiện hành. Việc lập dự toán, quản lý, sử dụng, thanh toán, quyết toán nguồn kinh phí thực hiện theo quy định của Luật Ngân sách nhà nước và các văn bản hướng dẫn hiện hành.
+Chương
+II
+QUY ĐỊNH CỤ THỂ
+Điều
+4. Xác định bí mật nhà nước và độ mậ
+t của bí mật nhà nước
+1. Danh mục bí mật nhà nước thuộc các ngành, lĩnh vực phải do Thủ tướng Chính phủ ban hành được phổ biến, sao gửi theo quy định đến cơ quan, tổ chức, đơn vị và các đầu mối trực thuộc có chức năng, nhiệm vụ công tác liên quan để nghiên cứu, quán triệt thực hiện và làm căn cứ xác định độ mật trong quá trình soạn thảo, ban hành, tạo ra bí mật nhà nước.
+2. Thẩm quyền xác định bí mật nhà nước, độ mật bí mật nhà nước:
+Người đứng đầu hoặc cấp phó được ủy quyền của cơ quan, đơn vị, địa phương ban hành, phát hành tài liệu hoặc tạo ra vật chứa bí mật nhà nước có trách nhiệm xác định bí mật nhà nước và độ mật của bí mật nhà nước. Việc ủy quyền xác định bí mật nhà nước và độ mật của bí mật nhà nước phải được thể hiện trong nội quy bảo vệ bí mật nhà nước hoặc quy chế làm việc hoặc văn bản phân công công tác hằng năm của cơ quan, đơn vị, địa phương, trong đó xác định rõ phạm vi, nội dung, thời hạn ủy quyền. Cấp phó được ủy quyền phải chịu trách nhiệm trước cấp trưởng, trước pháp luật và không được ủy quyền tiếp cho người khác.
+3. Trình tự xác định bí mật nhà nước và độ mật của bí mật nhà nước được thực hiện như sau:
+a)  Người soạn thảo, tạo ra thông tin thuộc danh mục bí mật nhà nước khi tiến hành soạn thảo, tạo ra thông tin thuộc danh mục bí mật nhà nước phải đề xuất với người có thẩm quyền quy định tại khoản 1 Điều này và đảm bảo thực hiện theo đúng quy định tại khoản 1, điều 2, Nghị Định số 26/2020NĐ-CP Nghị Định Quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+-
+Việc đề xuất xác định bí mật nhà nước và độ mật của bí mật nhà nước với người có thẩm quyền bằng Tờ trình, Phiếu trình duyệt, ký văn bản hoặc  “Phiếu đề xuất xác định độ mật” theo mẫu số 01a, 01b, 01c tại phụ lục của Quy chế này.
+- Việc đề xuất xác định bí mật nhà nước và độ mật của bí mật nhà nước với người có thẩm quyền bằng “Văn bản xác định độ mật đối với vật, địa điểm, lời nói, hoạt động, hình thức khác chứa bí mật nhà nước” thực hiện đảm bảo áp dụng đúng trường hợp và theo đúng quy định tại mẫu số 01 Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+Trường hợp các văn bản có tính chất lặp đi lặp lại như báo cáo tháng, báo cáo định kỳ có cùng một độ mật thì người có thẩm quyền quy định tại khoản 2 Điều này xác định độ mật một lần cho loại văn bản đó.
+b) Tài liệu bí mật nhà nước phải: Đóng dấu chỉ độ mật (Tuyệt mật; Tối mật; Mật), đóng dấu “Bản số” (ghi rõ bản số mấy) trên tất cả các tài liệu (kể cả bản gốc được lưu tại văn thư) và đúng vị trí theo mẫu số 19 quy định sơ đồ vị trí các dấu mật trên văn bản Ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an.
+c) Cán bộ, công chức, viên chức, người lao động tiếp nhận thông tin thuộc danh mục bí mật nhà nước, nhưng chưa được xác định là bí mật nhà nước phải báo cáo người có thẩm quyền quy định tại khoản 2 Điều này để xác định hoặc chuyển đến cơ quan, tổ chức để xác định theo thẩm quyền. Người được giao xử lý phải đề xuất người có thẩm quyền xác định bí mật nhà nước theo điểm a khoản 3 Điều này. Thông tin tiếp nhận phải được bảo vệ trong quá trình tiếp nhận và xử lý.
+d) Việc soạn thảo tài liệu có chứa nội dung bí mật nhà nước phải được thực hiện trên máy tính độc lập không được kết nối với mạng Internet, mạng máy tính, mạng viễn thông.
+4. Dự thảo văn bản có nội dung bí mật nhà nước khi chưa được người có thẩm quyền quyết định độ mật và ký ban hành thì không đóng dấu chỉ độ mật trên dự thảo văn bản và khi gửi đi phải có văn bản yêu cầu nơi nhận có trách nhiệm bảo vệ nội dung dự thảo bảo đảm không để xảy ra lộ, mất bí mật nhà nước.
+5. Mẫu dấu chỉ độ mật (mẫu số 02), dấu bản số (mẫu số 08) thực hiện theo quy định tại Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+Điều
+5. Sao, chụp tài liệu, vật chứa bí mật nhà nước
+1. Người có thẩm quyền cho phép sao, chụp tài liệu, vật chứa bí mật nhà nước độ Tuyệt mật gồm:
+a) Chủ tịch Ủy ban nhân dân tỉnh Sơn La;
+b) Các Phó Chủ tịch Ủy ban nhân dân tỉnh Sơn La (khi được Chủ tịch Ủy ban nhân dân tỉnh ủy quyền bằng văn bản).
+2. Người có thẩm quyền cho phép sao, chụp tài liệu, vật chứa bí mật nhà nước độ Tối mật gồm:
+a) Những người quy định tại khoản 1 Điều này;
+b) Người đứng đầu các sở, ban, ngành, tổ chức chính trị - xã hội và tương đương tỉnh Sơn La;
+c) Chủ tịch Ủy ban nhân dân các huyện, thành phố thuộc tỉnh Sơn La;
+d) Chủ tịch hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng Giám đốc doanh nghiệp nhà nước tỉnh Sơn La;
+đ) Cấp phó được ủy quyền bằng văn bản của những người được quy định tại điểm b, c, d khoản này.
+3. Người có thẩm quyền cho phép sao, chụp tài liệu, vật chứa bí mật nhà nước độ Mật gồm:
+a) Những người quy định tại khoản 1, khoản 2 Điều này;
+b) Trưởng các phòng thuộc các sở, ban, ngành thuộc tỉnh Sơn La và tương đương; Trưởng các phòng thuộc Ủy ban nhân dân các huyện, thành phố và tương đương.
+4. Việc sao, chụp tài liệu, vật chứa bí mật nhà nước được thực hiện như sau:
+a) Việc sao, chụp tài liệu, vật chứa bí mật nhà nước tiến hành tại địa điểm do người đứng đầu của cơ quan, tổ chức, địa phương quy định tại Nội quy bí mật nhà nước của cơ quan, tổ chức, địa phương.
+b) Sau khi người có thẩm quyền quy định tại khoản 1, khoản 2, khoản 3 Điều này cho phép
+(thể hiện bút phê của người có thẩm quyền trên văn bản hoặc theo mẫu số 02: “Phiếu đề xuất sao tài liệu bí mật nhà nước” tại phụ lục của Quy chế này)
+và phải đảm bảo quy định tại Điều 3 Nghị Định số
+26/2020/NĐ-CP
+ngày 28/02/2020 quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+c) Bản sao tài liệu bí mật nhà nước phải:
+- Đóng dấu “Bản sao số” ở đầu trang của tài liệu, đóng dấu “Bản sao bí mật nhà nước” ở trang cuối của tài liệu theo đúng quy định theo mẫu số 19 quy định Sơ đồ vị trí các dấu mật trên văn bản Ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an.
+- Trường hợp sao nhiều bản có thể thực hiện nhân bản từ văn bản bí mật nhà nước đã có chữ ký người có thẩm quyền, đóng dấu “Bản sao số”, “Bản sao bí mật nhà nước”, ghi hình thức sao, thời gian sao, số lượng bản sao, nơi nhận bản sao. Sau đó photocoppy đủ số lượng đã được lãnh đạo duyệt ký sao; đóng dấu tròn đỏ của cơ quan, tổ chức trên các bản sao; không phải đóng thêm dấu chỉ độ mật đỏ trên các bản sao. Đối với các đơn vị không có con dấu riêng thì người có thẩm quyền ký trực tiếp tại mẫu dấu “Bản sao bí mật nhà nước”.
+d) Bản trích sao tài liệu bí mật nhà nước phải thực hiện theo đúng quy định mẫu số 10 Ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an.
+e) Bản chụp tài liệu, vật chứa bí mật nhà nước phải có “Văn bản ghi nhận việc chụp tài liệu, vật chứa bí mật nhà nước” mẫu số 13 Ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ trưởng Bộ Công an.
+5. Tài liệu bí mật nhà nước được số hóa thành bản ảnh phải thực hiệp chụp theo quy định tại điểm e khoản 4 Điều này. Bản ảnh tài liệu bí mật nhà nước khi in ra giấy phải thực hiện theo quy định về “Sao tài liệu bí mật nhà nước” quy định tại Điều này.
+Điều
+6. Thống kê, lưu trữ, bảo quản tài liệu, vật chứa bí mật nhà nước
+1. Trong năm công tác các cơ quan, đơn vị, địa phương phải thống kê tài liệu, vật chứa bí mật nhà nước đã phát hành và tiếp nhận theo trình tự, thời gian, độ mật quy định tại mẫu số 18 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác Bảo vệ bí mật nhà nước.
+2. Tài liệu, vật chứa bí mật nhà nước được lưu giữ theo hồ sơ chuyên đề, đối tượng, lĩnh vực, có bảng thống kê chi tiết kèm theo, phải được bảo vệ bằng biện pháp thích hợp, bảo đảm an toàn do người đứng đầu cơ quan, đơn vị, địa phương quy định.
+3. Nơi lưu giữ, bảo quản tài liệu, vật chứa bí mật nhà nước phải được xây dựng kiên cố; cửa ra, vào phải có khóa bảo vệ; trang bị phương tiện phòng, chống cháy, nổ, đột nhập, lấy cắp bí mật nhà nước và có phương án bảo vệ.
+Điều
+7. Vận chuyển, giao nhận tài liệu, vật chứa bí mật nhà nước
+1. Việc vận chuyển, giao, nhận tài liệu, vật chứa bí mật nhà nước do cán bộ, công chức, viên chức làm công tác liên quan trực tiếp đến bí mật nhà nước; giao liên, văn thư cơ quan, đơn vị, địa phương thực hiện. Cán bộ, công chức, viên chức làm công tác liên quan trực tiếp đến bí mật nhà nước chỉ vận chuyển, giao, nhận tài liệu, vật chứa bí mật nhà nước khi được lãnh đạo cơ quan, đơn vị, địa phương chỉ đạo.
+2. Vận chuyển tài liệu, vật chứa bí mật nhà nước qua dịch vụ bưu chính được thực hiện theo theo Quyết định số
+37/2021/QĐ-TTg,
+ngày 18/12/2021 của Thủ tướng Chính phủ về “Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước”  và Thông tư số
+15/20222/TT-BTTTT
+ngày 31/10/2022 Quy định chi tiết và hướng dẫn thi hành một số điều của Quyết định số
+37/2021/QĐ-TTg,
+ngày 18/12/2021 của Thủ tướng Chính phủ về “Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước” (gọi tắt là dịch vụ KT1).
+3. Giao, nhận tài liệu, vật chứa bí mật nhà nước được quy định tại Điều 4 Nghị Định số
+26/2020/NĐ-CP
+ngày 28/02/2020 của Thủ tướng Chính phủ quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+Điều
+8. Mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ
+1. Việc mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ để phục vụ công tác ở trong nước phải được người quy định tại khoản 1, 2 Điều 5 Quy chế này trực tiếp quản lý bí mật nhà nước cho phép.
+2. Việc mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ để phục vụ công tác ở nước ngoài phải được Chủ tịch Ủy ban nhân dân tỉnh hoặc các Phó Chủ tịch Ủy ban nhân dân tỉnh được ủy quyền cho phép và phải báo cáo Trưởng đoàn công tác.
+3. Cán bộ, công chức, viên chức, người lao động mang tài liệu, vật chứa bí mật nhà nước, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ phải có văn bản xin phép người có thẩm quyền theo quy định tại khoản 1, khoản 2 Điều này. Văn bản xin phép mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ phục vụ công tác trong nước, nước ngoài đảm bảo các nội dung quy định tại khoản 2, điều 5 Nghị Định số
+26/2020/NĐ-CP
+ngày 28/02/2020 của Thủ tướng Chính phủ quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+4. Khi kết thúc nhiệm vụ phải báo cáo bằng văn bản người có thẩm quyền tại khoản 1, khoản 2 Điều này về việc quản lý sử dụng bí mật nhà nước và nộp lại cho cơ quan, tổ chức.
+5. Trong thời gian mang tài liệu, vật chứa bí mật nhà nước ra khỏi nơi lưu giữ, nếu phát hiện bí mật nhà nước bị lộ, bị mất, người mang tài liệu, vật chứa bí mật nhà nước phải báo cáo ngay với người có thẩm quyền theo quy định tại khoản 1, khoản 2 Điều này để có biện pháp xử lý và khắc phục hậu quả.
+Điều
+9. Cung cấp, chuyển giao bí mật nhà nước cho cơ quan, tổ chức, người Việt Nam được giao thực hiện nhiệm vụ liên quan trực tiếp đến bí mật nhà nước
+1. Người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước độ Tuyệt mật: Chủ tịch Ủy ban nhân dân tỉnh.
+2. Người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước độ Tối mật bao gồm:
+a) Chủ tịch Ủy ban nhân dân tỉnh.
+b) Chủ tịch Ủy ban nhân dân cấp huyện.
+c) Người đứng đầu sở, ban, ngành cấp tỉnh và tương đương.
+d) Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng giám đốc doanh nghiệp nhà nước.
+3. Người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước độ Mật bao gồm:
+a) Những người quy định tại khoản 1, 2 Điều này.
+b) Người đứng đầu đơn vị cấp phòng trực thuộc sở, ban, ngành thuộc UBND tỉnh Sơn La và tương đương.
+c) Người đứng đầu đơn vị cấp phòng trực thuộc Ủy ban nhân dân cấp huyện và tương đương.
+4. Cơ quan, tổ chức, địa phương và cán bộ, công chức, viên chức được giao thực hiện nhiệm vụ liên quan trực tiếp đến bí mật nhà nước được đề nghị cung cấp, chuyển giao bí mật nhà nước.
+5. Việc đề nghị cung cấp, chuyển giao bí mật nhà nước phải có văn bản theo mẫu số 17 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước gửi người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước nêu tại khoản 1, 2, 3 Điều này.
+6. Trường hợp từ chối cung cấp, chuyển giao bí mật nhà nước, người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước tại khoản 1, 2, 3 Điều này phải trả lời bằng văn bản và nêu rõ lý do.
+Điều
+10. Cung cấp, chuyển giao bí mật nhà nước cho cơ quan, tổ chức, cá nhân nước ngoài
+1. Thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước cho cơ quan, tổ chức, cá nhân nước ngoài được quy định như sau:
+a) Thủ tướng Chính phủ quyết định cung cấp, chuyển giao bí mật nhà nước độ Tuyệt mật;
+b) Chủ tịch Ủy ban nhân dân tỉnh Sơn La quyết định cung cấp, chuyển giao bí mật nhà nước độ Tối mật, độ Mật thuộc phạm vi quản lý.
+2. Việc đề nghị cung cấp, chuyển giao bí mật nhà nước phải có văn bản theo mẫu số 17 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước gửi người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước nêu tại khoản 1 Điều này.
+3. Trường hợp từ chối cung cấp, chuyển giao bí mật nhà nước, người có thẩm quyền quyết định việc cung cấp, chuyển giao bí mật nhà nước nêu tại khoản 1 Điều này phải trả lời bằng văn bản và nêu rõ lý do.
+Điều
+11. Hội nghị, hội thảo, cuộc họp có nội dung bí mật nhà nước của cơ quan, đơn vị, địa phương tổ chức
+1. Thẩm quyền quyết định tổ chức hội nghị, hội thảo, cuộc họp có nội dung bí mật nhà nước
+a) Trường hợp không có yếu tố nước ngoài, người có thẩm quyền cung cấp, chuyển giao bí mật nhà nước theo từng mức độ mật quy định tại khoản 1, khoản 2 và khoản 3 Điều 9 Quy chế này quyết định việc tổ chức hội nghị, hội thảo, cuộc họp;
+b) Trường hợp có yếu tố nước ngoài, người có thẩm quyền cung cấp, chuyển giao bí mật nhà nước theo từng mức độ mật quy định tại khoản 1 Điều 10 Quy chế này quyết định việc tổ chức hội nghị, hội thảo, cuộc họp. Quyết định của người có thẩm quyền cho phép tổ chức hội nghị, hội thảo, cuộc họp có yếu tố nước ngoài phải được thể hiện bằng văn bản.
+2. Trường hợp các cuộc họp trong nội bộ cơ quan, đơn vị, địa phương có tính chất lặp đi lặp lại như họp giao ban, họp hội ý, nội dung có cùng một độ mật thì người có thẩm theo quy định tại điểm a khoản 1 Điều này quyết định một lần và quy định cụ thể trong nội quy bảo vệ bí mật nhà nước của cơ quan, đơn vị, địa phương.
+3. Địa điểm, phương tiện, thiết bị sử dụng, phương án bảo vệ hội nghị, hội thảo, cuộc họp có nội dung bí mật nhà nước được quy định tại Nội quy của cơ quan, đơn vị, địa phương và đảm bảo quy định tại Điều 6 Nghị Định số
+26/2020/NĐ-CP
+ngày 28/02/2020 của Thủ tướng Chính phủ quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+Điều
+12. Thời hạn và gia hạn thời hạn bảo vệ bí mật nhà nước
+1. Thời hạn bảo vệ bí mật nhà nước theo quy định tại khoản 1, khoản 3 Điều 19 Luật Bảo vệ bí mật nhà nước. Thời hạn bảo vệ bí mật nhà nước theo quy định tại khoản 1 Điều 19 Luật Bảo vệ bí mật nhà nước có thể ngắn hơn nhưng phải xác định cụ thể tại tài liệu, vật chứa bí mật nhà nước khi xác định độ mật và được đóng dấu “Thời hạn bảo vệ bí mật nhà nước” theo mẫu số 04 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+2. Việc gia hạn thời hạn bảo vệ bí mật nhà nước theo quy định tại Điều 20 Luật Bảo vệ bí mật nhà nước và được đóng dấu “Gia hạn thời hạn bảo vệ bí mật nhà nước” theo mẫu số 04 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+Điều
+13. Điều chỉnh độ mật
+1. Người có thẩm quyền quy định tại khoản 2, Điều 4 Quy chế này quyết định điều chỉnh độ mật của bí mật nhà nước.
+2. Việc điều chỉnh độ mật thực hiện theo quy định tại Điều 21 Luật Bảo vệ bí mật nhà nước
+3. Các loại dấu điều chỉnh độ mật thực hiện theo mẫu số 06 ban hành kèm theo Thông tư số
+24/2020/TT-BCA
+ngày 10 tháng 3 năm 2020 của Bộ trưởng Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+Điều
+14. Giải mật
+1. Bí mật nhà nước đương nhiên giải mật trong các trường hợp sau:
+a) Khi các tài liệu bí mật nhà nước hết thời hạn bảo vệ bí mật nhà nước và hết thời gian gia hạn thời hạn bảo vệ bí mật nhà nước quy định tại Điều 19, Điều 20 Luật Bảo vệ bí mật nhà nước cán bộ, công chức, viên chức, người lao động đang quản lý, lưu giữ tài liệu bí mật nhà nước đóng thành tập hồ sơ tài liệu riêng và chuyển về chế độ lưu trữ, bảo quản tài liệu thông thường.
+b) Đối với các tài liệu xác định không còn thuộc danh mục bí mật nhà nước cơ quan, tổ chức xác định bí mật nhà nước thực hiện theo quy định tại khoản 3, điều 22 Luật bảo vệ bí mật nhà nước.
+2. Bí mật nhà nước được giải mật toàn bộ hoặc một phần trong trường hợp cần giải mật để đáp ứng yêu cầu thực tiễn bảo vệ lợi ích quốc gia, dân tộc, phát triển kinh tế - xã hội, hội nhập, hợp tác quốc tế tiến hành giải mật theo trình tự, thủ tục theo quy định tại khoản 4, 5, 6 Điều 22 Luật Bảo vệ bí mật nhà nước.
+Điều
+15. Tiêu hủy tài liệu, vật chứa bí mật nhà nước
+1. Thẩm quyền tiêu hủy tài liệu, vật chứa bí mật nhà nước:
+a) Người có thẩm quyền quyết định tiêu hủy tài liệu, vật chứa bí mật nhà nước:
+- Chủ tịch Ủy ban nhân dân tỉnh.
+- Chủ tịch Ủy ban nhân dân cấp huyện.
+- Người đứng đầu sở, ban, ngành cấp tỉnh và tương đương.
+- Chủ tịch Hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng giám đốc doanh nghiệp nhà nước.
+b) Người đang quản lý tài liệu, vật chứa bí mật nhà nước được quyền tiêu hủy trong trường hợp quy định tại điểm b, khoản 1, điều 23 Luật Bảo vệ bí mật nhà nước .
+2. Các trường hợp tiêu hủy tài liệu, vật chứa bí mật nhà nước quy định tại khoản 1, điều 23 Luật bảo vệ bí mật nhà nước. Trình tự tiến hành tiêu hủy trong từng trường hợp được quy định tại điểm c, khoản 3 và khoản 4, điều 23 Luật bảo vệ bí mật nhà nước.
+Điều
+16. Quy định về biểu mẫu và sử dụng biểu mẫu trong công tác bảo vệ bí mật nhà nước
+1. UBND tỉnh; các Sở, ban, ngành trực thuộc UBND tỉnh; UBND các huyện, thành phố; UBND các xã, phường, thị trấn có trách nhiệm trang bị, tổ chức sử dụng các loại biểu mẫu đảm bảo theo đúng quy định tại Thông tư số
+24/2020/TT-BCA
+ngày 10/3/2020 của Bộ Công an ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước.
+2. Các mẫu: Phiếu đề xuất xác định bí mật nhà nước; Phiếu đề xuất sao tài liệu bí mật nhà nước; Bản cam kết bí mật nhà nước được quy định và thực hiện theo hướng dẫn tại Phụ lục của Quy chế này.
+3. Bộ phận văn thư của các cơ quan, đơn vị, địa phương xử lý tài liệu, vật mang bí mật nhà nước có trách nhiệm quản lý và đóng các loại con dấu được trang bị sử dụng trong công tác bí mật nhà nước theo sự chỉ đạo của người đứng đầu cơ quan, đơn vị, địa phương.
+Chương
+III
+TRÁCH NHIỆM, TỔ CHỨC THỰC HIỆN
+Điều
+17. Trách nhiệm của các cơ quan, đơn vị
+1. Công an tỉnh:
+- Hướng dẫn thực hiện công tác bảo vệ bí mật nhà nước; tổ chức bồi dưỡng nghiệp vụ, kiến thức bảo vệ bí mật nhà nước.
+- Phòng, chống vi phạm pháp luật bảo vệ bí mật nhà nước.
+- Chủ trì tham mưu kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về bảo vệ bí mật nhà nước.
+2. Văn phòng UBND tỉnh:
+a) Là cơ quan đầu mối có trách nhiệm tham mưu giúp UBND tỉnh, Chủ tịch UBND tỉnh tổ chức thực hiện, chỉ đạo, điều hành công tác quản lý nhà nước về bí mật nhà trên địa bàn tỉnh.
+b) Tham mưu Chủ tịch UBND ban hành các văn bản chỉ đạo, chấn chỉnh các cơ quan, đơn vị trong thực hiện công tác bảo vệ bí mật nhà nước.
+c) Theo dõi, hướng dẫn, đôn đốc, kiểm tra các cơ quan, đơn vị triển khai thực hiện công tác bảo vệ bí mật nhà nước và Quy chế này.
+d) Phối hợp kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về bảo vệ bí mật nhà nước.
+đ) Tổ chức sơ kết, tổng kết và báo cáo kết quả thực hiện công tác bảo vệ bí mật nhà nước theo quy định tại Điều 8 Nghị Định
+26/2020/NĐ-CP
+ngày 28/02/2020 của Chính phủ.
+e) Tổng hợp các kiến nghị, đề xuất của các cơ quan, đơn vị về việc sửa đổi, bổ sung danh mục bí mật nhà nước và Quy chế này báo cáo Thường trực UBND tỉnh.
+3. Sở Nội vụ: Chủ trì, phối hợp với Văn phòng UBND tỉnh tham mưu phân công người thực hiện nhiệm vụ chuyên trách bảo vệ bí mật nhà nước của UBND tỉnh tại Văn phòng UBND tỉnh (Phòng Tổ chức, hành chính, quản trị) theo quy định tại khoản 2 Điều 7 Nghị Định
+26/2020/NĐ-CP
+ngày 28/02/2020 của Chính phủ.
+4. Sở Tài chính: Căn cứ dự toán kinh phí do các Sở, ngành lập để thẩm định nhu cầu kinh phí phục vụ công tác bảo vệ bí mật nhà nước, trình cấp có thẩm quyền xem xét, phê duyệt theo quy định về phân cấp quản lý ngân sách nhà nước hiện hành.
+Điều
+18.
+Trách nhiệm của người đứng đầu các cơ quan, đơn vị trực thuộc UBND tỉnh; Chủ tịch UBND các huyện, thành phố; Chủ tịch UBND các xã, phường, thị trấn
+1. Tổ chức thực hiện công tác bảo vệ bí mật nhà nước trong phạm vi quản lý theo đúng các quy định của pháp luật có liên quan về bảo vệ bí mật nhà nước và Quy chế bảo vệ bí mật nhà nước của UBND tỉnh.
+2. Ban hành nội quy bảo vệ bí mật nhà nước trong cơ quan, đơn vị, địa phương.
+3. Phân công người thực hiện nhiệm vụ kiêm nhiệm bảo vệ bí mật nhà nước tại văn phòng hoặc đơn vị hành chính, tổng hợp.
+4. Chỉ đạo, kiểm tra, đôn đốc việc thực hiện và chấp hành quy định của pháp luật, quy chế về bảo vệ bí mật nhà nước thuộc phạm vi quản lý.
+5. Chỉ đạo xử lý và kịp thời thông tin, phối hợp với cơ quan Công an khi xảy ra lộ, mất bí mật nhà nước thuộc phạm vi quản lý.
+6. Khi người được phân công quản lý bí mật nhà nước thôi việc, chuyển công tác, nghỉ hưu, từ trần hoặc vì lý do khác mà không được phân công tiếp tục quản lý bí mật nhà nước phải tổ chức thu hồi tài liệu, vật chứa bí mật nhà nước và yêu cầu bàn giao bí mật nhà nước (phải có biên bản bàn giao) cho cơ quan, đơn vị có thẩm quyền quản lý và cam kết bảo vệ bí mật nhà nước đã quản lý (thực hiện theo mẫu số 03 tại phụ lục của Quy chế này).
+7. Phổ biến, sao gửi các danh mục bí mật nhà nước thuộc các ngành, lĩnh vực đến các phòng, ban của cơ quan, đơn vị để nghiên cứu, quán triệt thực hiện và làm căn cứ xác định độ mật trong quá trình soạn thảo, ban hành, tạo ra bí mật nhà nước.
+8. Báo cáo kết quả thực hiện công tác bảo vệ bí mật nhà nước trong phạm vi quản lý đảm bảo thời hạn, nội dung theo quy định tại Điều 8 Nghị Định
+26/2020/NĐ-CP
+ngày 28/02/2020 của Chính phủ gửi Văn phòng UBND tỉnh tổng hợp báo báo Thường trực UBND tỉnh.
+Điều
+19. Khen thưởng, xử lý vi phạm
+và giải quyết khiếu nại, tố cáo trong lĩnh vực bảo vệ bí mật nhà nước
+1. Cơ quan, đơn vị, cá nhân có thành tích trong công tác bảo vệ bí mật nhà nước thì được khen thưởng theo quy định của pháp luật.
+2. Mọi hành vi vi phạm pháp luật về bảo vệ bí mật nhà nước và Quy chế này thì tùy theo tính chất, mức độ hậu quả xảy ra thì sẽ bị xử lý theo quy định của cơ quan và của pháp luật.
+3. Khi xảy ra lộ, mất bí mật nhà nước hoặc có khiếu nại, tố cáo trong lĩnh vực bảo vệ bí mật nhà nước các cơ quan, đơn vị có trách nhiệm phối hợp với cơ quan Công an, các cơ quan, tổ chức, cá nhân có liên quan để giải quyết theo quy định của pháp luật.
+Điều
+20. Chế độ báo cáo về công tác bảo vệ bí mật nhà nước
+1. Người đứng đầu cơ quan, đơn vị, địa phương quy định tại điểm b, c, d, khoản 2, điều 5 Quy chế này phải thực hiện chế độ báo cáo về công tác bảo vệ bí mật nhà nước trong phạm vi quản lý gửi đến Ủy ban nhân dân tỉnh (qua Công an tỉnh và Văn phòng UBND tỉnh) để tổng hợp gửi Bộ Công an báo cáo Thủ tướng Chính phủ.
+2. Thời hạn báo cáo, thời hạn số liệu và nội dung báo cáo được quy định tại khoản 1, khoản 2 điều 8 Nghị Định số
+26/2020/NĐ-CP
+ngày 28/2/2020 Quy định chi tiết một số điều của Luật Bảo vệ bí mật nhà nước.
+Điều
+21
+.
+Điều khoản thi hành
+1. Quy chế này có hiệu lực thi hành kể từ ngày được nêu trong Quyết định ban hành của Ủy ban nhân dân tỉnh Sơn La.
+2. Người đứng đầu các sở, ban, ngành, tổ chức chính trị - xã hội; Chủ tịch Ủy ban nhân dân các huyện, thành phố thuộc tỉnh Sơn La; Chủ tịch hội đồng thành viên, Chủ tịch công ty, Giám đốc hoặc Tổng Giám đốc doanh nghiệp nhà nước tại tỉnh Sơn La có liên quan chịu trách nhiệm thi hành Quy chế này.
+3. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các cơ quan, đơn vị, địa phương báo cáo về Ủy ban nhân dân tỉnh (qua Công an tỉnh) để được hướng dẫn./.
+PHỤ LỤC
+CÁC BIỂU MẪU TRONG CÔNG TÁC BẢO VỆ BÍ MẬT NHÀ NƯỚC
+(Ban hành Kèm theo Quyết định số:
+11/2023/QĐ-UBND
+Ngày  13   tháng 4 năm 2023
+của UBND tỉnh Sơn La )
+Mẫu số 01a
+Phiếu đề xuất độ mật
+(dùng cho tài liệu bí mật nhà nước thuộc thẩm quyền ban hành
+cấp phòng hoặc tương đương)
+Mẫu số 01b
+Phiếu đề xuất độ mật
+(dùng cho tài liệu bí mật nhà nước thuộc thẩm quyền ban hành
+các sở, ban, ngành hoặc tương đương)
+Mẫu số 01c
+Phiếu đề xuất độ mật
+(dùng cho tài liệu bí mật nhà nước thuộc thẩm quyền ban hành của
+UBND tỉnh)
+Mẫu số 02
+Phiếu đề xuất sao tài liệu bí mật nhà nước
+Mẫu số 03
+Bản cam kết bí mật nhà nước
+Mẫu số 01a
+TÊN CƠ QUAN
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Sơn La, ngày      tháng      năm
+PHIẾU ĐỀ XUẤT XÁC ĐỊNH BÍ MẬT NHÀ NƯỚC
+(*)
+Kính gửi:
+(Nêu rõ đầy đủ họ tên, chức vụ của đ/c Trưởng phòng
+hoặc tương đương)
+.
+1.
+Tên văn bản hoặc trích yếu nội dung văn bản: ………………………..
+2.
+Đơn vị chủ trì xây dựng văn bản:……………………………………....
+3.
+Họ tên cán bộ soạn thảo văn bản:……………………………………….
+4.
+Đề xuất độ mật:…………….........................
+( Mật, tuyệt mật, tối mật)
+5.
+Căn cứ đề xuất: điểm..khoản..điều..Quyết định số…ngày…tháng…năm của Thủ tướng chính phủ ban hành danh mục BMNN trong lĩnh vực……)
+6.
+Số lượng phát hành: ……….bản
+(tính cả bản gốc có chữ ký tươi).
+7.
+Nơi nhận:....
+...............................................................................................
+8.
+Việc sao, chụp tài liệu:...........
+(Được phép sao, chụp hoặc không được phép sao, chụp)
+9.
+Ngày, tháng, năm xác định:………….
+(Ngày lấy số văn bản)
+.
+XÁC NHẬN CỦA LÃNH ĐẠO CÓ THẨM QUYỀN XÁC ĐỊNH ĐỘ MẬT
+CÁN BỘ SOẠN THẢO
+VĂN BẢN
+* Chú ý:
+Phiếu đề xuất xác định bí mật nhà nước của văn bản được lưu giữ cùng bản gốc tại bộ phận văn thư, lưu trữ của đơn vị phát hành tài liệu.
+Mẫu số 01b
+TÊN CƠ QUAN
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Sơn La, ngày      tháng      năm
+PHIẾU ĐỀ XUẤT XÁC ĐỊNH BÍ MẬT NHÀ NƯỚC
+(*)
+Kính gửi:
+(Nêu rõ đầy đủ họ tên, chức vụ của đ/c Giám đốc sở, ban, ngành
+hoặc tương đương)
+.
+1.
+Tên văn bản hoặc trích yếu nội dung văn bản: ………………………..
+2.
+Đơn vị chủ trì xây dựng văn bản:……………………………………....
+3.
+Họ tên cán bộ soạn thảo văn bản:……………………………………….
+4.
+Đề xuất độ mật:…………….........................
+( Mật, tuyệt mật, tối mật)
+5.
+Căn cứ đề xuất: điểm..khoản..điều..Quyết định số…ngày…tháng…năm của Thủ tướng chính phủ ban hành danh mục BMNN trong lĩnh vực……)
+6.
+Số lượng phát hành: ……….bản
+(tính cả bản gốc có chữ ký tươi).
+7.
+Nơi nhận:.............................................................................................
+8.
+Việc sao, chụp tài liệu:...........
+(Được phép sao, chụp hoặc không được phép sao, chụp)
+9.
+Ngày, tháng, năm xác định:………….
+(Ngày lấy số văn bản)
+.
+XÁC NHẬN CỦA
+LÃNH ĐẠO PHÒNG
+CÁN BỘ SOẠN THẢO VĂN BẢN
+XÁC NHẬN CỦA LÃNH ĐẠO
+CÓ THẨM QUYỀN XÁC ĐỊNH ĐỘ MẬT
+(
+đ/c Giám đốc sở, ban, ngành hoặc tương đương
+)
+* Chú ý:
+Phiếu đề xuất xác định bí mật nhà nước của văn bản được lưu giữ cùng bản gốc tại bộ phận văn thư, lưu trữ của đơn vị phát hành tài liệu.
+Mẫu số 01c
+TÊN CƠ QUAN
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Sơn La, ngày      tháng      năm
+PHIẾU ĐỀ XUẤT XÁC ĐỊNH BÍ MẬT NHÀ NƯỚC
+(*)
+Kính gửi:
+(
+đ/c ký ban hành văn bản)
+1.
+Tên văn bản hoặc trích yếu nội dung văn bản:………………………....................
+2.
+Đơn vị chủ trì xây dựng văn bản:……………………………………...............................
+3.
+Họ tên cán bộ soạn thảo văn bản:………………………………………..........................
+4.
+Đề xuất độ mật:……………................................................
+(Mật, tuyệt mật, tối mật)
+5.
+Căn cứ đề xuất: điểm..khoản..điều..Quyết định số…ngày…tháng…năm của Thủ tướng chính phủ ban hành danh mục BMNN trong lĩnh vực……)
+6.
+Số lượng phát hành: ..........……….bản
+(tính cả bản gốc có chữ ký tươi).
+7.
+Nơi nhận:....
+.......................................................................................................................................
+8.
+Việc sao, chụp tài liệu:.....................
+(Được phép sao, chụp hoặc không được phép sao, chụp)
+9.
+Ngày, tháng, năm xác định:…………................................
+(Ngày lấy số văn bản)
+CÁN BỘ SOẠN THẢO VĂN BẢN
+Ý KIẾN LÃNH ĐẠO PHÒNG, BAN  HOẶC TƯƠNG ĐƯƠNG
+Ý KIẾN LÃNH ĐẠO SỞ, BAN, NGÀNH HOẶC TƯƠNG ĐƯƠNG
+PHÊ DUYỆT CỦA
+THƯỜNG TRỰC UBND TỈNH
+* Chú ý:
+Phiếu đề xuất xác định bí mật nhà nước của văn bản được lưu giữ cùng bản gốc tại bộ phận văn thư, lưu trữ của đơn vị phát hành tài liệu.
+Mẫu số 02
+TÊN CƠ QUAN
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Sơn La, ngày      tháng      năm
+PHIẾU ĐỀ XUẤT SAO TÀI LIỆU BÍ MẬT NHÀ NƯỚC
+Kính gửi:
+(Người có thẩm quyền cho phép sao tài liệu BMNN)
+Căn cứ vào điều 11 Luật số
+29/2018/QH14
+ngày 15 tháng 11 năm 2018 Luật bảo vệ bí mật nhà nước; Căn cứ vào điều 3 Nghị định số
+26/2020/NĐ-CP
+ngày 28 tháng 2 năm 2020 của Thủ tướng Chính phủ Quyết định về ban hành danh mục bí mật nhà nước trong lĩnh vực an ninh quốc gia, trật tự, an toàn xã hội; Căn cứ vào điều 5 Quy chế bí mật nhà nước của Ủy ban nhân dân tỉnh Sơn La.
+Tôi xin đề xuất với đồng chí
+(nêu rõ tên, chức vụ người có thẩm quyền)
+sao tài liệu mật sau:
+1.
+Tên văn bản hoặc trích yếu nội dung văn bản:………………………...................
+2.
+Đơn vị ban hành văn bản:……………………………………................................................
+3.
+Độ mật văn bản:…………….......................
+( Mật, tuyệt mật, tối mật)
+4.
+Họ và tên cán bộ đề xuất sao tài liệu:...............................................................................
+5.
+Hình thức sao:.................................
+(Sao y bản chính; sao lục)
+6.
+Mục đích sao tài liệu:................................................................................................................
+7.
+Số lượng bản sao:..............................bản
+8.
+Nơi nhận:...
+........................................................................................................................................
+9.
+Ngày, tháng, năm sao tài liệu:.............................................................................................
+Kính đề nghị đồng chí phê duyệt để triển khai thực hiện./.
+LÃNH ĐẠO CÓ THẨM QUYỀN
+CÁN BỘ ĐỀ XUẤT SAO
+VĂN BẢN
+Mẫu số 03
+TÊN CƠ QUAN
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Sơn La, ngày      tháng     năm
+BẢN CAM KẾT
+BẢO VỆ BÍ MẬT NHÀ NƯỚC
+(*)
+Họ và tên:………………………………………………………………………....................................
+Ngày, tháng, năm sinh:…………………………………………………………...........................
+Quê quán:………………………………………………………………………....................................
+Chức vụ:…………………………………………………………………………..................................
+Đơn vị công tác:…………………………………………………………………..............................
+Nhiệm vụ được phân công:……………………………………………………..........................
+Lý do bàn giao
+:
+...................................(thôi việc, chuyển công tác, nghỉ hưu hoặc vì lý do khác mà không được phân công tiếp tục quản lý bí mật nhà nước).
+Tôi xin cam kết như sau:
+1.
+Chấp hành nghiêm các quy định của Đảng, pháp luật của Nhà, của Ngành và nội quy, quy định của cơ quan về công tác bảo vệ BMNN.
+2.
+Không tự ý tiêu hủy, tiết lộ, cung cấp……… BMNN, bí mật nội bộ cơ quan mà tôi được giao quản lý, tiếp nhận, sử dụng, lưu giữ cho cá nhân, tổ chức không có trách nhiệm.
+3.
+Bàn giao đầy đủ hồ sơ, tài liệu BMNN
+(có biên bản bàn giao kèm theo)
+mà tôi được giao quản lý, tiếp nhận, sử dụng, lưu giữ cho cơ quan quản lý.
+Tôi xin hoàn toàn chịu trách nhiệm trước pháp luật, Ngành và cơ quan về nội dung cam kết trên./.
+XÁC NHẬN CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, ĐƠN VỊ, ĐỊA PHƯƠNG
+(Ký, ghi rõ họ tên và đóng dấu)
+NGƯỜI CAM KẾT
+(Ký, ghi rõ họ tên)
+* Chú ý:
+áp dụng cho các trường hợp trước khi thôi việc, chuyển công tác, nghỉ hưu hoặc vì lý do khác mà không được phân công tiếp tục quản lý bí mật nhà nước

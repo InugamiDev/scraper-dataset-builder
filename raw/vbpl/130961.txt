@@ -1,0 +1,45 @@
+# ItemID: 130961
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:44:09.254792
+#============================================================
+
+THÔNG TƯ
+B
+an hành Sửa đổi
+0
+1:2018 QCVN
+0
+9:2012/BKHCN
+Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối với thiết bị điện
+và điện tử và mục đích tương tự
+____________________________
+Căn cứ Luật Tiêu chuẩn và quy chuẩn kỹ thuật ngày 29 tháng 6 năm 2006;
+Căn cứ Nghị định số 127
+/
+2007/NĐ-CP ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết thi hành một số Điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật;
+Căn cứ Nghị định số
+95/2017/NĐ-CP ngày
+16 tháng 8 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ;
+Theo đề nghị của Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng và Vụ trưởng Vụ Pháp chế;
+Bộ trưởng Bộ Khoa học và Công nghệ ban hành Sửa đổi 1:2018 QCVN 9:2012/BKHCN Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối với thiết bị điện và điện tử và mục đích tương tự.
+Điều
+1.
+Ban hành kèm theo Thông tư này Sửa đổi 1:2018 QCVN 9:2012/BKHCN Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối với thiết bị điện và điện tử gia dụng và các mục đích tương tự (sau đây viết tắt là quy chuẩn).
+Điều
+2.
+Lộ trình áp dụng đối với các thiết bị điện, điện tử quy định tại Quy chuẩn này như sau:
+1. Máy sấy tóc: kể từ ngày 01 tháng 9 năm 2019 phải đáp ứng các yêu cầu quy định tại Quy chuẩn này trước khi lưu thông trên thị trường;
+2. Máy xay sinh tố, máy ép trái cây, máy xay thịt, máy đánh trứng: kể từ ngày 01 tháng 7 năm 2020 phải đáp ứng các yêu cầu quy định tại Quy chuẩn này trước khi lưu thông trên thị trường;
+3. Lò vi sóng (kể cả loại kết hợp), bếp điện (bao gồm bếp điện từ): kể từ ngày 01 tháng 7 năm 2021 phải đáp ứng các yêu cầu quy định tại Quy chuẩn này trước khi lưu thông trên thị trường;
+Điều
+3.
+Khuyến khích tổ chức, cá nhân sản xuất, kinh doanh, nhập khẩu các thiết bị điện và điện tử gia dụng áp dụng quy chuẩn này và thực hiện công bố hợp quy trước thời hạn có hiệu lực quy định tại Điều 2 Thông tư này.
+Điều
+4.
+Tổ chức thực hiện
+1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 9 năm 2018.
+2. Tổ chức, cá nhân sản xuất, kinh doanh, nhập khẩu thiết bị điện và điện tử tương ứng quy định tại Điều 2 Thông tư này chuẩn bị yêu cầu kỹ thuật cần thiết để áp dụng các quy định của Sửa đổi 1:2018 QCVN 9:2012/BKHCN kể từ ngày Thông tư này có hiệu lực thi hành đến trước thời điểm quy định tại Điều 2 Thông tư này.
+3. Thiết bị điện và điện tử đã được sản xuất, kinh doanh, nhập khẩu trước thời điểm tương ứng quy định tại Điều 2 Thông tư này được tiếp tục lưu thông trên thị trường nhưng không quá 06 tháng (sáu tháng) kể từ thời điểm quy định tại Điều 2 Thông tư này.
+4. Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng có trách nhiệm tổ chức hướng dẫn và triển khai thực hiện Thông tư này.
+5. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân kịp thời phản ánh về Bộ Khoa học và Công nghệ để được hướng dẫn hoặc nghiên cứu sửa đổi, bổ sung cho phù hợp.
+6. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.

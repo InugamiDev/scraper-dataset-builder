@@ -1,0 +1,40 @@
+# ItemID: 77358
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T08:20:13.721387
+#============================================================
+
+QUYẾT ĐỊNH
+Quy định tạm thời về cước kết nối đối với dịch vụ điện thoại IP quốc tế chiều từ Việt Nam đi quốc tế
+_____________________________
+BỘ TRƯỞNG BỘ BƯU CHÍNH VIỄN THÔNG
+Căn cứ Nghị định số
+90/2002/NĐ-CP
+ngày 11/11/2002 của Chính phủ về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Bưu chính, Viễn thông;
+Căn cứ Quyết định số
+99/1998/QĐ-TTg
+ngày 26/5/1998 của Thủ tướng Chính phủ về quản lý giá và cước bưu chính, viễn thông;
+Căn cứ Thông tư số
+03/1999/TT-TCBĐ
+ngày 11/5/1999 của Tổng cục Bưu điện hướng dẫn thực hiện Nghị định số
+109/1997/NĐ-CP
+ngày 12/11/1997 của Chính phủ về bưu chính và viễn thông và Quyết định số
+99/1998/QĐ-TTg
+ngày 26/5/1998 của Thủ tướng Chính phủ về quản lý giá và cước bưu chính, viễn thông;
+Theo đề nghị của Vụ trưởng Vụ Kế hoạch – Tài chính,
+QUYẾT ĐỊNH:
+Điều
+1.
+Cước kết nối đối với dịch vụ điện thoại IP quốc tế chiều từ Việt Nam đi quốc tế được tính theo cộng dồn lưu lượng các cuộc liên lạc điện thoại IP từ Việt Nam đi quốc tế và đuợc qui định như sau:
+1. Đối với các cuộc gọi từ mạng cố định qua POP do doanh nghiệp cung cấp dịch vụ điện thoại IP quốc tế thiết lập tại tỉnh:
+- Cước kết nối trả mạng điện thoại cố định nội tỉnh: 0,35 USD/phút;
+- Cước trả mạng điện thoại nội tỉnh để lập hoá đơn và thu cước cho doanh nghiệp cung cấp dịch vụ điện thoại IP: 0,05 USD/phút.
+2. Đối với các cuộc gọi từ mạng cố định tại các tỉnh của doanh nghiệp cung cấp dịch vụ điện thoại IP quốc tế chưa thiết lập POP:
+- Cước kết nối trả mạng điện thoại cố định nội tỉnh: 0,35 USD/phút;
+- Cước trả mạng điện thoại nội tỉnh để lập hoá đơn và thu cước cho doanh nghiệp cung cấp dịch vụ điện thoại IP: 0,05 USD/phút.
+- Cước kết nối trả mạng điện thoại đường dài liên tỉnh (PSTN): 0,10 USD/phút.
+Điều
+2.
+Quyết định này có hiệu lực kể từ ngày 01/4/2003. Các qui định có liên quan trước đây trái với Quyết định này đều bãi bỏ.
+Điều
+3.
+Chánh Văn phòng, Vụ trưởng Vụ Kế hoạch – Tài chính, Thủ trưởng các đơn vị thuộc Bộ Bưu chính, Viễn thông, Tổng Giám đốc, Giám đốc các doanh nghiệp cung cấp dịch vụ điện thoại quốc tế mạng PSTN và các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.

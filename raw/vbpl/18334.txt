@@ -1,0 +1,42 @@
+# ItemID: 18334
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T06:00:21.458342
+#============================================================
+
+QUYẾT ĐỊNH
+Về việc ban hành Mã ngân hàng trong hệ thống thanh toán điện tử
+liên ngân hàng
+_______________________
+THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC
+Căn cứ Luật Ngân hàng Nhà nước Việt Nam số
+01/1997/QH10
+ngày 12 tháng 12 năm 1997;
+Căn cứ Nghị định số 15/CP ngày 02 tháng 03 năm 1993 của Chính phủ về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, cơ quan ngang Bộ;
+Căn cứ Nghị định
+64/2001/NĐ-CP
+ngày 20/9/2001 của Chính phủ về hoạt động thanh toán qua các tổ chức cung ứng dịch vụ thanh toán;
+Căn cứ Quyết định số
+44/2002/QĐ-TTg
+ngày 21/03/2002 của Thủ tướng Chính phủ về việc sử dụng chứng từ điện tử làm chứng từ kế toán để hạch toán và thanh toán vốn của các Tổ chức cung ứng dịch vụ thanh toán;
+Căn cứ Quyết định số
+59/2000/QĐ-NHNN2
+ngày 22/02/2000 của Thống đốc Ngân hàng Nhà nước ban hành Quy định về hệ thống Mã ngân hàng, Tổ chức tín dụng và Kho bạc Nhà nước có mở tài khoản tại Ngân hàng Nhà nước để trực tiếp giao dịch thanh toán.
+Căn cứ Quyết định số
+309/2002/QĐ-NHNN
+ngày 09/04/2002 của Thống đốc Ngân hàng Nhà nước về việc ban hành Quy chế thanh toán điện tử liên ngân hàng;
+Theo đề nghị của Cục trưởng Cục Công nghệ Tin học Ngân hàng,
+QUYẾT ĐỊNH
+Điều
+1.
+Cho phép sử dụng bộ Mã ngân hàng được xây dựng theo Quyết định số
+59/2000/QĐ-NHNN2
+ngày 22/02/2000 của Thống đốc NHNN cho hệ thống thanh toán điện tử liên ngân hàng.
+Điều
+2.
+Trên cơ sở Mã cơ bản đã được cấp, giao Cục Công nghệ tin học Ngân hàng rà soát, đối chiếu danh sách các thành viên và đơn vị thành viên đăng ký tham gia hệ thống thanh toán điện tử liên ngân hàng, cấp bổ sung Mã đơn vị còn thiếu.
+Điều
+3.
+Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều
+4.
+Chánh Văn phòng, Cục trưởng Cục Công nghệ Tin học Ngân hàng, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Giám đốc chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương và Tổng giám đốc (Giám đốc) các tổ chức cung ứng dịch vụ thanh toán chịu trách nhiệm thi hành Quyết định này.

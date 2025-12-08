@@ -1,16 +1,3 @@
-# ItemID: 6607
-# Title: Tiếng anh
-# Source: vbpl.vn
-# Downloaded: 2025-12-06T14:04:15.661593
-#============================================================
-
-LỆNH
-Công bố Pháp lệnh bảo hộ quyền tác giả; Pháp lệnh bảo vệ công trình giao thông;
-Pháp lệnh khai thác và bảo vệ công trình khí tượng thuỷ văn
-_________________________________
-Căn cứ vào Điều 103 và Điều 106 của Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992;
-Căn cứ vào Điều 78 của Luật Tổ chức Quốc hội;
-NAY CÔNG BỐ:
-1. Pháp lệnh bảo hộ quyền tác giả đã được Uỷ ban thường vụ Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 02 tháng 12 năm 1994.
-2. Pháp lệnh bảo vệ công trình giao thông đã được Uỷ ban thường vụ Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 02 tháng 12 năm 1994.
-3.Pháp lệnh khai thác và bảo vệ công trình khí tượng thủy văn đã được Uỷ ban Thường vụ Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 02 tháng 12 năm 1994./.
+version https://git-lfs.github.com/spec/v1
+oid sha256:d1aa2800483f1cb6b6dc91e91bf4a67ce6ed2fe4b56dfbc01de4c37dfd952aad
+size 1234

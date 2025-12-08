@@ -1,0 +1,44 @@
+# ItemID: 153454
+# Source: vbpl.vn
+# Downloaded: 2025-12-06T22:33:45.865343
+#============================================================
+
+THÔNG TƯ
+B
+an hành “Quy chuẩn kỹ thuật quốc gia về đặc tính kỹ thuật mật mã sử dụng trong các sản phẩm mật mã dân sự thuộc nhóm sản phẩm
+bảo mật luồng IP sử dụng công nghệ IPsec và TLS”
+1/01/clip_image001.png"
+width="121" />
+Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật ngày 29 tháng 6 năm 2006;
+Căn cứ Luật
+A
+n toàn thông tin mạng ngày
+19 tháng 11 năm 2015;
+Căn cứ Nghị định số
+127/2007/NĐ-CP
+ngày 01 tháng 8 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật
+; được sửa đổi, bổ sung một số điều tại
+Nghị định số
+78/2018/NĐ-CP
+ngày 16 tháng 5 năm 2018 của Chính phủ;
+Căn cứ Nghị định số
+164/2017/NĐ-CP
+ngày 30 tháng 12 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của
+Bộ Quốc phòng;
+Căn cứ Nghị định số
+09/2014/NĐ-CP
+ngày 27 tháng 01 năm 2014 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của
+Ban Cơ yếu Chính phủ;
+Theo đề nghị của Trưởng ban Ban Cơ yếu Chính phủ
+;
+Bộ trưởng Bộ Quốc phòng ban hành Thông tư quy định Quy chuẩn kỹ thuật quốc gia về đặc tính kỹ thuật mật mã sử dụng trong các sản phẩm mật mã dân sự thuộc nhóm sản phẩm bảo mật luồng IP sử dụng công nghệ IPsec và TLS.
+Điều
+1.
+Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về đặc tính kỹ thuật mật mã sử dụng trong các sản phẩm mật mã dân sự thuộc nhóm sản phẩm bảo mật luồng IP sử dụng công nghệ IPsec và TLS.
+Ký hiệu: QCVN 01:2022/BQP.
+Điều
+2.
+Thông tư này có hiệu lực thi hành kể từ ngày 20 tháng 5   .                        năm 2022.
+Điều
+3.
+Trưởng ban Ban Cơ yếu Chính phủ, Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.

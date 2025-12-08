@@ -1,0 +1,24 @@
+# ItemID: 78437
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T08:38:47.347165
+#============================================================
+
+THÔNG TƯ
+Sửa đổi và bổ sung mục lục ngân sách Nhà nước năm 1981
+___________________________
+Để phục vụ công tác quản lý của các ngành, các cấp, Mục lục Ngân sách Nhà nước năm 1981 được sửa đổi và bổ sung như sau:
+A.- PHẦN THU:
+1. Thay khoản 66 "Thuế mô bài" bằng "Thu lệ phí đăng ký kinh doanh" để ghi thu khoản lệ phí đăng ký kinh doanh công thương nghiệp quy định tại thông thư số 20-TC/CTN ngày 26/12/1980 của Bộ Tài chính.
+2. Thay khoản 74 "Thuế xuất nhập khẩu" bằng "Thu về Hải quan" để tập trung toàn bộ số thu nộp Ngân sách Nhà nước do ngành Hải quan thực hiện. Khoản này gồm có 3 hạng:
+- Hạng 1: "Thuế hàng hoá do Hải quan thu nộp"
+- Hạng 2: " Thuế xuất nhập khẩu "
+- Hạng 3: "Thu khác của Hải quan". Hạng này bao gồm: tiền phạt, tiền kho phí, tiền bán ngoại hối và hàng hoá (kể cả thuốc lá nước ngoài) tịch thu...
+3. Mở thêm khoản 75: "Thu khuyến khích địa phương giao nộp nông sản, thực phẩm cho Trung ương". Khoản này gồm 2 hạng:
+- Hạng 1: " Thu khuyến khích địa phương giao nộp súc vật cho Trung ương" để ghi số thu khuyến khích do thương nghiệp quốc doanh kinh doanh thực phẩm nộp cho ngân sách điạ phương (nơi thu mua súc vật) theo chỉ thị số 14-TTg ngày 16/1/1981 của Thủ tướng Chính phủ.
+- Hạng 2: " Thu khuyến khích địa phương giao nộp nông sản, thực phẩm khác cho Trung ương". Tiền thu về thuốc là mà cơ quan thu mua nộp cho ngân sách địa phương quy định tại công điện số 02/B26 ngày 4/4/1980 của Phủ Thủ tướng và quyết định số 313-CP ngày 1/10/1980 của Hội đồng Chính phủ, kể từ ngày 1/1/1981 không hạch toán vào hạng 2 của khoản 60 "Thuế, hàng hoá" như hướng dẫn tạm thời trong công văn số 87-TC/QLNS ngày 22/4/1980 của Bộ Tài chính, mà ghi vào hạng 2 của khoản 75 mới mở.
+4. Mở thêm hạng 6 của khoản 82: "Thu về quỹ điều hoà mua bán theo giá thoả thuận."
+5. Tiền thuế trước bạ và con niêm cũng như tiền bán thuốc lá nước ngoài do ngành thuế công thương nghiệp tịch thu và nộp ngân sách, kể từ ngày 1/1/1981 không hạch toán vào khoản 82 "Thu khác", mà ghi vào khoản 71 "Thu khác về thuế công thương nghiệp".
+B.- PHẦN CHI
+1. Mở thêm hạng 36 của khoản 34: "Trường cao đẳng kiểm sát"
+2. Mở thêm hạng 16 của khoản 41: "Viện nghiên cứu hạt nhân"
+3. Mở thêm hạng 4 của khoản 68: "Khuyến khích ngân sách xã về giao nộp nông sản, thực phẩm".

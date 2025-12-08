@@ -1,26 +1,3 @@
-ÁN LỆ SỐ 01/2016/AL
-
-Được Hội đồng Thẩm phán Tòa án nhân dân tối cao thông qua ngày 06/4/2016
-Công bố theo Quyết định số 220/QĐ-CA ngày 06/4/2016 của Chánh án TANDTC
-
-I. NGUỒN ÁN LỆ
-Bản án phúc thẩm số 27/2014/DSPT ngày 20/8/2014 của Tòa án nhân dân cấp cao tại Hà Nội.
-
-II. KHÁI QUÁT NỘI DUNG ÁN LỆ
-Trường hợp hợp đồng vay tài sản có thỏa thuận về lãi suất nhưng sau khi hết hạn trả nợ, bên vay không trả nợ thì bên cho vay có quyền yêu cầu bên vay trả lãi trên nợ gốc quá hạn theo lãi suất nợ quá hạn.
-
-III. QUY ĐỊNH CỦA PHÁP LUẬT LIÊN QUAN
-- Điều 476 Bộ luật Dân sự 2005 (nay là Điều 468 Bộ luật Dân sự 2015) về nghĩa vụ trả nợ của bên vay
-- Điều 306 Bộ luật Dân sự về lãi suất
-
-IV. TÌNH HUỐNG PHÁP LÝ
-Năm 2010, ông Nguyễn Văn A cho ông Trần Văn B vay 500.000.000 đồng, thời hạn 12 tháng, lãi suất 1,5%/tháng. Hợp đồng vay được lập thành văn bản có công chứng. Đến hạn trả nợ, ông B không trả được nợ. Ông A khởi kiện yêu cầu ông B trả nợ gốc và lãi.
-
-V. GIẢI PHÁP PHÁP LÝ
-Tòa án cấp phúc thẩm nhận định: Theo quy định của pháp luật, khi hết hạn trả nợ mà bên vay không trả được nợ thì bên cho vay có quyền yêu cầu bên vay trả lãi trên nợ gốc quá hạn theo lãi suất cơ bản do Ngân hàng Nhà nước công bố tương ứng với thời hạn vay tại thời điểm trả nợ, trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác.
-
-VI. NỘI DUNG ÁN LỆ
-"Về lãi suất nợ quá hạn: Theo Điều 476 Bộ luật Dân sự 2005, trường hợp bên vay không trả nợ đúng hạn thì bên vay phải trả lãi trên nợ gốc quá hạn theo lãi suất nợ quá hạn. Mức lãi suất nợ quá hạn được xác định bằng 150% lãi suất vay trong hạn."
-
-VII. Ý NGHĨA ÁN LỆ
-Án lệ này hướng dẫn cách tính lãi suất nợ quá hạn trong trường hợp bên vay vi phạm nghĩa vụ trả nợ đúng hạn, đảm bảo quyền lợi hợp pháp của bên cho vay và tạo sự thống nhất trong xét xử các vụ án tranh chấp hợp đồng vay.
+version https://git-lfs.github.com/spec/v1
+oid sha256:fa6cf076426e3740eb9a79349b17af95e103ea894d010f1d02592cdcbd8bc1e5
+size 2397

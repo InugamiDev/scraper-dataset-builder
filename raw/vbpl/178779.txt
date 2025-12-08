@@ -1,0 +1,57 @@
+# ItemID: 178779
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:38:26.419199
+#============================================================
+
+THÔNG TƯ
+Sửa đổi, bổ sung một số điều của Thông tư số
+17/2015/TT-NHNN
+ngày 21 tháng 10 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy
+định về
+hệ thống mã ngân hàng dùng trong
+hoạt động, nghiệp vụ ngân hàng
+Căn cứ Luật Ngân hàng Nhà nước Việt Nam ngày 16 tháng 6 năm 2010;
+Căn cứ Luật Các tổ chức tín dụng ngày 18 tháng 01 năm 2024;
+Căn cứ Nghị định số
+26/2025/NĐ-CP
+ngày 24 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam;
+Theo đề nghị của Cục trưởng Cục Công nghệ thông tin;
+Thống đốc Ngân hàng Nhà nước Việt Nam ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số
+17/2015/TT-NHNN
+ngày 21 tháng 10 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hệ thống mã ngân hàng dùng trong hoạt động, nghiệp vụ ngân hàng.
+Điều
+1.
+Sửa đổi, bổ sung một số điều của Thông tư số
+17/2015/TT-NHNN
+Sửa đổi, bổ sung khoản 2 Điều 4 như sau:
+“2. Mã ngân hàng không thay đổi và ổn định trong suốt quá trình đơn vị được cấp mã tồn tại thực tế, trừ trường hợp quy định tại khoản 6 Điều này.”.
+Sửa đổi, bổ sung khoản 3 Điều 4 như sau:
+“3. Mã ngân hàng đã cấp không sử dụng lại cho đơn vị khác, trừ trường hợp quy định tại khoản 6 Điều này.”.
+Sửa đổi, bổ sung khoản 5 Điều 4 như sau:
+“5. Việc hủy bỏ mã ngân hàng thực hiện khi đối tượng đã được cấp mã ngân hàng giải thể, phá sản, chấm dứt hoạt động, trừ trường hợp quy định tại khoản 6 Điều này.”.
+Bổ sung khoản 6 vào sau khoản 5 Điều 4 như sau:
+“6. Trong trường hợp thực hiện chủ trương sắp xếp tổ chức bộ máy nhà nước, sắp xếp tổ chức lại đơn vị hành chính các cấp, Cục Công nghệ thông tin thực hiện:
+Báo cáo Thống đốc Ngân hàng Nhà nước phê duyệt việc sử dụng lại mã ngân hàng đã cấp cho đơn vị khác, các mã ngân hàng đã cấp đang hoạt động phải hủy bỏ để cấp mới mã ngân hàng;
+Điều chỉnh thông tin ngân hàng, hủy và cấp mới mã ngân hàng cho các đơn vị đã được Thống đốc phê duyệt tại điểm a khoản này;
+Thông báo về việc điều chỉnh thông tin ngân hàng, hủy mã ngân hàng và cấp mã ngân hàng gửi cho các đơn vị có liên quan.”.
+Điều
+2. Thay thế một số cụm từ của Thông tư số
+17/2015/TT-NHNN
+(đã được sửa đổi, bổ sung tại Thông tư số
+18/2023/TT-NHNN
+ngày 28/12/2023)
+1. Thay thế cụm từ “Kho bạc Nhà nước các cấp” thành “Kho bạc Nhà nước tại trung ương và địa phương” tại điểm b khoản 1 Điều 2, khoản 5 Điều 9, khoản 6 Điều 10, khoản 4 Điều 11.
+2. Thay thế cụm từ “Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc trung ương nơi quỹ tín dụng nhân dân đặt trụ sở” thành “Ngân hàng Nhà nước chi nhánh tại Khu vực nơi có trụ sở quỹ tín dụng nhân dân trên địa bàn thuộc phạm vi quản lý” tại khoản 4 Điều 9, khoản 5 Điều 10.
+3. Thay thế cụm từ “Kho bạc Nhà nước Trung ương” thành “Kho bạc Nhà nước” tại khoản 5 Điều 9, khoản 6 Điều 10, khoản 4 Điều 11.
+4. Thay thế cụm từ “Cơ quan Thanh tra, giám sát ngân hàng” thành “Cục Quản lý, giám sát tổ chức tín dụng” tại khoản 2 Điều 10.
+5. Thay thế cụm từ “Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc trung ương” thành “Ngân hàng Nhà nước chi nhánh tại Khu vực” tại khoản 1, khoản 3 Điều 11, khoản 1b Điều 12, Điều 15.
+6. Thay thế cụm từ “Tổng Giám đốc Kho bạc Nhà nước” thành “Giám đốc Kho bạc Nhà nước” tại Điều 15.
+Điều
+3.
+Trách nhiệm tổ
+chức
+thực hiện
+Chánh Văn phòng, Cục trưởng Cục Công nghệ thông tin, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước, Kho bạc Nhà nước, các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và các tổ chức khác có hoạt động báo cáo, trao đổi dữ liệu điện tử liên quan đến Ngân hàng Nhà nước chịu trách nhiệm tổ chức thực hiện Thông tư này.
+Điều
+4. Điều khoản thi hành
+Thông tư này có hiệu lực thi hành từ ngày 26 tháng  6 năm 2025./.

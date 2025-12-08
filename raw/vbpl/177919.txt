@@ -1,0 +1,45 @@
+# ItemID: 177919
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T09:20:10.045523
+#============================================================
+
+QUYẾT ĐỊNH
+Ban hành Quy chế quản lý, vận hành, kết nối, bảo đảm an toàn thông tin và sử dụng mạng truyền số liệu chuyên dùng trên địa bàn tỉnh Thanh Hóa
+________________________
+Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 02 năm 2025;
+Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm 2025;
+Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm2006;
+Căn cứ Luật An toàn thông tin mạng ngày 19 tháng 11 năm 2015; Căn cứ Luật Viễn thông ngày 24 tháng 11 năm 2023;
+Căn cứ Nghị định số
+85/2016/NĐ-CP
+ngày 01 tháng 7 năm 2016 của Chính
+phủ về bảo đảm an toàn Hệ thống thông tin theo cấp độ;
+Căn cứ Nghị định số
+78/2025/NĐ-CP
+ngày 01 tháng 4 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật;
+Căn cứ Quyết định số
+08/2023/QĐ-TTg
+ngày 05 tháng 4 năm 2023 của Thủ tướng Chính phủ về Mạng truyền số liệu chuyên dùng phục vụ các cơ quan Đảng, Nhà nước;
+Căn cứ Thông tư số
+12/2022/TT-BTTTT
+ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định số
+85/2016/NĐ-CP
+ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;
+Căn cứ Thông tư số
+19/2023/TT-BTTTT
+ngày 25 tháng 12 năm 2023 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Quyết định số
+08/2023/QĐ-TTg
+ngày 05 tháng 4 năm 2023 của Thủ tướng Chính phủ về Mạng truyền số liệu chuyên dùng phục vụ các cơ quan Đảng, Nhà nước;
+Theo đề nghị của Giám đốc Sở Khoa học và Công nghệ tại Tờ trình số 607/TTr-SKHCN ngày 08 tháng 4 năm 2025 về dự thảo Quy chế quản lý, vận hành, kết nối, bảo đảm an toàn thông tin và sử dụng mạng truyền số liệu chuyên dùng trên địa bàn tỉnh Thanh Hóa;
+Ủy ban nhân dân tỉnh ban hành Quyết định ban hành Quy chế quản lý, vận hành, kết nối, bảo đảm an toàn thông tin và sử dụng mạng truyền số liệu chuyên dùng trên địa bàn tỉnh Thanh Hóa.
+Điều
+1.
+Ban hành kèm theo Quyết định này Quy chế về quản lý, vận hành, kết nối, bảo đảm an toàn thông tin và sử dụng Mạng truyền số liệu chuyên dùng trên địa bàn tỉnh Thanh Hóa.
+Điều
+2.
+Quyết định này có hiệu lực kể từ ngày 01/6/2025 và thay thế Quyết định số
+3396/2012/QĐ-UBND
+ngày 16/10/2012 của UBND tỉnh về việc ban hành Quy chế quản lý, vận hành, sử dụng và bảo đảm an toàn, an ninh thông tin trên mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước tỉnh Thanh Hóa.
+Điều
+3.
+Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Khoa học và Công nghệ, Thủ trưởng các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.

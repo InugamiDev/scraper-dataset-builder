@@ -1,24 +1,3 @@
-Đây là nội dung đáng chú ý tại
-Thông tư số 54/2020/TT-BTC
-do Bộ Tài chính ban hành ngày 12/6/2020 liên quan đến hoạt động đưa người lao động Việt Nam đi làm việc có thời hạn ở nước ngoài.
-Lệ phí cấp phép đưa người Việt Nam đi làm việc ở nước ngoài (Ảnh minh họa)
-Khoản 1 Điều 1 Thông tư nêu rõ:
-Kể từ ngày 12/6/2020 đến hết ngày 31/12/2020,
-nộp lệ phí bằng 50%
-mức thu quy định tại
-khoản 1 Điều 4 Thông tư số 259/2016/TT-BTC
-về mức thu, chế độ thu, nộp, quản lý và sử dụng phí xác minh giấy tờ tài liệu, lệ phí cấp giấy phép hoạt động đưa người lao động đi làm việc có thời hạn ở nước ngoài.
-Như vậy, đến hết năm 2020, lệ phí cấp phép hoạt động đưa người lao động Việt Nam đi làm việc có thời hạn ở nước ngoài như sau:
-- Cấp mới: 2.500.000 đồng/lần;
-- Cấp đổi, cấp lại: 1.250.000 đồng/lần.
-Cùng ngày (12/6/2020), Bộ Tài chính cũng ra
-Thông tư số 56/2020/TT-BTC
-quy định mức thu, nộp phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp.
-Theo đó, từ ngày 12/6/2020 đến hết ngày 31/12/202, tổ chức, cá nhân khi đề nghị cơ quan Nhà nước cấp văn bằng bảo hộ, cấp chứng nhận đăng ký hợp đồng chuyển giao quyền sở hữu công nghiệp; nộp đơn đăng ký bảo hộ quyền sở hữu trí tuệ; cấp chứng chỉ hành nghề đại diện sở hữu công nghiệp, công bố, đăng bạ đại diện sở hữu công nghiệp:
-Nộp lệ phí bằng 50%
-mức thu hiện quy định tại Mục I Biểu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp ban hành kèm theo
-Thông tư số 207/2016/TT-BTC
-.
-Các Thông tư nêu trên đều có hiệu lực từ ngày 12/6/2020.
->>
-Infographic: 7 công việc lao động Việt Nam không được làm ở nước ngoài
+version https://git-lfs.github.com/spec/v1
+oid sha256:59e73f866fd58296882dc2df34d1d5c95379d17eb623c1954d9e685e8c60c642
+size 2070

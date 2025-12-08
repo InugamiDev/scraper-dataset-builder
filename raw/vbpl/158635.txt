@@ -1,0 +1,49 @@
+# ItemID: 158635
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T00:24:37.631526
+#============================================================
+
+QUYẾT ĐỊNH
+Ban hành Quy chế quản lý, vận hành và sử dụng mạng truyền số liệu chuyên dùng cấp II trên địa bàn tỉnh Nam Định
+ỦY BAN NHÂN DÂN TỈNH NAM ĐỊNH
+Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/
+6/2015;
+Căn cứ Luật Viễn thông ngày 23/
+11/2009
+;
+Căn cứ Luật An toàn thông tin mạng ngày 19/11/2015;
+Căn cứ Luật An ninh mạng
+ngày 12/06/2018;
+Căn cứ Nghị định số
+85/2016/NĐ-CP
+ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ; Thông tư số
+12/2022/TT
+[1]
+BTTTT
+ngày 12 tháng 8 năm 2022 của Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định số
+85/2016/NĐ-CP
+ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;
+Căn cứ Thông tư số
+43/2017/TT-BTTTT
+ngày 29 tháng 12 năm 2017 của Bộ Thông tin và Truyền thông quy định mức giá cước tối đa dịch vụ trên mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước;
+Căn cứ Thông tư số
+27/2017/TT-BTTTT
+ngày 20 tháng 10 năm 2017 của Bộ Thông tin và Truyền thông quy định về quản lý, vận hành, kết nối, sử dụng và đảm bảo an toàn thông tin trên mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước; Thông tư số
+12/2019/TT-BTTTT
+ngày 05 tháng 11 năm 2019 của Bộ Thông tin và Truyền thông về việc sửa đổi, bổ sung một số điều của Thông tư số
+27/2017/TT-BTTTT
+ngày 20 tháng 10 năm 2017 của Bộ Thông tin và Truyền thông quy định về quản lý, vận hành, kết nối, sử dụng và bảo đảm an toàn thông tin trên mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước;
+Căn cứ Thông tư số
+185/2019/TT-BQP
+ngày 04 tháng 12 năm 2019 của Bộ Quốc Phòng hướng dẫn việc cung cấp, quản lý, sử dụng dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ;
+Theo đề nghị của Giám đốc Sở Thông tin và Truyền thông tại Tờ trình số 131/TTr-STTTT ngày 09/12/2022 về việc ban hành Quy chế quản lý, vận hành và sử dụng mạng truyền số liệu chuyên dùng cấp II trên địa bàn tỉnh Nam Định; ý kiến thẩm định của Sở Tư pháp tại Báo cáo thẩm định số 1708/BC-STP ngày 06/12/2022.
+QUYẾT ĐỊNH:
+Điều
+1.
+Ban hành kèm theo Quyết định này Quy chế quản lý, vận hành và sử dụng mạng truyền số liệu chuyên dùng cấp II trên địa bàn tỉnh Nam Định.
+Điều
+2.
+Quyết định này có hiệu lực thi hành kể từ ngày 15/01/2023.
+Điều
+3.
+Chánh Văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các sở, ban, ngành của tỉnh; Chủ tịch Uỷ ban nhân dân các huyện, thành phố; Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.

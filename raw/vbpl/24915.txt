@@ -1,0 +1,41 @@
+# ItemID: 24915
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T08:36:46.030243
+#============================================================
+
+THÔNG TƯ
+Về việc ban hành cước kết nối giữa mạng viễn thông vô tuyến nội thị; vô tuyến
+di động nội tỉnh CDMA và mạng viễn thông cố định mặt đất, mạng viễn thông
+cố định đường dài trong nước, mạng thông tin di động mặt đất,
+mạng viễn thông cố định mặt đất quốc tế
+_________________
+BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+Căn cứ Nghị định số
+187/2007/NĐ-CP
+ngày 25 tháng 12 năm 2007 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông;
+Căn cứ Quyết định số
+39/2007/QĐ-TTg
+ngày 21 tháng 3 năm 2007 của Thủ tướng Chính phủ về quản lý giá cước dịch vụ bưu chính, viễn thông;
+Theo đề nghị của Vụ trưởng Vụ Viễn thông,
+QUY ĐỊNH:
+Điều
+1.
+Ban hành cước kết nối giữa mạng viễn thông vô tuyến nội thị Cityphone, vô tuyến di động nội tỉnh CDMA (sau đây gọi là mạng di động nội tỉnh) và các mạng viễn thông khác bao gồm mạng viễn thông cố định mặt đất nội hạt (sau đây gọi là mạng nội hạt); mạng viễn thông cố định mặt đất đường dài trong nước (sau đây gọi là mạng đường dài trong nước); mạng thông tin di động mặt đất toàn quốc (sau đây gọi là mạng di động toàn quốc); mạng viễn thông cố định mặt đất quốc tế (sau đây gọi là mạng quốc tế) như sau:
+1. Trường hợp mạng di động nội tỉnh và mạng viễn thông khác kết nối trực tiếp với nhau:
+a) Đối với cuộc gọi giữa mạng di động nội tỉnh và mạng nội hạt, mạng khởi phát cuộc gọi trả cho mạng kết cuối cuộc gọi cước kết nối là: 150 đồng/phút
+b) Đối với cuộc gọi từ mạng di động nội tỉnh đến mạng di động toàn quốc, mạng di động nội tỉnh trả cho mạng di động toàn quốc cước kết nối là: 415 đồng/phút. Cuộc gọi từ mạng di động toàn quốc đến mạng di động nội tỉnh, mạng di động toàn quốc trả cho mạng di động nội tỉnh cước kết nối là: 270 đồng/phút
+c) Đối với cuộc gọi giữa mạng di động nội tỉnh và mạng đường dài trong nước, mạng đường dài trong nước trả cho mạng di động nội tỉnh khởi phát, kết cuối cuộc gọi cước kết nối là: 270 đồng/phút.
+d) Đối với cuộc gọi giữa mạng di động nội tỉnh và mạng quốc tế, mạng quốc tế trả cho mạng khởi phát hoặc kết cuối cuộc gọi cước kết nối là: 550 đồng/phút.
+2. Trường hợp mạng di động nội tỉnh và mạng viễn thông khác kết nối với nhau thông qua mạng đường dài trong nước, mạng di động nội tỉnh trả cước kết nối cho mạng viễn thông khác như Khoản 1, Điều này và trả cho mạng đường dài trong nước chuyển tiếp cuộc gọi cước kết nối theo quy định về cước kết nối chuyển tiếp qua mạng đường dài trong nước.
+Điều
+2.
+Các mức cước kết nối quy định tại Thông tư này không phân biệt giờ bình thường, giờ thấp điểm, giờ cao điểm.
+Điều
+3.
+Các mức cước kết nối quy định tại Thông tư này chưa bao gồm thuế giá trị gia tăng.
+Điều
+4.
+Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 03 năm 2010. Các quy định trước đây trái với quy định tại Thông tư này đều được bãi bỏ.
+Điều
+5.
+Chánh Văn phòng, Vụ trưởng Vụ Viễn thông, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Thông tin và Truyền thông, Tổng Giám đốc, Giám đốc các doanh nghiệp cung cấp dịch vụ viễn thông và các đơn vị có liên quan chịu trách nhiệm thi hành Thông tư này./.

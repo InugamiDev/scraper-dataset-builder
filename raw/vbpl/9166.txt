@@ -1,0 +1,27 @@
+# ItemID: 9166
+# Source: vbpl.vn
+# Downloaded: 2025-12-07T00:53:04.014901
+#============================================================
+
+QUYẾT ĐỊNH
+Về việc Bổ sung tài khoản vào hệ thống tài khoản kế toán ngân hàng nhà nước
+______________________
+THỐNG ĐỐC NGÂN HÀNG NHÀ NƯỚC
+Căn cứ Pháp lệnh Ngân hàng Nhà nước Việt Nam ngày 23-5-1990;
+Căn cứ Nghị định số 15/CP ngày 2-3-1993 của Chính phủ về nhiệm vụ, quyền hạn và trách nhiệm quản lý Nhà nước của Bộ, Cơ quan ngang Bộ;
+Theo đề nghị của Vụ trưởng Vụ Kế toán - Tài chính Ngân hàng Nhà nước;
+QUYẾT ĐỊNH:
+Điều 1:
+Bổ sung Tài khoản 345 - "Chi quỹ điều hoà ngoại tệ theo lệnh của Chính phủ" vào hệ thống tài khoản Ngân hàng Nhà nước ban hành theo Quyết định số 269/QĐ-NH2 ngày 04-12-1992 và Thông tư số 16/TT-NH2 ngày 12-12-1992 của Thống đốc Ngân hàng Nhà nước:
+Tài khoản này mở tại Ngân hàng Nhà nước Trung ương (Vụ Kế toán - Tài chính) dùng để hạch toán số ngoại tệ thuộc Quỹ điều hoà ngoại tệ đã chi theo lệnh của Chính phủ.
+Bên Nợ ghi: - Số ngoại tệ đã chi theo lệnh của Chính phủ.
+Bên Có ghi: - Thu hồi lại Quỹ điều hoà ngoại tệ số ngoại tệ đã chi theo lệnh của Chính phủ.
+Số dư Nợ: - Phản ánh số ngoại tệ thuộc Quỹ điều hoà ngoại tệ đã chi theo lệnh của Chính phủ chưa thu hồi.
+Hạch toán chi tiết: - Mở một tiểu khoản.
+Vụ Kế toán: - Tài chính có trách nhiệm tổ chức hạch toán phản ánh đầy đủ vào tài khoản này tất cả các khoản ngoại tệ thuộc Quỹ điều hoà ngoại tệ đã chi theo lệnh của Chính phủ bao gồm cả các khoản đã chi trước khi ban hành Quyết định này.
+Điều
+2.
+Quyết định này có hiệu lực thi hành kể từ ngày ký.
+Điều
+3.
+Chánh văn phòng Thống đốc, Vụ trưởng Vụ Kế toán - Tài chính, Thủ trưởng các đơn vị trực thuộc Ngân hàng Nhà nước Trung ương có trách nhiệm thi hành Quyết định này.
